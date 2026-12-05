@@ -2,8 +2,20 @@
 
 ## 0.1.0 - Unreleased
 
-- Created an independent Mold Frame mod from the validated Paxel frame implementation, retaining the source snapshot and leaving Paxel Vanilla unchanged.
-- Added independent registration, identifiers, frame assets, crafting recipe, native handbook integration, and frame-only translations in 34 locales.
-- Retained native and optional Paxel molds, mixed stacks, casting, thermal behavior, selection, tooltips, and inventory/dropped-item models.
-- Added an optional casting-only xSkills bridge with independent patch ownership and legacy Paxel lookup chaining.
-- Adapted the English and German guide texts for standalone use and added 198 automated checks. Standalone gameplay and multiplayer validation remain pending.
+### Frames and casting
+
+- Added standalone iron mold frames in sizes S, M, L and XL with 6, 12, 24 and 36 voxels of mold capacity.
+- Added Survival recipes for crafting, combining and splitting frames, plus a dedicated Creative tab and a stack limit of four for empty frames.
+- Generalized mold admission to compatible fired tool molds with a centered 14 × 14 voxel footprint. Recognized both modern and legacy fired-state variants and allowed different mold heights in the same frame.
+- Added targeted Shift-right-click pouring, cast collection and Ctrl-right-click removal of empty, cool molds. Molds above a removed or consumed mold slide down.
+- Added per-mold selection across tall frames, size-specific collision and heat damage from hot molds. Limited rain cooling and thermal shock to the exposed mold.
+- Preserved mold contents when moving a frame. Displayed stored molds in inventory, held and dropped models, with casting state in tooltips.
+- Added a standalone handbook guide, localized frame labels and a dedicated mod icon.
+
+### Compatibility
+
+- Added Carry On support with size-dependent movement penalties, back carrying for S through L, hot-frame pickup restrictions and facing-based placement.
+- Integrated xSkills Fork casting XP and Smelter savings, including refunds when a pour would empty the crucible.
+- Integrated Level UP smithing XP for collecting casts from framed and standalone tool molds.
+- Integrated Ardyn Leveling casting rules for framed molds and verified Foundry XP, metal savings, faster pouring and cooling protection in Survival.
+- Integrated Wear and Tear durability per mold, preserved wear during storage and transport, and added audible breakage at zero durability.

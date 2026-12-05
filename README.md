@@ -1,42 +1,46 @@
 # Mold Frame
 
-A standalone Vintage Story mod by Mandikor for stacking and filling multiple fired tool molds in one iron frame. Development version: **0.1.0**, targeting Vintage Story **1.22.x** and .NET 10.
+Mold Frame is a standalone Vintage Story mod by Mandikor. It lets you stack fired tool molds in an iron frame and pour into each mold individually. The current development version is **0.1.0**, tested with Vintage Story **1.22.7**. The project targets .NET 10.
 
-## Features
+| Frame | Stack height | Capacity with two-voxel molds |
+| --- | ---: | ---: |
+| S | 6 voxels | 3 |
+| M | 12 voxels | 6 |
+| L | 24 voxels | 12 |
+| XL | 36 voxels | 18 |
 
-- Six supported flat Vanilla molds or four optional Paxel molds, with mixed stacks up to twelve voxels of mold height.
-- Vanilla axe, pickaxe, shovel, falx blade, ordinary hammer, hoe, prospecting pick, and lamellae molds. Anvil, helve-hammer-head, and ingot molds are excluded.
-- Original mold shapes and clay colors, bottom-to-top filling, individual casting rules, automatic downward compaction, and Ctrl-right-click removal of empty, cool molds.
-- Focused orange selection outlines, localized status and warning text, heat damage, and topmost-only rain cooling and thermal shock.
-- Packed-frame contents retained on breaking and placement, shown in tooltips, inventory models, and dropped-item models. Metal fill details remain in tooltips.
-- Iron-frame survival recipe using iron parts, any planks, and a hammer, saw, and chisel at twenty durability each.
-- Handbook entries and native supported-container discovery. Frame translation keys are included for 34 locales; English and German guides have been adapted for the standalone mod. The remaining inherited guides require editorial review for Vanilla-first wording.
-- Optional xSkills Fork casting XP and Smelter integration. No required Paxel, xSkills, or xLib dependency.
-- Optional Ardyn Leveling casting integration uses Ardyn's own XP and talent rules for framed tool molds.
-- Optional Wear and Tear integration applies its tool mold wear on successful cast collection and preserves individual mold durability during storage and transport.
+Frames accept compatible vanilla and modded tool molds with a centered 14 × 14 voxel footprint. Several mold heights can share one frame as long as they fit within its remaining space. Both modern and legacy fired-mold variants are supported. Each mold retains its clay color, metal capacity, casting output and reuse rules. Ingot, anvil and helve hammer head molds are excluded.
 
-## Optional Paxel support
+## Using a frame
 
-When Paxel Vanilla is installed, its fired Paxel molds are recognized as three-voxel molds and retain their original capacities and single-use/reuse rules. Paxel configuration remains owned by Paxel Vanilla. This mod does not register Paxel items or change mining behavior.
+- Right-click with a compatible fired mold to insert it.
+- Hold **Shift** and right-click the desired mold with a crucible to pour into that mold.
+- Right-click a full, hardened mold with an empty active hand slot to collect its cast.
+- Hold **Ctrl** and right-click with an empty active hand slot to remove an empty, cool mold. The molds above it slide down.
 
-The original Paxel frame remains available during the transition; `moldframe:moldframe-iron` is a separate block with distinct class and Harmony identifiers. There is no automatic conversion of old Paxel frame items or placed blocks. Both frame implementations can coexist for testing. Do not remove the original implementation until the standalone mod is validated.
+The selected mold is outlined in orange. Hot molds can damage players touching the frame. Rain cools only the topmost mold and may shatter it through thermal shock.
+
+Survival recipes craft all four sizes and let you combine or split frames. Empty frames stack up to four. Breaking a frame preserves its molds and their contents. The inventory, dropped item and first- and third-person held models show the stored molds. Tooltips show the individual fill levels and temperatures. The in-game handbook includes a guide and links eligible molds to the frame.
+
+## Optional integrations
+
+| Mod | Supported behavior |
+| --- | --- |
+| Carry On | Carry all sizes in your hands or S, M and L on your back. Larger frames slow movement more. Hot contents block pickup, and frames follow the player's facing when set down. |
+| xSkills Fork | Casting XP and the Smelter bonus. Metal saved by the bonus remains in the crucible, including on the final pour. |
+| Level UP | Smithing XP when collecting finished casts from framed or separately placed tool molds. |
+| Ardyn Leveling | Foundry XP for the caster and Ardyn's casting talents. Tested in Survival with 1.0.81, including metal savings, faster pouring and protection during cooling. |
+| Wear and Tear | Tool mold wear on cast collection. Durability is tracked per mold and shown as a percentage in the frame. Worn-out molds break individually. Tested with 1.6.1, including removal, reinsertion and transport. |
+
+Vanilla and compatible third-party molds, including eligible Paxel Vanilla molds, use the same fit check. The integrations are optional. Mold Frame's only declared dependency is Vintage Story.
 
 ## Development
 
 Set `VINTAGE_STORY` to the installed game directory, then run:
 
 ```powershell
-dotnet build moldframe/moldframe.csproj
-dotnet run --project tests/FrameChecks/FrameChecks.csproj
+dotnet build moldframe/moldframe.csproj -c Release
 dotnet publish moldframe/moldframe.csproj -c Release
 ```
 
-The Visual Studio launch profiles use the dedicated `net10moldframe` test world. Assets are copied into the build output; the project also supports the template's existing asset origin and Cake build tooling. Game-provided DLLs remain external references. The migration snapshot is outside the active project and is not compiled or packaged.
-
-## Validation
-
-The standalone project builds without warnings or errors and passes **198 automated checks**. Checks cover native and optional Paxel molds, mixed stacks, casting accounting, GUI/drop meshes, tooltips, selection, localization, and a simulated legacy Paxel casting adapter. Tests do not require the Paxel DLL.
-
-All gameplay results recorded in the migration snapshot belong to the original Paxel implementation. The standalone mod still needs in-game testing alone, with Paxel Vanilla, with the actual xSkills Fork, and in multiplayer. A dedicated icon and broader third-party mold support are future work.
-
-See [TODO.md](TODO.md) and [MIGRATION.md](MIGRATION.md). License: MIT.
+See [CHANGELOG.md](CHANGELOG.md) for changes, [TODO.md](TODO.md) for release validation and [LICENSE.txt](LICENSE.txt) for the MIT license.
