@@ -34,13 +34,8 @@ Survival recipes craft all four sizes and let you combine or split frames. Empty
 
 Vanilla and compatible third-party molds, including eligible Paxel Vanilla molds, use the same fit check. The integrations are optional. Mold Frame's only declared dependency is Vintage Story.
 
-## Development
+## Source layout
 
-Set `VINTAGE_STORY` to the installed game directory, then run:
-
-```powershell
-dotnet build moldframe/moldframe.csproj -c Release
-dotnet publish moldframe/moldframe.csproj -c Release
-```
+The public source tree contains the C# source in `moldframe/src/`, game assets in `moldframe/assets/`, the mod icon and the mod metadata. Building requires a local .NET 10 project with references to the installed Vintage Story assemblies.
 
 See [CHANGELOG.md](CHANGELOG.md) for changes, [TODO.md](TODO.md) for release validation and [LICENSE.txt](LICENSE.txt) for the MIT license.
