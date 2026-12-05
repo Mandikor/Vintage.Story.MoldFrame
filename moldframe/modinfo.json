@@ -1,0 +1,14 @@
+{
+  "$schema": "https://moddbcdn.vintagestory.at/schema/modinfo.latest.json",
+  "type": "Code",
+  "modid": "moldframe",
+  "name": "Mold Frame",
+  "authors": [
+    "Mandikor"
+  ],
+  "description": "Stack and pour multiple tool molds in one iron frame. Supports Vanilla molds and many modded molds.",
+  "version": "0.1.0",
+  "dependencies": {
+    "game": "1.22.0"
+  }
+}

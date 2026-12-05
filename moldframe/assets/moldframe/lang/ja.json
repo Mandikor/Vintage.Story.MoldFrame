@@ -1,0 +1,18 @@
+{
+  "game:tabname-moldframe": "Mold Frame",
+  "moldframe:block-moldframe-iron-s": "鋳型フレーム (S)",
+  "moldframe:block-moldframe-iron-m": "鋳型フレーム (M)",
+  "moldframe:block-moldframe-iron-l": "鋳型フレーム (L)",
+  "moldframe:block-moldframe-iron-xl": "鋳型フレーム (XL)",
+  "moldframe:moldframe-handbook-title": "鋳型フレーム",
+  "moldframe:moldframe-handbook-text": "フレームには、底面が中央に揃った14 × 14ボクセルの対応済み焼成工具用鋳型を、基本ゲームやMODから入れられます。空いている高さの範囲で積み重ねられます。各鋳型の色と鋳造ルールは維持されます。<br>積み重ねの上限（ボクセル）: S 6 · M 12 · L 24 · XL 36<br><br><a href=\"handbook://moldframe:guide\">鋳型フレーム</a>",
+  "moldframe:moldframe-info-slot": "鋳型 {0}/{1}: {2}",
+  "moldframe:moldframe-error-metal": "この鋳型にはまだ金属が入っています。",
+  "moldframe:moldframe-error-cool": "先に金属を冷ましてください。",
+  "moldframe:moldframe-error-incomplete": "先に鋳型を完全に満たしてください。",
+  "moldframe:moldframe-error-full": "この鋳型を入れる空きがフレームにありません。",
+  "moldframe:moldframe-error-unsupported": "この鋳型は鋳型フレームでは使用できません。",
+  "moldframe:moldframe-item-contents": "収納中の鋳型: {0}",
+  "moldframe:guide-title": "鋳型フレーム",
+  "moldframe:guide-text": "<strong>鋳型フレーム</strong><br>フレームには、底面が中央に揃った14 × 14ボクセルの対応済み焼成工具用鋳型を、基本ゲームやMODから入れられます。空いている高さの範囲で積み重ねられます。各鋳型の色と鋳造ルールは維持されます。<br>積み重ねの上限（ボクセル）: S 6 · M 12 · L 24 · XL 36<br><br><strong>鋳型の挿入と注湯</strong><br>対応する焼成済みの鋳型を持って<hk>rightmouse</hk>で挿入します。<br><br>るつぼを持ち、<hk>shift</hk>を押しながら目的の鋳型に<hk>rightmouse</hk>を使うと、その鋳型だけに注湯できます。<br><br><strong>鋳造品の取り出し</strong><br>金属が十分に冷えて硬くなるまで待ってください。選択中の手のスロットを空にして、目的の鋳型に<hk>rightmouse</hk>を使うと、鋳造品を取り出せます。<br><br>使い捨ての鋳型は消費されます。再使用可能な鋳型は枠に残り、再び金属を注げます。消費された鋳型より上の鋳型は下に移動します。<br><br><strong>空の鋳型の取り外し</strong><br>選択中の手のスロットを空にして、<hk>ctrl</hk>を押しながら、目的の空の鋳型に<hk>rightmouse</hk>を使ってください。<br><br>鋳型は好きな順番で取り外せます。上の鋳型は自動的に下に移動します。金属が残っている鋳型は取り外せません。<br><br><strong>熱と雨</strong><br>熱い鋳型に触れると、火傷によるダメージを受けることがあります。雨による追加の冷却は、一番上の鋳型にだけ作用します。熱衝撃で熱い鋳型が割れることがあり、その場合は金属の一部が失われ、残りは金属片として落ちます。<br><br>上にある鋳型は、下の鋳型を雨による直接の冷却から守ります。<br><br><strong>枠の移動</strong><br>枠を壊すと、収納した鋳型、充填量、温度がドロップした枠アイテムに保存されます。枠を再設置すると元に戻ります。"
+}

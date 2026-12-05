@@ -1,0 +1,18 @@
+{
+  "game:tabname-moldframe": "Mold Frame",
+  "moldframe:block-moldframe-iron-s": "Muldilkadro (S)",
+  "moldframe:block-moldframe-iron-m": "Muldilkadro (M)",
+  "moldframe:block-moldframe-iron-l": "Muldilkadro (L)",
+  "moldframe:block-moldframe-iron-xl": "Muldilkadro (XL)",
+  "moldframe:moldframe-handbook-title": "Muldilkadro",
+  "moldframe:moldframe-handbook-text": "La kadro akceptas kongruajn bakitajn ilomuldilojn el la baza ludo kaj modoj kun centrita bazo de 14 × 14 vokseloj. Oni povas stakigi ilin laŭ la restanta alteco. Ĉiu muldilo konservas sian koloron kaj fandregulojn.<br>Staklimo en vokseloj: S 6 · M 12 · L 24 · XL 36<br><br><a href=\"handbook://moldframe:guide\">Muldilkadro</a>",
+  "moldframe:moldframe-info-slot": "Muldilo {0}/{1}: {2}",
+  "moldframe:moldframe-error-metal": "Ĉi tiu muldilo ankoraŭ enhavas metalon.",
+  "moldframe:moldframe-error-cool": "Unue lasu la metalon malvarmiĝi.",
+  "moldframe:moldframe-error-incomplete": "Unue plenigu la muldilon tute.",
+  "moldframe:moldframe-error-full": "Ne estas sufiĉa spaco en la kadro por ĉi tiu muldilo.",
+  "moldframe:moldframe-error-unsupported": "Ĉi tiu muldilo ne uzeblas en la muldilkadro.",
+  "moldframe:moldframe-item-contents": "Enhavitaj muldiloj: {0}",
+  "moldframe:guide-title": "Muldilkadro",
+  "moldframe:guide-text": "<strong>Muldilkadro</strong><br>La kadro akceptas kongruajn bakitajn ilomuldilojn el la baza ludo kaj modoj kun centrita bazo de 14 × 14 vokseloj. Oni povas stakigi ilin laŭ la restanta alteco. Ĉiu muldilo konservas sian koloron kaj fandregulojn.<br>Staklimo en vokseloj: S 6 · M 12 · L 24 · XL 36<br><br><strong>Enmeti kaj plenigi muldilojn</strong><br>Enmetu subtenatan bakitan muldilon per <hk>rightmouse</hk>.<br><br>Kun fandujo en la mano, tenu <hk>shift</hk> kaj uzu <hk>rightmouse</hk> sur la dezirata muldilo por plenigi nur ĝin.<br><br><strong>Preni fandaĵojn</strong><br>Lasu la metalon sufiĉe malvarmiĝi kaj malmoliĝi. Kun malplena aktiva manfako, uzu <hk>rightmouse</hk> sur la dezirata muldilo por preni la fandaĵon.<br><br>Unuuzaj muldiloj konsumiĝas. Reuzeblaj muldiloj restas en la kadro kaj povas esti replenigitaj. Muldiloj super konsumita muldilo glitas malsupren.<br><br><strong>Forigi malplenajn muldilojn</strong><br>Tenu <hk>ctrl</hk> kaj uzu <hk>rightmouse</hk> sur la dezirata malplena muldilo kun malplena aktiva manfako.<br><br>Vi povas forigi la muldilojn en ajna ordo. Supraj muldiloj aŭtomate glitas malsupren. Muldiloj ankoraŭ enhavantaj metalon ne povas esti forigitaj.<br><br><strong>Varmo kaj pluvo</strong><br>Tuŝi varmajn muldilojn povas kaŭzi brulvundojn. Pluvo aldone malvarmigas nur la plej supran muldilon. Termika ŝoko povas frakasi varman muldilon: parto de la metalo perdiĝas, kaj la resto falas kiel metalpecetoj.<br><br>Supra muldilo ŝirmas la malsuprajn kontraŭ rekta pluva malvarmigo.<br><br><strong>Movi la kadron</strong><br>Rompante la kadron, ĝiaj muldiloj, plenigniveloj kaj temperaturoj konserviĝas en la faligita kadro-objekto. Ili restariĝas kiam la kadro estas remetita."
+}

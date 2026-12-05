@@ -1,0 +1,18 @@
+{
+  "game:tabname-moldframe": "Mold Frame",
+  "moldframe:block-moldframe-iron-s": "Cadru pentru matrițe (S)",
+  "moldframe:block-moldframe-iron-m": "Cadru pentru matrițe (M)",
+  "moldframe:block-moldframe-iron-l": "Cadru pentru matrițe (L)",
+  "moldframe:block-moldframe-iron-xl": "Cadru pentru matrițe (XL)",
+  "moldframe:moldframe-handbook-title": "Cadru pentru matrițe",
+  "moldframe:moldframe-handbook-text": "Cadrul acceptă matrițe arse compatibile pentru unelte din jocul de bază și din moduri, cu o bază centrată de 14 × 14 voxeli. Matrițele se pot stivui în limita înălțimii disponibile. Fiecare își păstrează culoarea și regulile de turnare.<br>Înălțimea stivei în voxeli: S 6 · M 12 · L 24 · XL 36<br><br><a href=\"handbook://moldframe:guide\">Cadru pentru matrițe</a>",
+  "moldframe:moldframe-info-slot": "Formă {0}/{1}: {2}",
+  "moldframe:moldframe-error-metal": "Această matriță mai conține metal.",
+  "moldframe:moldframe-error-cool": "Lasă mai întâi metalul să se răcească.",
+  "moldframe:moldframe-error-incomplete": "Umple mai întâi complet matrița.",
+  "moldframe:moldframe-error-full": "Nu este suficient spațiu în cadru pentru această matriță.",
+  "moldframe:moldframe-error-unsupported": "Această matriță nu poate fi folosită în cadru.",
+  "moldframe:moldframe-item-contents": "Matrițe introduse: {0}",
+  "moldframe:guide-title": "Cadru pentru matrițe",
+  "moldframe:guide-text": "<strong>Cadru pentru matrițe</strong><br>Cadrul acceptă matrițe arse compatibile pentru unelte din jocul de bază și din moduri, cu o bază centrată de 14 × 14 voxeli. Matrițele se pot stivui în limita înălțimii disponibile. Fiecare își păstrează culoarea și regulile de turnare.<br>Înălțimea stivei în voxeli: S 6 · M 12 · L 24 · XL 36<br><br><strong>Introducerea și umplerea formelor</strong><br>Ține o matriță arsă compatibilă și apasă <hk>rightmouse</hk> pentru a o introduce.<br><br>Cu creuzetul în mână, ține apăsat <hk>shift</hk> și folosește <hk>rightmouse</hk> pe matrița pe care vrei să o umpli.<br><br><strong>Colectarea pieselor turnate</strong><br>Lasă metalul să se răcească și să se întărească suficient. Cu slotul mâinii active gol, folosește <hk>rightmouse</hk> pe forma dorită pentru a colecta piesa turnată.<br><br>Formele de unică folosință se consumă. Cele reutilizabile rămân în cadru și pot fi umplute din nou. Formele deasupra uneia consumate coboară.<br><br><strong>Scoaterea formelor goale</strong><br>Ține apăsat <hk>ctrl</hk> și folosește <hk>rightmouse</hk> pe forma goală dorită, cu slotul mâinii active gol.<br><br>Formele pot fi scoase în orice ordine. Cele de deasupra coboară automat. Formele care încă mai conțin metal nu pot fi scoase.<br><br><strong>Căldură și ploaie</strong><br>Atingerea formelor fierbinți poate provoca arsuri. Ploaia răcește suplimentar doar forma de sus. Șocul termic poate sparge o formă fierbinte: o parte din metal se pierde, iar restul cade sub formă de bucățele de metal.<br><br>O formă aflată deasupra le protejează pe cele inferioare de răcirea directă prin ploaie.<br><br><strong>Mutarea cadrului</strong><br>La spargerea cadrului, formele, nivelurile de umplere și temperaturile se păstrează în obiectul de cadru căzut. Sunt restabilite când cadrul este amplasat din nou."
+}

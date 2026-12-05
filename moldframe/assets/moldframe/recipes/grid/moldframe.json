@@ -1,0 +1,257 @@
+[
+  {
+    "enabled": true,
+    "name": "moldframe:moldframe-iron-s",
+    "ingredientPattern": "HSC,BNB,RPR",
+    "width": 3,
+    "height": 3,
+    "recipeGroup": 1,
+    "shapeless": false,
+    "ingredients": {
+      "H": { "type": "item", "tags": ["tool-hammer"], "isTool": true, "toolDurabilityCost": 10 },
+      "S": { "type": "item", "tags": ["tool-saw"], "isTool": true, "toolDurabilityCost": 10 },
+      "C": { "type": "item", "tags": ["tool-chisel"], "isTool": true, "toolDurabilityCost": 10 },
+      "B": { "type": "item", "code": "game:plank-*", "quantity": 1 },
+      "N": { "type": "item", "code": "game:metalnailsandstrips-iron", "quantity": 1 },
+      "R": { "type": "item", "code": "game:rod-iron", "quantity": 1 },
+      "P": { "type": "item", "code": "game:metalplate-iron", "quantity": 1 }
+    },
+    "output": {
+      "type": "block",
+      "code": "moldframe:moldframe-iron-s",
+      "quantity": 1
+    }
+  },
+  {
+    "enabled": true,
+    "name": "moldframe:moldframe-iron-m",
+    "ingredientPattern": "HSC,BNB,RPR",
+    "width": 3,
+    "height": 3,
+    "recipeGroup": 1,
+    "shapeless": false,
+    "ingredients": {
+      "H": { "type": "item", "tags": ["tool-hammer"], "isTool": true, "toolDurabilityCost": 20 },
+      "S": { "type": "item", "tags": ["tool-saw"], "isTool": true, "toolDurabilityCost": 20 },
+      "C": { "type": "item", "tags": ["tool-chisel"], "isTool": true, "toolDurabilityCost": 20 },
+      "B": { "type": "item", "code": "game:plank-*", "quantity": 1 },
+      "N": { "type": "item", "code": "game:metalnailsandstrips-iron", "quantity": 2 },
+      "R": { "type": "item", "code": "game:rod-iron", "quantity": 2 },
+      "P": { "type": "item", "code": "game:metalplate-iron", "quantity": 1 }
+    },
+    "output": {
+      "type": "block",
+      "code": "moldframe:moldframe-iron-m",
+      "quantity": 1
+    }
+  },
+  {
+    "enabled": true,
+    "name": "moldframe:moldframe-iron-l",
+    "ingredientPattern": "HSC,BNB,RPR",
+    "width": 3,
+    "height": 3,
+    "recipeGroup": 1,
+    "shapeless": false,
+    "ingredients": {
+      "H": { "type": "item", "tags": ["tool-hammer"], "isTool": true, "toolDurabilityCost": 40 },
+      "S": { "type": "item", "tags": ["tool-saw"], "isTool": true, "toolDurabilityCost": 40 },
+      "C": { "type": "item", "tags": ["tool-chisel"], "isTool": true, "toolDurabilityCost": 40 },
+      "B": { "type": "item", "code": "game:plank-*", "quantity": 1 },
+      "N": { "type": "item", "code": "game:metalnailsandstrips-iron", "quantity": 4 },
+      "R": { "type": "item", "code": "game:rod-iron", "quantity": 4 },
+      "P": { "type": "item", "code": "game:metalplate-iron", "quantity": 1 }
+    },
+    "output": {
+      "type": "block",
+      "code": "moldframe:moldframe-iron-l",
+      "quantity": 1
+    }
+  },
+  {
+    "enabled": true,
+    "name": "moldframe:moldframe-iron-xl",
+    "ingredientPattern": "HSC,BNB,RPR",
+    "width": 3,
+    "height": 3,
+    "recipeGroup": 1,
+    "shapeless": false,
+    "ingredients": {
+      "H": { "type": "item", "tags": ["tool-hammer"], "isTool": true, "toolDurabilityCost": 60 },
+      "S": { "type": "item", "tags": ["tool-saw"], "isTool": true, "toolDurabilityCost": 60 },
+      "C": { "type": "item", "tags": ["tool-chisel"], "isTool": true, "toolDurabilityCost": 60 },
+      "B": { "type": "item", "code": "game:plank-*", "quantity": 1 },
+      "N": { "type": "item", "code": "game:metalnailsandstrips-iron", "quantity": 6 },
+      "R": { "type": "item", "code": "game:rod-iron", "quantity": 6 },
+      "P": { "type": "item", "code": "game:metalplate-iron", "quantity": 1 }
+    },
+    "output": {
+      "type": "block",
+      "code": "moldframe:moldframe-iron-xl",
+      "quantity": 1
+    }
+  },
+  {
+    "enabled": true,
+    "name": "moldframe:moldframe-iron-s-m",
+    "ingredientPattern": "HF",
+    "width": 2,
+    "height": 1,
+    "recipeGroup": 2,
+    "shapeless": false,
+    "ingredients": {
+      "H": { "type": "item", "tags": ["tool-hammer"], "isTool": true, "toolDurabilityCost": 10 },
+      "F": { "type": "block", "code": "moldframe:moldframe-iron-s", "quantity": 2 }
+    },
+    "output": {
+      "type": "block",
+      "code": "moldframe:moldframe-iron-m",
+      "quantity": 1
+    }
+  },
+  {
+    "enabled": true,
+    "name": "moldframe:moldframe-iron-m-s",
+    "ingredientPattern": "SF",
+    "width": 2,
+    "height": 1,
+    "recipeGroup": 3,
+    "shapeless": false,
+    "ingredients": {
+      "S": { "type": "item", "tags": ["tool-saw"], "isTool": true, "toolDurabilityCost": 10 },
+      "F": { "type": "block", "code": "moldframe:moldframe-iron-m", "quantity": 1 }
+    },
+    "output": {
+      "type": "block",
+      "code": "moldframe:moldframe-iron-s",
+      "quantity": 2
+    }
+  },
+  {
+    "enabled": true,
+    "name": "moldframe:moldframe-iron-s-l",
+    "ingredientPattern": "HF,_F",
+    "width": 2,
+    "height": 2,
+    "recipeGroup": 2,
+    "shapeless": false,
+    "ingredients": {
+      "H": { "type": "item", "tags": ["tool-hammer"], "isTool": true, "toolDurabilityCost": 30 },
+      "F": { "type": "block", "code": "moldframe:moldframe-iron-s", "quantity": 2 }
+    },
+    "output": {
+      "type": "block",
+      "code": "moldframe:moldframe-iron-l",
+      "quantity": 1
+    }
+  },
+  {
+    "enabled": true,
+    "name": "moldframe:moldframe-iron-m-l",
+    "ingredientPattern": "HF",
+    "width": 2,
+    "height": 1,
+    "recipeGroup": 2,
+    "shapeless": false,
+    "ingredients": {
+      "H": { "type": "item", "tags": ["tool-hammer"], "isTool": true, "toolDurabilityCost": 10 },
+      "F": { "type": "block", "code": "moldframe:moldframe-iron-m", "quantity": 2 }
+    },
+    "output": {
+      "type": "block",
+      "code": "moldframe:moldframe-iron-l",
+      "quantity": 1
+    }
+  },
+  {
+    "enabled": true,
+    "name": "moldframe:moldframe-iron-l-m",
+    "ingredientPattern": "SF",
+    "width": 2,
+    "height": 1,
+    "recipeGroup": 3,
+    "shapeless": false,
+    "ingredients": {
+      "S": { "type": "item", "tags": ["tool-saw"], "isTool": true, "toolDurabilityCost": 10 },
+      "F": { "type": "block", "code": "moldframe:moldframe-iron-l", "quantity": 1 }
+    },
+    "output": {
+      "type": "block",
+      "code": "moldframe:moldframe-iron-m",
+      "quantity": 2
+    }
+  },
+  {
+    "enabled": true,
+    "name": "moldframe:moldframe-iron-s-xl",
+    "ingredientPattern": "HF,_F,_F",
+    "width": 2,
+    "height": 3,
+    "recipeGroup": 2,
+    "shapeless": false,
+    "ingredients": {
+      "H": { "type": "item", "tags": ["tool-hammer"], "isTool": true, "toolDurabilityCost": 50 },
+      "F": { "type": "block", "code": "moldframe:moldframe-iron-s", "quantity": 2 }
+    },
+    "output": {
+      "type": "block",
+      "code": "moldframe:moldframe-iron-xl",
+      "quantity": 1
+    }
+  },
+  {
+    "enabled": true,
+    "name": "moldframe:moldframe-iron-m-xl",
+    "ingredientPattern": "HF",
+    "width": 2,
+    "height": 1,
+    "recipeGroup": 2,
+    "shapeless": false,
+    "ingredients": {
+      "H": { "type": "item", "tags": ["tool-hammer"], "isTool": true, "toolDurabilityCost": 20 },
+      "F": { "type": "block", "code": "moldframe:moldframe-iron-m", "quantity": 3 }
+    },
+    "output": {
+      "type": "block",
+      "code": "moldframe:moldframe-iron-xl",
+      "quantity": 1
+    }
+  },
+  {
+    "enabled": true,
+    "name": "moldframe:moldframe-iron-ml-xl",
+    "ingredientPattern": "HM,_L",
+    "width": 2,
+    "height": 2,
+    "recipeGroup": 2,
+    "shapeless": false,
+    "ingredients": {
+      "H": { "type": "item", "tags": ["tool-hammer"], "isTool": true, "toolDurabilityCost": 10 },
+      "M": { "type": "block", "code": "moldframe:moldframe-iron-m", "quantity": 1 },
+      "L": { "type": "block", "code": "moldframe:moldframe-iron-l", "quantity": 1 }
+    },
+    "output": {
+      "type": "block",
+      "code": "moldframe:moldframe-iron-xl",
+      "quantity": 1
+    }
+  },
+  {
+    "enabled": true,
+    "name": "moldframe:moldframe-iron-xl-m",
+    "ingredientPattern": "SF",
+    "width": 2,
+    "height": 1,
+    "recipeGroup": 3,
+    "shapeless": false,
+    "ingredients": {
+      "S": { "type": "item", "tags": ["tool-saw"], "isTool": true, "toolDurabilityCost": 20 },
+      "F": { "type": "block", "code": "moldframe:moldframe-iron-xl", "quantity": 1 }
+    },
+    "output": {
+      "type": "block",
+      "code": "moldframe:moldframe-iron-m",
+      "quantity": 3
+    }
+  }
+]

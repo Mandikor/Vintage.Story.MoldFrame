@@ -1,0 +1,18 @@
+{
+  "game:tabname-moldframe": "Mold Frame",
+  "moldframe:block-moldframe-iron-s": "Kalıp çerçevesi (S)",
+  "moldframe:block-moldframe-iron-m": "Kalıp çerçevesi (M)",
+  "moldframe:block-moldframe-iron-l": "Kalıp çerçevesi (L)",
+  "moldframe:block-moldframe-iron-xl": "Kalıp çerçevesi (XL)",
+  "moldframe:moldframe-handbook-title": "Kalıp çerçevesi",
+  "moldframe:moldframe-handbook-text": "Çerçeve, temel oyundan ve modlardan ortalanmış 14 × 14 voksel tabana sahip uyumlu pişmiş alet kalıplarını alır. Kalıplar boş yükseklik elverdiği sürece üst üste konabilir. Her kalıp rengini ve döküm kurallarını korur.<br>Voksel cinsinden yığın yüksekliği: S 6 · M 12 · L 24 · XL 36<br><br><a href=\"handbook://moldframe:guide\">Kalıp çerçevesi</a>",
+  "moldframe:moldframe-info-slot": "Kalıp {0}/{1}: {2}",
+  "moldframe:moldframe-error-metal": "Bu kalıpta hâlâ metal var.",
+  "moldframe:moldframe-error-cool": "Önce metalin soğumasını bekleyin.",
+  "moldframe:moldframe-error-incomplete": "Önce kalıbı tamamen doldurun.",
+  "moldframe:moldframe-error-full": "Çerçevede bu kalıp için yeterli yer yok.",
+  "moldframe:moldframe-error-unsupported": "Bu kalıp, kalıp çerçevesinde kullanılamaz.",
+  "moldframe:moldframe-item-contents": "İçindeki kalıplar: {0}",
+  "moldframe:guide-title": "Kalıp çerçevesi",
+  "moldframe:guide-text": "<strong>Kalıp çerçevesi</strong><br>Çerçeve, temel oyundan ve modlardan ortalanmış 14 × 14 voksel tabana sahip uyumlu pişmiş alet kalıplarını alır. Kalıplar boş yükseklik elverdiği sürece üst üste konabilir. Her kalıp rengini ve döküm kurallarını korur.<br>Voksel cinsinden yığın yüksekliği: S 6 · M 12 · L 24 · XL 36<br><br><strong>Kalıp yerleştirme ve doldurma</strong><br>Desteklenen pişmiş bir kalıbı elinizde tutarken <hk>rightmouse</hk> ile yerleştirin.<br><br>Potayı elinizde tutun, <hk>shift</hk> tuşuna basılı tutarak doldurmak istediğiniz kalıpta <hk>rightmouse</hk> kullanın.<br><br><strong>Döküm parçalarını alma</strong><br>Metalin yeterince soğuyup sertleşmesini bekleyin. Etkin el yuvası boşken istediğiniz kalıpta <hk>rightmouse</hk> kullanarak döküm parçasını alın.<br><br>Tek kullanımlık kalıplar tüketilir. Yeniden kullanılabilir kalıplar çerçevede kalır ve tekrar doldurulabilir. Tüketilen kalıbın üzerindekiler aşağı kayar.<br><br><strong>Boş kalıpları çıkarma</strong><br>Etkin el yuvası boşken <hk>ctrl</hk> tuşunu basılı tutup istediğiniz boş kalıpta <hk>rightmouse</hk> kullanın.<br><br>Kalıplar herhangi bir sırayla çıkarılabilir. Üsttekiler otomatik olarak aşağı kayar. İçinde hâlâ metal bulunan kalıplar çıkarılamaz.<br><br><strong>Isı ve yağmur</strong><br>Sıcak kalıplara dokunmak yanık hasarı verebilir. Yağmur yalnızca en üstteki kalıbı ek olarak soğutur. Isıl şok sıcak kalıbı parçalayabilir: metalin bir kısmı kaybolur, kalanı metal parçacıkları olarak düşer.<br><br>Üstteki kalıp alttakileri yağmurun doğrudan soğutmasından korur.<br><br><strong>Çerçeveyi taşıma</strong><br>Çerçeve kırıldığında kalıpları, doluluk seviyeleri ve sıcaklıkları düşen çerçeve eşyasında saklanır. Çerçeve yeniden yerleştirilince geri yüklenir."
+}

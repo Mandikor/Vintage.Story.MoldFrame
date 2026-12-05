@@ -1,0 +1,18 @@
+{
+  "game:tabname-moldframe": "Mold Frame",
+  "moldframe:block-moldframe-iron-s": "Öntőformakeret (S)",
+  "moldframe:block-moldframe-iron-m": "Öntőformakeret (M)",
+  "moldframe:block-moldframe-iron-l": "Öntőformakeret (L)",
+  "moldframe:block-moldframe-iron-xl": "Öntőformakeret (XL)",
+  "moldframe:moldframe-handbook-title": "Öntőformakeret",
+  "moldframe:moldframe-handbook-text": "A keret az alapjáték és a modok kompatibilis, kiégetett szerszámöntő formáit fogadja be, ha az alapjuk középre igazított és 14 × 14 voxel méretű. A formák a szabad magasságig rakhatók egymásra. Mindegyik megtartja a színét és az öntési szabályait.<br>Rakásmagasság voxelben: S 6 · M 12 · L 24 · XL 36<br><br><a href=\"handbook://moldframe:guide\">Öntőformakeret</a>",
+  "moldframe:moldframe-info-slot": "Forma {0}/{1}: {2}",
+  "moldframe:moldframe-error-metal": "Ebben az öntőformában még van fém.",
+  "moldframe:moldframe-error-cool": "Előbb hagyd kihűlni a fémet.",
+  "moldframe:moldframe-error-incomplete": "Előbb töltsd meg teljesen az öntőformát.",
+  "moldframe:moldframe-error-full": "Nincs elég hely a keretben ehhez az öntőformához.",
+  "moldframe:moldframe-error-unsupported": "Ez az öntőforma nem használható a keretben.",
+  "moldframe:moldframe-item-contents": "Behelyezett öntőformák: {0}",
+  "moldframe:guide-title": "Öntőformakeret",
+  "moldframe:guide-text": "<strong>Öntőformakeret</strong><br>A keret az alapjáték és a modok kompatibilis, kiégetett szerszámöntő formáit fogadja be, ha az alapjuk középre igazított és 14 × 14 voxel méretű. A formák a szabad magasságig rakhatók egymásra. Mindegyik megtartja a színét és az öntési szabályait.<br>Rakásmagasság voxelben: S 6 · M 12 · L 24 · XL 36<br><br><strong>Formák behelyezése és feltöltése</strong><br>Használd a <hk>rightmouse</hk> gombot egy támogatott kiégetett forma behelyezéséhez.<br><br>Az olvasztótégellyel a kézben tartsd lenyomva a <hk>shift</hk> gombot, és használd a <hk>rightmouse</hk> gombot a kívánt forma feltöltéséhez.<br><br><strong>Az öntvények kivétele</strong><br>Hagyd a fémet eléggé lehűlni és megkeményedni. Üres aktív kézhellyel használd a <hk>rightmouse</hk> gombot a kívánt formán az öntvény kivételéhez.<br><br>Az egyszer használatos formák elfogynak. Az újrahasználható formák a keretben maradnak és ismét feltölthetők. Az elfogyott forma fölötti formák lecsúsznak.<br><br><strong>Üres formák eltávolítása</strong><br>Tartsd lenyomva a <hk>ctrl</hk> gombot, és használd a <hk>rightmouse</hk> gombot a kívánt üres formán, üres aktív kézhellyel.<br><br>A formák tetszőleges sorrendben kivehetők. A felső formák automatikusan lecsúsznak. A még fémet tartalmazó formák nem távolíthatók el.<br><br><strong>Hő és eső</strong><br>A forró formák érintése égési sérülést okozhat. Az eső csak a legfelső formát hűti tovább. A hősokk széttörheti a forró formát: a fém egy része elvész, a többi fémdarabokként hullik ki.<br><br>A felső forma megvédi az alsókat az eső közvetlen hűtésétől.<br><br><strong>A keret áthelyezése</strong><br>A keret széttörésekor a formák, töltöttségi szintek és hőmérsékletek a kieső kerettárgyban tárolódnak. Újbóli lehelyezéskor visszaállnak."
+}

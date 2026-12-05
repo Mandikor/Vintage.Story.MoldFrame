@@ -1,0 +1,18 @@
+{
+  "game:tabname-moldframe": "Mold Frame",
+  "moldframe:block-moldframe-iron-s": "Rama na formy odlewnicze (S)",
+  "moldframe:block-moldframe-iron-m": "Rama na formy odlewnicze (M)",
+  "moldframe:block-moldframe-iron-l": "Rama na formy odlewnicze (L)",
+  "moldframe:block-moldframe-iron-xl": "Rama na formy odlewnicze (XL)",
+  "moldframe:moldframe-handbook-title": "Rama na formy odlewnicze",
+  "moldframe:moldframe-handbook-text": "Rama przyjmuje zgodne wypalone formy na narzędzia z podstawowej gry i modów o wyśrodkowanej podstawie 14 × 14 wokseli. Formy można układać do wysokości dostępnej w ramie. Każda zachowuje swój kolor i zasady odlewania.<br>Wysokość stosu w wokselach: S 6 · M 12 · L 24 · XL 36<br><br><a href=\"handbook://moldframe:guide\">Rama na formy odlewnicze</a>",
+  "moldframe:moldframe-info-slot": "Forma {0}/{1}: {2}",
+  "moldframe:moldframe-error-metal": "Ta forma nadal zawiera metal.",
+  "moldframe:moldframe-error-cool": "Najpierw poczekaj, aż metal ostygnie.",
+  "moldframe:moldframe-error-incomplete": "Najpierw całkowicie wypełnij formę.",
+  "moldframe:moldframe-error-full": "W ramie nie ma dość miejsca na tę formę.",
+  "moldframe:moldframe-error-unsupported": "Tej formy nie można użyć w ramie.",
+  "moldframe:moldframe-item-contents": "Włożone formy odlewnicze: {0}",
+  "moldframe:guide-title": "Rama na formy odlewnicze",
+  "moldframe:guide-text": "<strong>Rama na formy odlewnicze</strong><br>Rama przyjmuje zgodne wypalone formy na narzędzia z podstawowej gry i modów o wyśrodkowanej podstawie 14 × 14 wokseli. Formy można układać do wysokości dostępnej w ramie. Każda zachowuje swój kolor i zasady odlewania.<br>Wysokość stosu w wokselach: S 6 · M 12 · L 24 · XL 36<br><br><strong>Wkładanie i napełnianie form</strong><br>Trzymając obsługiwaną wypaloną formę, użyj <hk>rightmouse</hk>, aby ją włożyć.<br><br>Trzymając tygiel i przytrzymując <hk>shift</hk>, użyj <hk>rightmouse</hk> na formie, którą chcesz napełnić.<br><br><strong>Odbieranie odlewów</strong><br>Poczekaj, aż metal dostatecznie ostygnie i stwardnieje. Z pustym aktywnym miejscem w dłoni użyj <hk>rightmouse</hk> na wybranej formie, aby odebrać gotowy odlew.<br><br>Formy jednorazowe zostają zużyte. Wielorazowe pozostają w ramie i można je ponownie napełnić. Formy nad zużytą formą zsuwają się w dół.<br><br><strong>Wyjmowanie pustych form</strong><br>Przytrzymaj <hk>ctrl</hk> i użyj <hk>rightmouse</hk> na wybranej pustej formie, mając puste aktywne miejsce w dłoni.<br><br>Kolejność wyjmowania jest dowolna. Wyższe formy automatycznie zsuwają się w dół. Nie można wyjąć form zawierających jeszcze metal.<br><br><strong>Gorąco i deszcz</strong><br>Dotknięcie gorących form może spowodować oparzenia. Deszcz dodatkowo chłodzi tylko najwyższą formę. Szok termiczny może ją rozbić: część metalu przepada, a reszta wypada jako kawałki metalu.<br><br>Forma powyżej chroni niższe formy przed bezpośrednim chłodzeniem przez deszcz.<br><br><strong>Przenoszenie ramy</strong><br>Po rozbiciu ramy jej formy, poziomy napełnienia i temperatury zostają zapisane w upuszczonym przedmiocie ramy. Są przywracane po ponownym ustawieniu."
+}

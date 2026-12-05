@@ -1,0 +1,18 @@
+{
+  "game:tabname-moldframe": "Mold Frame",
+  "moldframe:block-moldframe-iron-s": "Mold Frame (S)",
+  "moldframe:block-moldframe-iron-m": "Mold Frame (M)",
+  "moldframe:block-moldframe-iron-l": "Mold Frame (L)",
+  "moldframe:block-moldframe-iron-xl": "Mold Frame (XL)",
+  "moldframe:moldframe-handbook-title": "Mold frame",
+  "moldframe:moldframe-handbook-text": "The frame accepts compatible fired tool molds from the base game and mods with a centered 14 × 14 voxel footprint. A mold fits if there is enough height left in the stack. Each mold keeps its clay color and casting rules.<br>Stack height in voxels: S 6 · M 12 · L 24 · XL 36<br><br><a href=\"handbook://moldframe:guide\">Mold frame</a>",
+  "moldframe:moldframe-info-slot": "Mold {0}/{1}: {2}",
+  "moldframe:moldframe-error-metal": "This mold still contains metal.",
+  "moldframe:moldframe-error-cool": "Let the metal cool first.",
+  "moldframe:moldframe-error-incomplete": "Fill the mold completely first.",
+  "moldframe:moldframe-error-full": "There is not enough space in the mold frame.",
+  "moldframe:moldframe-error-unsupported": "This mold cannot be used in a mold frame.",
+  "moldframe:moldframe-item-contents": "Contained molds: {0}",
+  "moldframe:guide-title": "Mold frame",
+  "moldframe:guide-text": "The frame accepts compatible fired tool molds from the base game and mods with a centered 14 × 14 voxel footprint. A mold fits if there is enough height left in the stack. Each mold keeps its clay color and casting rules.<br>Stack height in voxels: S 6 · M 12 · L 24 · XL 36<br><br><strong>Inserting and filling</strong><br>Use <hk>rightmouse</hk> with a supported fired mold to insert it. With the crucible in hand, hold <hk>shift</hk> and use <hk>rightmouse</hk> on the mold you want to fill. Only the targeted mold receives metal.<br><br><strong>Collecting casts</strong><br>Let the metal cool and harden, then use <hk>rightmouse</hk> on the desired mold with your active hand slot empty. Reusable molds remain; consumed molds disappear and the molds above slide down.<br><br><strong>Removing molds</strong><br>Hold <hk>ctrl</hk> and use <hk>rightmouse</hk> with your active hand slot empty to remove an empty, cool mold. Molds above slide down automatically.<br><br><strong>Heat and rain</strong><br>Hot molds can cause damage. Rain cools only the top mold and can shatter it through thermal shock.<br><br><strong>Moving the frame</strong><br>Breaking the frame preserves the molds and their metal contents in the dropped item. Inventory, held-item, and dropped-item models show the mold stack; the tooltip lists metal quantities and temperatures. Place the frame to restore its contents."
+}

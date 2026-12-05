@@ -1,0 +1,18 @@
+{
+  "game:tabname-moldframe": "Mold Frame",
+  "moldframe:block-moldframe-iron-s": "Gussformrahmen (S)",
+  "moldframe:block-moldframe-iron-m": "Gussformrahmen (M)",
+  "moldframe:block-moldframe-iron-l": "Gussformrahmen (L)",
+  "moldframe:block-moldframe-iron-xl": "Gussformrahmen (XL)",
+  "moldframe:moldframe-handbook-title": "Gussform Rahmen",
+  "moldframe:moldframe-handbook-text": "Der Rahmen nimmt kompatible gebrannte Werkzeuggussformen aus dem Grundspiel und aus Mods mit einer mittigen Grundfläche von 14 × 14 Voxeln auf. Die Höhe der Form muss in den freien Platz im Stapel passen. Jede Form behält ihre Tonfarbe und Gussregeln.<br>Stapelhöhe in Voxeln: S 6 · M 12 · L 24 · XL 36<br><br><a href=\"handbook://moldframe:guide\">Gussform Rahmen</a>",
+  "moldframe:moldframe-info-slot": "Gussform {0}/{1}: {2}",
+  "moldframe:moldframe-error-metal": "Diese Gussform enthält noch Metall.",
+  "moldframe:moldframe-error-cool": "Lass das Metall zuerst abkühlen.",
+  "moldframe:moldframe-error-incomplete": "Fülle die Gussform zuerst vollständig.",
+  "moldframe:moldframe-error-full": "Im Gussrahmen ist nicht genügend Platz für diese Form.",
+  "moldframe:moldframe-error-unsupported": "Diese Gussform kann nicht im Gussrahmen verwendet werden.",
+  "moldframe:moldframe-item-contents": "Enthaltene Gussformen: {0}",
+  "moldframe:guide-title": "Gussform Rahmen",
+  "moldframe:guide-text": "Der Rahmen nimmt kompatible gebrannte Werkzeuggussformen aus dem Grundspiel und aus Mods mit einer mittigen Grundfläche von 14 × 14 Voxeln auf. Die Höhe der Form muss in den freien Platz im Stapel passen. Jede Form behält ihre Tonfarbe und Gussregeln.<br>Stapelhöhe in Voxeln: S 6 · M 12 · L 24 · XL 36<br><br><strong>Einsetzen und Befüllen</strong><br>Setze eine unterstützte gebrannte Gussform mit <hk>rightmouse</hk> ein. Halte den Schmelztiegel in der Hand und gieße mit <hk>shift</hk> und <hk>rightmouse</hk> in die anvisierte Gussform. Nur diese Form wird befüllt.<br><br><strong>Gussteile entnehmen</strong><br>Lasse das Metall abkühlen und aushärten. Entnimm das Gussteil mit <hk>rightmouse</hk> bei leerem aktiven Handslot aus der anvisierten Form. Wiederverwendbare Formen bleiben erhalten; verbrauchte Formen verschwinden und darüberliegende Formen rutschen nach.<br><br><strong>Formen herausnehmen</strong><br>Halte <hk>ctrl</hk> und nutze <hk>rightmouse</hk> bei leerem aktiven Handslot, um eine leere, abgekühlte Form zu entnehmen. Darüberliegende Formen rutschen automatisch nach.<br><br><strong>Hitze und Regen</strong><br>Heiße Formen verursachen Berührungsschaden. Regen kühlt nur die oberste Form zusätzlich ab und kann sie durch Temperaturschock bersten lassen.<br><br><strong>Rahmen versetzen</strong><br>Beim Abbauen bleiben Formen und Metallinhalt im gedroppten Rahmen erhalten. Das Modell im Inventar, in der Hand und als Drop zeigt die enthaltenen Formen; der Tooltip nennt Metallmengen und Temperaturen. Beim Platzieren werden die Inhalte wiederhergestellt."
+}

@@ -1,0 +1,18 @@
+{
+  "game:tabname-moldframe": "Mold Frame",
+  "moldframe:block-moldframe-iron-s": "铸模框架 (S)",
+  "moldframe:block-moldframe-iron-m": "铸模框架 (M)",
+  "moldframe:block-moldframe-iron-l": "铸模框架 (L)",
+  "moldframe:block-moldframe-iron-xl": "铸模框架 (XL)",
+  "moldframe:moldframe-handbook-title": "铸模框架",
+  "moldframe:moldframe-handbook-text": "框架可容纳原版和模组中兼容的烧制工具铸模，底面须居中且为 14 × 14 体素。剩余高度足够时即可堆叠。每个铸模保留原有颜色和铸造规则。<br>堆叠高度上限（体素）: S 6 · M 12 · L 24 · XL 36<br><br><a href=\"handbook://moldframe:guide\">铸模框架</a>",
+  "moldframe:moldframe-info-slot": "铸模 {0}/{1}：{2}",
+  "moldframe:moldframe-error-metal": "此铸模中仍有金属。",
+  "moldframe:moldframe-error-cool": "请先让金属冷却。",
+  "moldframe:moldframe-error-incomplete": "请先将铸模填满。",
+  "moldframe:moldframe-error-full": "框架中没有足够空间容纳此铸模。",
+  "moldframe:moldframe-error-unsupported": "此铸模不能放入铸模框架。",
+  "moldframe:moldframe-item-contents": "内含铸模：{0}",
+  "moldframe:guide-title": "铸模框架",
+  "moldframe:guide-text": "<strong>铸模框架</strong><br>框架可容纳原版和模组中兼容的烧制工具铸模，底面须居中且为 14 × 14 体素。剩余高度足够时即可堆叠。每个铸模保留原有颜色和铸造规则。<br>堆叠高度上限（体素）: S 6 · M 12 · L 24 · XL 36<br><br><strong>放入铸模与浇注</strong><br>手持兼容的烧制铸模，使用<hk>rightmouse</hk>将其放入框架。<br><br>手持坩埚，按住<hk>shift</hk>并对准目标铸模使用<hk>rightmouse</hk>，即可只向该铸模浇注。<br><br><strong>取出铸件</strong><br>等待金属充分冷却并硬化。清空当前手持槽位，对目标铸模使用<hk>rightmouse</hk>即可取出铸件。<br><br>一次性铸模会被消耗。可重复使用的铸模会留在框架内，可再次浇注。被消耗铸模上方的其他铸模会向下滑落。<br><br><strong>移除空铸模</strong><br>清空当前手持槽位，按住<hk>ctrl</hk>并对目标空铸模使用<hk>rightmouse</hk>。<br><br>你可以按任意顺序移除铸模。上方的铸模会自动向下滑落。仍含有金属的铸模无法移除。<br><br><strong>高温与雨水</strong><br>接触高温铸模可能造成灼伤。雨水只会额外冷却最上方的铸模。热冲击可能使高温铸模破裂：部分金属会损失，其余金属会以金属碎粒的形式掉落。<br><br>上方的铸模会保护下方的铸模，使其不会直接受到雨水冷却。<br><br><strong>移动框架</strong><br>破坏框架时，铸模、金属填充量和温度会保存在掉落的框架物品中。重新放置框架后，这些状态会恢复。"
+}

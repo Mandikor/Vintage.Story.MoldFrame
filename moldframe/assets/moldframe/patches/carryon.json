@@ -1,0 +1,33 @@
+[
+  {
+    "file": "moldframe:blocktypes/metal/moldframe.json",
+    "op": "add",
+    "path": "/behaviors/-",
+    "value": {
+      "name": "carryon:carryable",
+      "properties": {
+        "optimisticPickup": false,
+        "slotsByType": {
+          "*-s": {
+            "Hands": { "walkSpeedModifier": 0.0 },
+            "Back": { "walkSpeedModifier": 0.0 }
+          },
+          "*-m": {
+            "Hands": { "walkSpeedModifier": -0.15 },
+            "Back": { "walkSpeedModifier": -0.15 }
+          },
+          "*-l": {
+            "Hands": { "walkSpeedModifier": -0.35 },
+            "Back": { "walkSpeedModifier": -0.35 }
+          },
+          "*-xl": {
+            "Hands": { "walkSpeedModifier": -0.65 }
+          }
+        }
+      }
+    },
+    "dependsOn": [
+      { "modid": "carryon" }
+    ]
+  }
+]

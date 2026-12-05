@@ -1,0 +1,18 @@
+{
+  "game:tabname-moldframe": "Mold Frame",
+  "moldframe:block-moldframe-iron-s": "Gjutformsram (S)",
+  "moldframe:block-moldframe-iron-m": "Gjutformsram (M)",
+  "moldframe:block-moldframe-iron-l": "Gjutformsram (L)",
+  "moldframe:block-moldframe-iron-xl": "Gjutformsram (XL)",
+  "moldframe:moldframe-handbook-title": "Gjutformsram",
+  "moldframe:moldframe-handbook-text": "Ramen tar kompatibla brända verktygsformar från grundspelet och moddar med en centrerad botten på 14 × 14 voxlar. Formarna kan staplas så länge det finns plats på höjden. Varje form behåller sin färg och sina gjutregler.<br>Stapelhöjd i voxlar: S 6 · M 12 · L 24 · XL 36<br><br><a href=\"handbook://moldframe:guide\">Gjutformsram</a>",
+  "moldframe:moldframe-info-slot": "Form {0}/{1}: {2}",
+  "moldframe:moldframe-error-metal": "Den här gjutformen innehåller fortfarande metall.",
+  "moldframe:moldframe-error-cool": "Låt metallen svalna först.",
+  "moldframe:moldframe-error-incomplete": "Fyll gjutformen helt först.",
+  "moldframe:moldframe-error-full": "Det finns inte tillräckligt med plats i ramen för den här formen.",
+  "moldframe:moldframe-error-unsupported": "Den här gjutformen kan inte användas i ramen.",
+  "moldframe:moldframe-item-contents": "Insatta gjutformar: {0}",
+  "moldframe:guide-title": "Gjutformsram",
+  "moldframe:guide-text": "<strong>Gjutformsram</strong><br>Ramen tar kompatibla brända verktygsformar från grundspelet och moddar med en centrerad botten på 14 × 14 voxlar. Formarna kan staplas så länge det finns plats på höjden. Varje form behåller sin färg och sina gjutregler.<br>Stapelhöjd i voxlar: S 6 · M 12 · L 24 · XL 36<br><br><strong>Sätta i och fylla formar</strong><br>Håll en kompatibel bränd form och använd <hk>rightmouse</hk> för att sätta i den.<br><br>Håll degeln i handen och håll ned <hk>shift</hk>. Använd <hk>rightmouse</hk> på formen du vill fylla.<br><br><strong>Ta ut gjutna delar</strong><br>Låt metallen svalna och härda tillräckligt. Använd <hk>rightmouse</hk> på önskad form med tom aktiv handplats för att ta ut den gjutna delen.<br><br>Engångsformar förbrukas. Återanvändbara formar stannar i ramen och kan fyllas igen. Formar ovanför en förbrukad form glider ner.<br><br><strong>Ta bort tomma formar</strong><br>Håll <hk>ctrl</hk> nedtryckt och använd <hk>rightmouse</hk> på önskad tom form med tom aktiv handplats.<br><br>Formarna kan tas bort i valfri ordning. Formarna ovanför glider automatiskt ner. Formar som fortfarande innehåller metall kan inte tas bort.<br><br><strong>Värme och regn</strong><br>Beröring av heta formar kan orsaka brännskador. Regn kyler bara den översta formen ytterligare. Termisk chock kan spräcka en het form: en del metall går förlorad och resten faller ut som metallbitar.<br><br>En överliggande form skyddar de undre formarna mot direkt regnkylning.<br><br><strong>Flytta ramen</strong><br>När ramen slås sönder sparas formarna, fyllnadsnivåerna och temperaturerna i ramföremålet som faller ut. De återställs när ramen placeras igen."
+}

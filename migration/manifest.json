@@ -1,0 +1,285 @@
+{
+  "sourceRepository": "C:\\Users\\mandi\\source\\repos\\paxelvanilla",
+  "sourceCommit": "3e34a8a35082f1046d274d15927f28c0a9562745",
+  "copiedOn": "2026-11-26",
+  "purpose": "Unmodified reference snapshot for extracting the mold frame into a standalone mod",
+  "fileCount": 69,
+  "files": [
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "6D0294990A1C9763EC0E56D1AAE380F3B3B9E3823D8506B2509156BB2157C389"
+    },
+    {
+      "path": "LICENSE.txt",
+      "sha256": "359017F4E1A97DA781317D22F00C0A7BD8F4623F963F3B4B1F712930F4C37586"
+    },
+    {
+      "path": "paxelvanilla/assets/paxelvanilla/blocktypes/metal/moldframe.json",
+      "sha256": "2249C1D11622079D97BE3C647C81845B5AE30A6EB8F86DB50332CD94B8A29927"
+    },
+    {
+      "path": "paxelvanilla/assets/paxelvanilla/lang/ar.json",
+      "sha256": "C05AB33899BD44C7A9891B351EAE9989B067F925E8250FCE0A94C2386B9C646E"
+    },
+    {
+      "path": "paxelvanilla/assets/paxelvanilla/lang/be.json",
+      "sha256": "8688A6B1226F18E155798A5F50374F6EAD4513A65E6FF55ED9C0F30FBBEB6B2F"
+    },
+    {
+      "path": "paxelvanilla/assets/paxelvanilla/lang/bg.json",
+      "sha256": "A22979284EAA167252E1091CD743D44E6743E25FEEE0A5BAADAE180A5C0FDD42"
+    },
+    {
+      "path": "paxelvanilla/assets/paxelvanilla/lang/cs.json",
+      "sha256": "4BB631C1AF2E1E6D837200505FBB060A8D2377C83B6F492D043FDA381F12E62E"
+    },
+    {
+      "path": "paxelvanilla/assets/paxelvanilla/lang/da.json",
+      "sha256": "111218A927A7D69A716F1FEC2BC89BF30FDE3299748BAF05F5272B70923B8189"
+    },
+    {
+      "path": "paxelvanilla/assets/paxelvanilla/lang/de.json",
+      "sha256": "74F556CC83055FD684E7AD5A8D334825D5FF956CED605A0BF07FEE180CC25F8F"
+    },
+    {
+      "path": "paxelvanilla/assets/paxelvanilla/lang/en.json",
+      "sha256": "D5A7F7BFAA376339666ADEE40D43C80F8B8FEBA9C7829BF5310604E9266CAD57"
+    },
+    {
+      "path": "paxelvanilla/assets/paxelvanilla/lang/eo.json",
+      "sha256": "33C06996D45A252DDA4782532042A25A07A761F6DC30CAA9C9EA14698D284E4B"
+    },
+    {
+      "path": "paxelvanilla/assets/paxelvanilla/lang/es-419.json",
+      "sha256": "334EDD77600D73D491D9E2D539424011F8EA71CE549A9DF366F59A9ECC1B53D0"
+    },
+    {
+      "path": "paxelvanilla/assets/paxelvanilla/lang/es-es.json",
+      "sha256": "F5787F5F247FC06907961869415B6DFCB09E4C8CB60C535F889BADDAD1F047F0"
+    },
+    {
+      "path": "paxelvanilla/assets/paxelvanilla/lang/fi.json",
+      "sha256": "173A84FE1E5702CA833E3C04E8A695810A213D4C82B6C815F6360B869D92A574"
+    },
+    {
+      "path": "paxelvanilla/assets/paxelvanilla/lang/fr.json",
+      "sha256": "1650C6F149EEE73BB47A49A12D5B48BCC795384544043CD70C3B3594FFAE6C1A"
+    },
+    {
+      "path": "paxelvanilla/assets/paxelvanilla/lang/hu.json",
+      "sha256": "18BD9746EB80B83B0EFE1F4C1B599BB436633F911F47B96A8B826C5A3F527BAE"
+    },
+    {
+      "path": "paxelvanilla/assets/paxelvanilla/lang/is.json",
+      "sha256": "45B65D981B35AE0A00C459AF39A38245129BA1830B58B5A7A5B483A02B671A55"
+    },
+    {
+      "path": "paxelvanilla/assets/paxelvanilla/lang/it.json",
+      "sha256": "548E86AB95D6E53EA49722DE123AFA329CD7615074D9703E1DA139F8D52EA5C5"
+    },
+    {
+      "path": "paxelvanilla/assets/paxelvanilla/lang/ja.json",
+      "sha256": "8B5C575EF8C300C57B567A50BABB1CA007532353E4332F4E7C98E65A8351A422"
+    },
+    {
+      "path": "paxelvanilla/assets/paxelvanilla/lang/ko.json",
+      "sha256": "3DD80474654CE0B0192E98C25BAAC74852AD008C8BC8FC9A98D33F2EA0F56397"
+    },
+    {
+      "path": "paxelvanilla/assets/paxelvanilla/lang/lt.json",
+      "sha256": "76AFEAF856A9E46FB3C4D061A5CF759C313C2B596E45B73CE97B8B1545BEA03F"
+    },
+    {
+      "path": "paxelvanilla/assets/paxelvanilla/lang/nl.json",
+      "sha256": "1C908A5BA9991C4E55EF6FEA21D75BC7E72C980EFC5B783D77DD695C73E9F672"
+    },
+    {
+      "path": "paxelvanilla/assets/paxelvanilla/lang/no.json",
+      "sha256": "190BE8AFF59C40610FA3B865699D0C9C60FFB59AE5433EF181574D1F6E268928"
+    },
+    {
+      "path": "paxelvanilla/assets/paxelvanilla/lang/pl.json",
+      "sha256": "8B26DA405B178EA3EFF7736409E5750A84CF564ACD3A57CDB4101F53993E92D6"
+    },
+    {
+      "path": "paxelvanilla/assets/paxelvanilla/lang/pt-br.json",
+      "sha256": "838B419D9246160362BB24A8066105B7D6F64C960EC81E1D4944E3B7777B5EF0"
+    },
+    {
+      "path": "paxelvanilla/assets/paxelvanilla/lang/pt-pt.json",
+      "sha256": "3765666E0FCC4B6F27FE1C20230EB6487BD82FCC15E3BDE7A975803BF8561750"
+    },
+    {
+      "path": "paxelvanilla/assets/paxelvanilla/lang/ro.json",
+      "sha256": "D3C12CF3C25514F2F69C8A43EB2F9E70FA2C3E34FED57E8F1BAADC2BC36A38D6"
+    },
+    {
+      "path": "paxelvanilla/assets/paxelvanilla/lang/ru.json",
+      "sha256": "050994DB1487FB90308D9A60EA0AFADC5045AC382762B60F74625C9440D9DAB7"
+    },
+    {
+      "path": "paxelvanilla/assets/paxelvanilla/lang/sk.json",
+      "sha256": "539BA68BD99793B510257BC62B64FB356B2E1090DF716AABE18995732F044DB4"
+    },
+    {
+      "path": "paxelvanilla/assets/paxelvanilla/lang/sr.json",
+      "sha256": "5920A4CB7F93DA89A3266AD57459046C8FD18BE22F39F761BAA9C932C660AF40"
+    },
+    {
+      "path": "paxelvanilla/assets/paxelvanilla/lang/sv-se.json",
+      "sha256": "4A726E5C409C78D9AC9D48C67CC2B132CA3C6286E0CEBB129AC5947424245140"
+    },
+    {
+      "path": "paxelvanilla/assets/paxelvanilla/lang/th.json",
+      "sha256": "64E7DABD0116C63A2B727BFC023C6EF5C6C6B1A9A853B78AD4087B26463F965C"
+    },
+    {
+      "path": "paxelvanilla/assets/paxelvanilla/lang/tr.json",
+      "sha256": "BE54F4BD010258B606EC40E288AFA2739D21BDB6121F5FB7AC17F0B025F35710"
+    },
+    {
+      "path": "paxelvanilla/assets/paxelvanilla/lang/uk.json",
+      "sha256": "5EBEC3D98F23C1434027FCC651D06E33140DEA6A322FF0B7AA8BAE2716A834BB"
+    },
+    {
+      "path": "paxelvanilla/assets/paxelvanilla/lang/vi.json",
+      "sha256": "02601CDA703B55DCC5A8A0B2136CF08FFCBE615480AA5862C405DD2CE4D4825C"
+    },
+    {
+      "path": "paxelvanilla/assets/paxelvanilla/lang/zh-cn.json",
+      "sha256": "373330497FC50638759E57323DE05B42F94A02FF3AC8758A8C5D9AC286C69E9F"
+    },
+    {
+      "path": "paxelvanilla/assets/paxelvanilla/lang/zh-tw.json",
+      "sha256": "BDD06BD337A886B9437D5B8F7D039BD1627FA9396B78CBC944DE6A3A13CF6942"
+    },
+    {
+      "path": "paxelvanilla/assets/paxelvanilla/recipes/grid/moldframe.json",
+      "sha256": "EB1A4E415B7023A61634CE03E5B90CFE1244A5A25121E2A506E9312FBA4AEB55"
+    },
+    {
+      "path": "paxelvanilla/assets/paxelvanilla/shapes/block/metal/moldframe/moldframe.json",
+      "sha256": "1B5ECD9F21F9E8D230D96058D0F6519B9E752783E48F3875C9D93230667E0F43"
+    },
+    {
+      "path": "paxelvanilla/modicon.png",
+      "sha256": "34721603EE8ED493907679CF35DF5DB3CA8D09738E870F5E63066420994B5775"
+    },
+    {
+      "path": "paxelvanilla/modinfo.json",
+      "sha256": "10000D33C05B12DEA31EB16C3535CF1DC21D617D893F66619F05EACCE96D119B"
+    },
+    {
+      "path": "paxelvanilla/paxelvanilla.csproj",
+      "sha256": "4698A08FB3D1281450FCB73D9BFB663F965635271C3FFA2D6BE9F451FFDE0B38"
+    },
+    {
+      "path": "paxelvanilla/src/block/BlockEntityMoldFrame.cs",
+      "sha256": "48F8B8289B72FE426E04219FC7AE76F0FBC054A8D9E9ACFB0D8C4EB2D36EBD49"
+    },
+    {
+      "path": "paxelvanilla/src/block/BlockMoldFrame.cs",
+      "sha256": "28D704C2B23C90E5940CF3BE02696B1E2C2BEBCF59B98873CD7ADD30A9212055"
+    },
+    {
+      "path": "paxelvanilla/src/block/BlockMoldFrameRendering.cs",
+      "sha256": "598C678EE34EABEE5B416C9BC3AEC9D72619DAF35A7EDE8D2F47092EB0047CF2"
+    },
+    {
+      "path": "paxelvanilla/src/block/BlockPaxelToolMold.cs",
+      "sha256": "CFCA66CEA859A4629F43D61E8AB13B717354DF5D170399D41F5D9FE1232C8B65"
+    },
+    {
+      "path": "paxelvanilla/src/compat/XSkillsCastingCompatibility.cs",
+      "sha256": "7BE96FA39E95B6529C08BD70E9803FB39BAAFB35FDABF2BE7207FEFF69C0AA28"
+    },
+    {
+      "path": "paxelvanilla/src/compat/XSkillsCompatibility.cs",
+      "sha256": "83D231D82DFD86A018879AB950F3CDEACDA94167E968631D19D8CE8AD4531354"
+    },
+    {
+      "path": "paxelvanilla/src/config/Config.cs",
+      "sha256": "F817FD4D37F4B9C97B7A2BCC1D5537433A8D88348C39896E468DAC8CE69E1797"
+    },
+    {
+      "path": "paxelvanilla/src/config/MiningModeConfig.cs",
+      "sha256": "5441CB2FE4448173A8DE70BADB9B07AE60CC92176C7FA803F055A2E2BA396393"
+    },
+    {
+      "path": "paxelvanilla/src/config/ModConfig.cs",
+      "sha256": "7BDA5E1EB7BABAFA0891D355E7766219FC2C680D254F394E7BC4CBD27245D2EA"
+    },
+    {
+      "path": "paxelvanilla/src/system/Core.cs",
+      "sha256": "ADCE1D04C5458FF5823CBFF95191CBED2EDBE061F2F7F136EB21CC262417B8AB"
+    },
+    {
+      "path": "paxelvanilla/src/system/MoldFrameHandbookSystem.cs",
+      "sha256": "24CFC9ED5ED32139C95BB31C9FF52ED37AE7FA5744767E6EBFDBF319AFD58B81"
+    },
+    {
+      "path": "README.md",
+      "sha256": "39D2D4BD6C8036A342B0C39EF4003D16368A7F4D0B79E955DB8AE473DB5F5978"
+    },
+    {
+      "path": "tests/CompatibilityChecks/CastingChecks.cs",
+      "sha256": "012FF45FE94EEB1429A4B2B71DC14554C76F43690FA984F930F01188668F6C10"
+    },
+    {
+      "path": "tests/CompatibilityChecks/CompatibilityChecks.csproj",
+      "sha256": "95D486706112F8B933D480A535F1CAB15C49610A76E63EBC600068C4503AD796"
+    },
+    {
+      "path": "tests/CompatibilityChecks/Fixtures.cs",
+      "sha256": "6947FD770C3D23B68B5AD23820A83FB326618D6F6D191511895E7EEA8556566C"
+    },
+    {
+      "path": "tests/CompatibilityChecks/FrameGuiChecks.cs",
+      "sha256": "5A09FDD925D293169C1CB61E0578760B5851F05002783CB09A142746E3E0CC58"
+    },
+    {
+      "path": "tests/CompatibilityChecks/FrameHandbookChecks.cs",
+      "sha256": "A9A01B79548C6712BC2A466593EB4713B94F59FF34CCB85DFD3E76B1A7E2A1BC"
+    },
+    {
+      "path": "tests/CompatibilityChecks/FrameTooltipChecks.cs",
+      "sha256": "23CCAF1270743907C8EE26DAA395C89E597D6093627C0D2FDD6B12FEB863AA57"
+    },
+    {
+      "path": "tests/CompatibilityChecks/HandbookChecks.cs",
+      "sha256": "F37B4D9F3856CD27C8B652C0E0D4504ABEBE9A03B56DEBD95B5408A1B0E38A79"
+    },
+    {
+      "path": "tests/CompatibilityChecks/MixedMoldChecks.cs",
+      "sha256": "E5707C310BD5177C55579F2A324C1ECA6E14008445B10F5DD14FC07E4D7278A3"
+    },
+    {
+      "path": "tests/CompatibilityChecks/MoldConfigChecks.cs",
+      "sha256": "D7D1E4537F3B7EC01D4D6F82422E16D8F36E216BA6BFD49C30777596A2D0B653"
+    },
+    {
+      "path": "tests/CompatibilityChecks/MoldFrameChecks.cs",
+      "sha256": "6F47AC11D4B7A754076C651A6C44151D5246F397E13B738C39FACD550C153481"
+    },
+    {
+      "path": "tests/CompatibilityChecks/MoldSelectionChecks.cs",
+      "sha256": "9545608BE0CD9D00EB0B37E9B421E32B9B7D993CE581B141903787501616FE8C"
+    },
+    {
+      "path": "tests/CompatibilityChecks/Program.cs",
+      "sha256": "28948CC1646CF9EAC4E28484634B4F79BCA305CE2EE1085B348BD3CE7B65F21B"
+    },
+    {
+      "path": "tests/CompatibilityChecks/ShapeAssetChecks.cs",
+      "sha256": "63CD8D7A2C987E8785E17871EA43D1F280E6E479128F41E6B184272F9AE1C06B"
+    },
+    {
+      "path": "TODO.md",
+      "sha256": "731FDE09A5DD522D0726D7633BB7740067878745AC1CF69B39A307FCB1D718E6"
+    },
+    {
+      "path": "paxelvanilla/assets/paxelvanilla/config/handbook/paxel-guide.json",
+      "sha256": "95572F25C66FB98BD7779BCA2CCDCCAEF64F53AAB0D5527B7CFF660D0C41D3A2"
+    }
+  ]
+}

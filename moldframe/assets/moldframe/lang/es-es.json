@@ -1,0 +1,18 @@
+{
+  "game:tabname-moldframe": "Mold Frame",
+  "moldframe:block-moldframe-iron-s": "Marco de moldes (S)",
+  "moldframe:block-moldframe-iron-m": "Marco de moldes (M)",
+  "moldframe:block-moldframe-iron-l": "Marco de moldes (L)",
+  "moldframe:block-moldframe-iron-xl": "Marco de moldes (XL)",
+  "moldframe:moldframe-handbook-title": "Marco de moldes",
+  "moldframe:moldframe-handbook-text": "El marco admite moldes de herramientas cocidos compatibles del juego base y de mods con una base centrada de 14 × 14 vóxeles. Se pueden apilar mientras quede altura suficiente. Cada molde conserva su color y sus reglas de fundición.<br>Altura de la pila en vóxeles: S 6 · M 12 · L 24 · XL 36<br><br><a href=\"handbook://moldframe:guide\">Marco de moldes</a>",
+  "moldframe:moldframe-info-slot": "Molde {0}/{1}: {2}",
+  "moldframe:moldframe-error-metal": "Este molde todavía contiene metal.",
+  "moldframe:moldframe-error-cool": "Primero deja enfriar el metal.",
+  "moldframe:moldframe-error-incomplete": "Primero llena el molde por completo.",
+  "moldframe:moldframe-error-full": "No hay espacio suficiente en el marco para este molde.",
+  "moldframe:moldframe-error-unsupported": "Este molde no se puede usar en el marco.",
+  "moldframe:moldframe-item-contents": "Moldes insertados: {0}",
+  "moldframe:guide-title": "Marco de moldes",
+  "moldframe:guide-text": "<strong>Marco de moldes</strong><br>El marco admite moldes de herramientas cocidos compatibles del juego base y de mods con una base centrada de 14 × 14 vóxeles. Se pueden apilar mientras quede altura suficiente. Cada molde conserva su color y sus reglas de fundición.<br>Altura de la pila en vóxeles: S 6 · M 12 · L 24 · XL 36<br><br><strong>Insertar y llenar moldes</strong><br>Usa <hk>rightmouse</hk> con un molde cocido compatible para insertarlo.<br><br>Con el crisol en la mano, mantén <hk>shift</hk> y usa <hk>rightmouse</hk> sobre el molde que quieras llenar.<br><br><strong>Recoger piezas fundidas</strong><br>Deja que el metal se enfríe y endurezca lo suficiente. Con la ranura de mano activa vacía, usa <hk>rightmouse</hk> sobre el molde deseado para recoger la pieza fundida.<br><br>Los moldes de un solo uso se consumen. Los reutilizables permanecen en el bastidor y pueden llenarse de nuevo. Los moldes situados encima de uno consumido descienden.<br><br><strong>Retirar moldes vacíos</strong><br>Mantén <hk>ctrl</hk> y usa <hk>rightmouse</hk> sobre el molde vacío deseado con la ranura de mano activa vacía.<br><br>Puedes retirarlos en cualquier orden. Los moldes superiores descienden automáticamente. No se pueden retirar moldes que aún contengan metal.<br><br><strong>Calor y lluvia</strong><br>Tocar moldes calientes puede causar quemaduras. La lluvia solo enfría adicionalmente el molde superior. El choque térmico puede romper un molde caliente: parte del metal se pierde y el resto cae como fragmentos metálicos.<br><br>Un molde superior protege a los inferiores del enfriamiento directo por la lluvia.<br><br><strong>Mover el bastidor</strong><br>Al romper el bastidor, sus moldes, niveles de llenado y temperaturas se guardan en el objeto recogido. Se restauran al volver a colocarlo."
+}

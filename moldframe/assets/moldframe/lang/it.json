@@ -1,0 +1,18 @@
+{
+  "game:tabname-moldframe": "Mold Frame",
+  "moldframe:block-moldframe-iron-s": "Telaio per stampi (S)",
+  "moldframe:block-moldframe-iron-m": "Telaio per stampi (M)",
+  "moldframe:block-moldframe-iron-l": "Telaio per stampi (L)",
+  "moldframe:block-moldframe-iron-xl": "Telaio per stampi (XL)",
+  "moldframe:moldframe-handbook-title": "Telaio per stampi",
+  "moldframe:moldframe-handbook-text": "Il telaio accoglie stampi cotti compatibili per utensili del gioco base e delle mod con una base centrata di 14 × 14 voxel. Si possono impilare entro l’altezza disponibile. Ogni stampo conserva il colore e le proprie regole di colata.<br>Altezza della pila in voxel: S 6 · M 12 · L 24 · XL 36<br><br><a href=\"handbook://moldframe:guide\">Telaio per stampi</a>",
+  "moldframe:moldframe-info-slot": "Stampo {0}/{1}: {2}",
+  "moldframe:moldframe-error-metal": "Questo stampo contiene ancora metallo.",
+  "moldframe:moldframe-error-cool": "Lascia prima raffreddare il metallo.",
+  "moldframe:moldframe-error-incomplete": "Riempi prima completamente lo stampo.",
+  "moldframe:moldframe-error-full": "Nel telaio non c’è abbastanza spazio per questo stampo.",
+  "moldframe:moldframe-error-unsupported": "Questo stampo non può essere usato nel telaio.",
+  "moldframe:moldframe-item-contents": "Stampi contenuti: {0}",
+  "moldframe:guide-title": "Telaio per stampi",
+  "moldframe:guide-text": "<strong>Telaio per stampi</strong><br>Il telaio accoglie stampi cotti compatibili per utensili del gioco base e delle mod con una base centrata di 14 × 14 voxel. Si possono impilare entro l’altezza disponibile. Ogni stampo conserva il colore e le proprie regole di colata.<br>Altezza della pila in voxel: S 6 · M 12 · L 24 · XL 36<br><br><strong>Inserire e riempire gli stampi</strong><br>Usa <hk>rightmouse</hk> con uno stampo cotto compatibile per inserirlo.<br><br>Con il crogiolo in mano, tieni premuto <hk>shift</hk> e usa <hk>rightmouse</hk> sullo stampo che vuoi riempire.<br><br><strong>Raccogliere i pezzi colati</strong><br>Lascia raffreddare e indurire sufficientemente il metallo. Con lo slot della mano attiva vuoto, usa <hk>rightmouse</hk> sullo stampo desiderato per raccogliere il pezzo colato.<br><br>Gli stampi monouso vengono consumati. Quelli riutilizzabili restano nel telaio e possono essere riempiti di nuovo. Gli stampi sopra uno stampo consumato scendono.<br><br><strong>Rimuovere gli stampi vuoti</strong><br>Tieni premuto <hk>ctrl</hk> e usa <hk>rightmouse</hk> sullo stampo vuoto desiderato con lo slot della mano attiva vuoto.<br><br>Puoi rimuoverli in qualsiasi ordine. Gli stampi superiori scendono automaticamente. Non è possibile rimuovere stampi che contengono ancora metallo.<br><br><strong>Calore e pioggia</strong><br>Toccare stampi caldi può causare ustioni. La pioggia raffredda ulteriormente solo lo stampo più in alto. Lo shock termico può romperlo: parte del metallo va persa, mentre il resto cade sotto forma di frammenti metallici.<br><br>Uno stampo superiore protegge quelli inferiori dal raffreddamento diretto della pioggia.<br><br><strong>Spostare il telaio</strong><br>Rompendo il telaio, gli stampi, i livelli di riempimento e le temperature vengono conservati nell’oggetto raccolto. Vengono ripristinati quando il telaio viene posizionato di nuovo."
+}

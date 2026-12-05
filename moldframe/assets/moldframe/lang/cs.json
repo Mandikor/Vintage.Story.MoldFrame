@@ -1,0 +1,18 @@
+{
+  "game:tabname-moldframe": "Mold Frame",
+  "moldframe:block-moldframe-iron-s": "Rám na licí formy (S)",
+  "moldframe:block-moldframe-iron-m": "Rám na licí formy (M)",
+  "moldframe:block-moldframe-iron-l": "Rám na licí formy (L)",
+  "moldframe:block-moldframe-iron-xl": "Rám na licí formy (XL)",
+  "moldframe:moldframe-handbook-title": "Rám na licí formy",
+  "moldframe:moldframe-handbook-text": "Rám přijímá kompatibilní vypálené nástrojové formy ze základní hry i modů s vycentrovanou základnou 14 × 14 voxelů. Formy lze skládat podle volné výšky. Každá si zachovává barvu a pravidla odlévání.<br>Výška stohu ve voxelech: S 6 · M 12 · L 24 · XL 36<br><br><a href=\"handbook://moldframe:guide\">Rám na licí formy</a>",
+  "moldframe:moldframe-info-slot": "Forma {0}/{1}: {2}",
+  "moldframe:moldframe-error-metal": "Tato forma stále obsahuje kov.",
+  "moldframe:moldframe-error-cool": "Nejprve nechte kov vychladnout.",
+  "moldframe:moldframe-error-incomplete": "Nejprve formu zcela naplňte.",
+  "moldframe:moldframe-error-full": "V rámu není dost místa pro tuto formu.",
+  "moldframe:moldframe-error-unsupported": "Tuto formu nelze použít v rámu na formy.",
+  "moldframe:moldframe-item-contents": "Vložené licí formy: {0}",
+  "moldframe:guide-title": "Rám na licí formy",
+  "moldframe:guide-text": "<strong>Rám na licí formy</strong><br>Rám přijímá kompatibilní vypálené nástrojové formy ze základní hry i modů s vycentrovanou základnou 14 × 14 voxelů. Formy lze skládat podle volné výšky. Každá si zachovává barvu a pravidla odlévání.<br>Výška stohu ve voxelech: S 6 · M 12 · L 24 · XL 36<br><br><strong>Vkládání a plnění forem</strong><br>Podporovanou vypálenou formu vlož pomocí <hk>rightmouse</hk>.<br><br>Drž kelímek, podrž <hk>shift</hk> a použij <hk>rightmouse</hk> na vybranou formu, aby se naplnila pouze ona.<br><br><strong>Vyzvednutí odlitků</strong><br>Nech kov dostatečně vychladnout a ztvrdnout. S prázdným aktivním slotem ruky použij <hk>rightmouse</hk> na požadovanou formu a vyzvedni hotový odlitek.<br><br>Jednorázové formy se spotřebují. Opakovaně použitelné formy zůstávají v rámu a lze je znovu naplnit. Formy nad spotřebovanou formou se sesunou dolů.<br><br><strong>Vyjímání prázdných forem</strong><br>Podrž <hk>ctrl</hk> a použij <hk>rightmouse</hk> na požadovanou prázdnou formu s prázdným aktivním slotem ruky.<br><br>Formy lze vyjímat v libovolném pořadí. Vyšší formy se automaticky sesunou dolů. Formy, které stále obsahují kov, nelze vyjmout.<br><br><strong>Žár a déšť</strong><br>Dotyk horkých forem může způsobit popálení. Déšť dodatečně chladí pouze nejvyšší formu. Tepelný šok ji může rozbít: část kovu se ztratí a zbytek vypadne jako kousky kovu.<br><br>Forma nahoře chrání nižší formy před přímým ochlazováním deštěm.<br><br><strong>Přemístění rámu</strong><br>Při rozbití rámu se formy, úrovně naplnění a teploty uloží do vypadlého předmětu rámu. Po opětovném umístění se obnoví."
+}

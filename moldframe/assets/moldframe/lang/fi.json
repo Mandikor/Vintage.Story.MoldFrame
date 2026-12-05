@@ -1,0 +1,18 @@
+{
+  "game:tabname-moldframe": "Mold Frame",
+  "moldframe:block-moldframe-iron-s": "Muottikehikko (S)",
+  "moldframe:block-moldframe-iron-m": "Muottikehikko (M)",
+  "moldframe:block-moldframe-iron-l": "Muottikehikko (L)",
+  "moldframe:block-moldframe-iron-xl": "Muottikehikko (XL)",
+  "moldframe:moldframe-handbook-title": "Muottikehikko",
+  "moldframe:moldframe-handbook-text": "Kehikkoon sopivat peruspelin ja modien yhteensopivat poltetut työkalumuotit, joiden keskitetty pohja on 14 × 14 vokselia. Muotteja voi pinota vapaan korkeuden mukaan. Jokainen muotti säilyttää värinsä ja valusääntönsä.<br>Pinon enimmäiskorkeus vokseleina: S 6 · M 12 · L 24 · XL 36<br><br><a href=\"handbook://moldframe:guide\">Muottikehikko</a>",
+  "moldframe:moldframe-info-slot": "Muotti {0}/{1}: {2}",
+  "moldframe:moldframe-error-metal": "Tässä muotissa on vielä metallia.",
+  "moldframe:moldframe-error-cool": "Anna metallin ensin jäähtyä.",
+  "moldframe:moldframe-error-incomplete": "Täytä muotti ensin kokonaan.",
+  "moldframe:moldframe-error-full": "Muottikehikossa ei ole riittävästi tilaa tälle muotille.",
+  "moldframe:moldframe-error-unsupported": "Tätä muottia ei voi käyttää muottikehikossa.",
+  "moldframe:moldframe-item-contents": "Sisällä olevat muotit: {0}",
+  "moldframe:guide-title": "Muottikehikko",
+  "moldframe:guide-text": "<strong>Muottikehikko</strong><br>Kehikkoon sopivat peruspelin ja modien yhteensopivat poltetut työkalumuotit, joiden keskitetty pohja on 14 × 14 vokselia. Muotteja voi pinota vapaan korkeuden mukaan. Jokainen muotti säilyttää värinsä ja valusääntönsä.<br>Pinon enimmäiskorkeus vokseleina: S 6 · M 12 · L 24 · XL 36<br><br><strong>Muottien lisääminen ja täyttäminen</strong><br>Lisää tuettu poltettu muotti painamalla <hk>rightmouse</hk>.<br><br>Pidä upokasta kädessä ja täytä vain haluamasi muotti pitämällä <hk>shift</hk> pohjassa ja painamalla <hk>rightmouse</hk>.<br><br><strong>Valukappaleiden ottaminen</strong><br>Anna metallin jäähtyä ja kovettua riittävästi. Ota valmis valukappale painamalla <hk>rightmouse</hk> halutun muotin kohdalla, kun aktiivinen käsipaikka on tyhjä.<br><br>Kertakäyttömuotit kuluvat käytössä. Uudelleenkäytettävät muotit jäävät kehikkoon ja voidaan täyttää uudelleen. Kuluneen muotin yläpuolella olevat muotit liukuvat alas.<br><br><strong>Tyhjien muottien poistaminen</strong><br>Pidä <hk>ctrl</hk> painettuna ja paina <hk>rightmouse</hk> halutun tyhjän muotin kohdalla aktiivisen käsipaikan ollessa tyhjä.<br><br>Muotit voi poistaa missä tahansa järjestyksessä. Yläpuoliset muotit liukuvat automaattisesti alas. Metallia sisältäviä muotteja ei voi poistaa.<br><br><strong>Kuumuus ja sade</strong><br>Kuumaan muottiin koskeminen voi aiheuttaa palovammoja. Sade jäähdyttää lisää vain ylintä muottia. Lämpöshokki voi rikkoa kuuman muotin: osa metallista menetetään ja loput putoavat metallipalasina.<br><br>Yläpuolinen muotti suojaa alempia muotteja suoralta sadejäähdytykseltä.<br><br><strong>Kehikon siirtäminen</strong><br>Kun kehikko rikotaan, muotit, täyttömäärät ja lämpötilat tallentuvat pudonneeseen kehikkoesineeseen. Ne palautuvat, kun kehikko asetetaan uudelleen."
+}

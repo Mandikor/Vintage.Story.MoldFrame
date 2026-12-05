@@ -1,0 +1,76 @@
+{
+	"code": "moldframe",
+
+  "class": "MoldFrame",
+  "entityClass": "MoldFrame",
+  "maxStackSize": 4,
+  "entityBehaviors": [{ "name": "TemperatureSensitive" }],
+  "attributes": {
+    "handbook": {
+      "extraSections": [
+        {
+          "title": "moldframe:moldframe-handbook-title",
+          "text": "moldframe:moldframe-handbook-text"
+        }
+      ]
+    }
+  },
+
+	"behaviors": [
+		{ "name": "Lockable" },
+		{ "name": "UnstableFalling" }
+	],
+
+	"variantgroups": [
+		{ "code": "metal", "states": ["iron"] },
+		{ "code": "size", "states": ["s", "m", "l", "xl"] }
+	],
+
+	"shape": { "base": "moldframe:block/metal/moldframe/moldframe-{size}" },
+
+	"heldTpIdleAnimation": "holdbothhandslarge",
+	"heldRightReadyAnimation": "heldblockready",
+	"heldTpUseAnimation": "twohandplaceblock",
+
+	"tpHandTransformByType": {
+		"*-s": {
+			"translation": { "x": -0.81, "y": -1.17, "z": -0.75 },
+			"rotation": { "x": -82, "y": 23, "z": -103 },
+			"scale": 0.46
+		},
+		"*": {
+			"translation": { "x": -0.49, "y": -1.31, "z": -0.85 },
+			"rotation": { "x": -82, "y": 23, "z": -103 },
+			"scale": 0.46
+		}
+	},
+
+	"textures": {
+		"copper4": {"base": "game:block/metal/sheet-plain/{metal}4" },
+		"copper1": {"base": "game:block/metal/sheet/{metal}1" },
+		"plain1": {"base": "game:block/wood/carved/acacia/normal/plain1" }
+	},
+
+	"creativeinventory": { "moldframe": ["*"] },
+
+	"drawtype": "json",
+
+	"blockmaterial": "Metal",
+
+	"sidesolid": { "all": false },
+
+	"sideopaque": { "all": false },
+
+	"resistance": 3,
+
+	"lightAbsorption": 0,
+
+	"collisionSelectionBoxByType": {
+		"*-s": { "x1": 0.04, "y1": 0, "z1": 0.04, "x2": 0.96, "y2": 0.47, "z2": 0.96 },
+		"*-m": { "x1": 0.04, "y1": 0, "z1": 0.04, "x2": 0.96, "y2": 0.845, "z2": 0.96 },
+		"*-l": { "x1": 0.04, "y1": 0, "z1": 0.04, "x2": 0.96, "y2": 1.595, "z2": 0.96 },
+		"*-xl": { "x1": 0.04, "y1": 0, "z1": 0.04, "x2": 0.96, "y2": 2.345, "z2": 0.96 }
+	},
+
+	"sounds": { "hit": "game:block/chandelier-hit", "break": "game:block/chandelier-break" }
+}

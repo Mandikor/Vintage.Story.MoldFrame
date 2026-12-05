@@ -1,0 +1,18 @@
+{
+  "game:tabname-moldframe": "Mold Frame",
+  "moldframe:block-moldframe-iron-s": "Støbeformsramme (S)",
+  "moldframe:block-moldframe-iron-m": "Støbeformsramme (M)",
+  "moldframe:block-moldframe-iron-l": "Støbeformsramme (L)",
+  "moldframe:block-moldframe-iron-xl": "Støbeformsramme (XL)",
+  "moldframe:moldframe-handbook-title": "Støbeformsramme",
+  "moldframe:moldframe-handbook-text": "Rammen tager kompatible brændte værktøjsforme fra grundspillet og mods med en centreret bund på 14 × 14 voxler. Formene kan stables, så længe der er plads i højden. Hver form bevarer sin farve og sine støberegler.<br>Stakhøjde i voxler: S 6 · M 12 · L 24 · XL 36<br><br><a href=\"handbook://moldframe:guide\">Støbeformsramme</a>",
+  "moldframe:moldframe-info-slot": "Form {0}/{1}: {2}",
+  "moldframe:moldframe-error-metal": "Denne støbeform indeholder stadig metal.",
+  "moldframe:moldframe-error-cool": "Lad først metallet køle af.",
+  "moldframe:moldframe-error-incomplete": "Fyld først støbeformen helt.",
+  "moldframe:moldframe-error-full": "Der er ikke plads nok i rammen til denne støbeform.",
+  "moldframe:moldframe-error-unsupported": "Denne støbeform kan ikke bruges i rammen.",
+  "moldframe:moldframe-item-contents": "Indsatte støbeforme: {0}",
+  "moldframe:guide-title": "Støbeformsramme",
+  "moldframe:guide-text": "<strong>Støbeformsramme</strong><br>Rammen tager kompatible brændte værktøjsforme fra grundspillet og mods med en centreret bund på 14 × 14 voxler. Formene kan stables, så længe der er plads i højden. Hver form bevarer sin farve og sine støberegler.<br>Stakhøjde i voxler: S 6 · M 12 · L 24 · XL 36<br><br><strong>Indsæt og fyld forme</strong><br>Hold en understøttet brændt form, og brug <hk>rightmouse</hk> for at sætte den i.<br><br>Hold diglen og <hk>shift</hk> nede, og brug <hk>rightmouse</hk> på den ønskede form for kun at fylde den.<br><br><strong>Tag støbte dele ud</strong><br>Lad metallet køle af og hærde tilstrækkeligt. Brug <hk>rightmouse</hk> på den ønskede form med en tom aktiv håndplads for at tage den støbte del ud.<br><br>Engangsforme forbruges. Genanvendelige forme bliver i rammen og kan fyldes igen. Forme over en forbrugt form glider ned.<br><br><strong>Fjern tomme forme</strong><br>Hold <hk>ctrl</hk> nede, og brug <hk>rightmouse</hk> på den ønskede tomme form med en tom aktiv håndplads.<br><br>Formene kan fjernes i vilkårlig rækkefølge. De øverste forme glider automatisk ned. Forme, der stadig indeholder metal, kan ikke fjernes.<br><br><strong>Varme og regn</strong><br>Berøring af varme forme kan give brandskade. Regn afkøler kun den øverste form yderligere. Termisk chok kan få en varm form til at briste: noget metal går tabt, og resten falder ud som metalstumper.<br><br>En overliggende form beskytter de nederste forme mod direkte regnafkøling.<br><br><strong>Flyt rammen</strong><br>Når rammen brydes, gemmes formene, fyldningsniveauerne og temperaturerne i den tabte rammegenstand. De gendannes, når rammen placeres igen."
+}

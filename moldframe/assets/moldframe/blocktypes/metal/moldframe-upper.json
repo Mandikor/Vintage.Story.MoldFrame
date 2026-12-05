@@ -1,0 +1,13 @@
+{
+  "code": "moldframe-upper",
+  "class": "MoldFrameCollisionTop",
+  "attributes": { "frameOffset": 1 },
+  "shape": { "base": "game:block/basic/nothing" },
+  "drawtype": "json",
+  "blockmaterial": "Metal",
+  "sidesolid": { "all": false },
+  "sideopaque": { "all": false },
+  "lightAbsorption": 0,
+  "handbook": { "exclude": true },
+  "drops": []
+}

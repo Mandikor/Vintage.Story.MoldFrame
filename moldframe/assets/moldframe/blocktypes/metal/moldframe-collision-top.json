@@ -1,0 +1,12 @@
+{
+  "code": "moldframe-collision-top",
+  "class": "MoldFrameCollisionTop",
+  "shape": { "base": "game:block/basic/nothing" },
+  "drawtype": "json",
+  "blockmaterial": "Metal",
+  "sidesolid": { "all": false },
+  "sideopaque": { "all": false },
+  "lightAbsorption": 0,
+  "handbook": { "exclude": true },
+  "drops": []
+}

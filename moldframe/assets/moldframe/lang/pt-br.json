@@ -1,0 +1,18 @@
+{
+  "game:tabname-moldframe": "Mold Frame",
+  "moldframe:block-moldframe-iron-s": "Estrutura de moldes (S)",
+  "moldframe:block-moldframe-iron-m": "Estrutura de moldes (M)",
+  "moldframe:block-moldframe-iron-l": "Estrutura de moldes (L)",
+  "moldframe:block-moldframe-iron-xl": "Estrutura de moldes (XL)",
+  "moldframe:moldframe-handbook-title": "Estrutura de moldes",
+  "moldframe:moldframe-handbook-text": "A estrutura aceita moldes de ferramentas queimados compatíveis do jogo base e de mods com uma base centralizada de 14 × 14 voxels. Eles podem ser empilhados enquanto houver altura livre. Cada molde mantém sua cor e regras de fundição.<br>Altura da pilha em voxels: S 6 · M 12 · L 24 · XL 36<br><br><a href=\"handbook://moldframe:guide\">Estrutura de moldes</a>",
+  "moldframe:moldframe-info-slot": "Molde {0}/{1}: {2}",
+  "moldframe:moldframe-error-metal": "Este molde ainda contém metal.",
+  "moldframe:moldframe-error-cool": "Deixe o metal esfriar primeiro.",
+  "moldframe:moldframe-error-incomplete": "Preencha o molde completamente primeiro.",
+  "moldframe:moldframe-error-full": "Não há espaço suficiente na estrutura para este molde.",
+  "moldframe:moldframe-error-unsupported": "Este molde não pode ser usado na estrutura.",
+  "moldframe:moldframe-item-contents": "Moldes inseridos: {0}",
+  "moldframe:guide-title": "Estrutura de moldes",
+  "moldframe:guide-text": "<strong>Estrutura de moldes</strong><br>A estrutura aceita moldes de ferramentas queimados compatíveis do jogo base e de mods com uma base centralizada de 14 × 14 voxels. Eles podem ser empilhados enquanto houver altura livre. Cada molde mantém sua cor e regras de fundição.<br>Altura da pilha em voxels: S 6 · M 12 · L 24 · XL 36<br><br><strong>Inserir e encher moldes</strong><br>Segure um molde queimado compatível e use <hk>rightmouse</hk> para inseri-lo.<br><br>Com o cadinho na mão, segure <hk>shift</hk> e use <hk>rightmouse</hk> no molde que quer preencher.<br><br><strong>Retirar peças fundidas</strong><br>Deixa o metal esfriar e endurecer suficientemente. Com o espaço da mão ativa vazio, usa <hk>rightmouse</hk> no molde pretendido para coletar a peça fundida.<br><br>Os moldes de uso única são consumidos. Os reutilizáveis ficam na estrutura e podem ser enchidos novamente. Os moldes acima de um molde consumido descem.<br><br><strong>Retirar moldes vazios</strong><br>Mantém <hk>ctrl</hk> e usa <hk>rightmouse</hk> no molde vazio pretendido, com o espaço da mão ativa vazio.<br><br>Podes retirá-los por qualquer ordem. Os moldes superiores descem automaticamente. Não é possível retirar moldes que ainda contenham metal.<br><br><strong>Calor e chuva</strong><br>Tocar em moldes quentes pode causar queimaduras. A chuva só esfria adicionalmente o molde superior. O choque térmico pode quebrar um molde quente: parte do metal perde-se e o restante cai como fragmentos metálicos.<br><br>Um molde superior protege os inferiores do resfriamento direto pela chuva.<br><br><strong>Mover a estrutura</strong><br>Ao partir a estrutura, os moldes, níveis de enchimento e temperaturas ficam guardados no objeto coletado. São restaurados quando a estrutura é colocada novamente."
+}

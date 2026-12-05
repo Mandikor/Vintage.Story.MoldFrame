@@ -1,0 +1,18 @@
+{
+  "game:tabname-moldframe": "Mold Frame",
+  "moldframe:block-moldframe-iron-s": "Mótagrind (S)",
+  "moldframe:block-moldframe-iron-m": "Mótagrind (M)",
+  "moldframe:block-moldframe-iron-l": "Mótagrind (L)",
+  "moldframe:block-moldframe-iron-xl": "Mótagrind (XL)",
+  "moldframe:moldframe-handbook-title": "Mótagrind",
+  "moldframe:moldframe-handbook-text": "Grindin tekur við samhæfum brenndum verkfæramótum úr grunnleiknum og viðbótum, með miðjuðum 14 × 14 rúmpixla botni. Stafla má mótum á meðan hæðin leyfir. Hvert mót heldur lit sínum og steypureglum.<br>Staflahæð í rúmpixlum: S 6 · M 12 · L 24 · XL 36<br><br><a href=\"handbook://moldframe:guide\">Mótagrind</a>",
+  "moldframe:moldframe-info-slot": "Mót {0}/{1}: {2}",
+  "moldframe:moldframe-error-metal": "Þetta mót inniheldur enn málm.",
+  "moldframe:moldframe-error-cool": "Leyfðu málminum að kólna fyrst.",
+  "moldframe:moldframe-error-incomplete": "Fylltu mótið alveg fyrst.",
+  "moldframe:moldframe-error-full": "Ekki er nóg pláss í grindinni fyrir þetta mót.",
+  "moldframe:moldframe-error-unsupported": "Ekki er hægt að nota þetta mót í mótagrindinni.",
+  "moldframe:moldframe-item-contents": "Mót í grindinni: {0}",
+  "moldframe:guide-title": "Mótagrind",
+  "moldframe:guide-text": "<strong>Mótagrind</strong><br>Grindin tekur við samhæfum brenndum verkfæramótum úr grunnleiknum og viðbótum, með miðjuðum 14 × 14 rúmpixla botni. Stafla má mótum á meðan hæðin leyfir. Hvert mót heldur lit sínum og steypureglum.<br>Staflahæð í rúmpixlum: S 6 · M 12 · L 24 · XL 36<br><br><strong>Setja mót í og fylla</strong><br>Notaðu <hk>rightmouse</hk> með samhæft brennt mót til að setja það í grindina.<br><br>Haltu á deiglunni, haltu inni <hk>shift</hk> og notaðu <hk>rightmouse</hk> á mótið sem þú vilt fylla.<br><br><strong>Taka steypta hluti</strong><br>Láttu málminn kólna og harðna nægilega. Notaðu <hk>rightmouse</hk> á viðkomandi mót með tóman virkan handarreit til að taka fullgerðan steyptan hlut.<br><br>Einnota mót eyðast. Endurnýtanleg mót verða eftir í rammanum og má fylla aftur. Mót fyrir ofan eytt mót renna niður.<br><br><strong>Fjarlægja tóm mót</strong><br>Haltu <hk>ctrl</hk> niðri og notaðu <hk>rightmouse</hk> á viðkomandi tómt mót með tóman virkan handarreit.<br><br>Fjarlægja má mótin í hvaða röð sem er. Mótin fyrir ofan renna sjálfkrafa niður. Ekki er hægt að fjarlægja mót sem enn innihalda málm.<br><br><strong>Hiti og rigning</strong><br>Snerting við heit mót getur valdið brunaskaða. Rigning kælir aðeins efsta mótið sérstaklega. Hitasjokk getur brotið heitt mót: hluti málmsins tapast en afgangurinn fellur niður sem málmbitar.<br><br>Mót fyrir ofan verndar neðri mót gegn beinni kælingu frá rigningu.<br><br><strong>Færa rammann</strong><br>Þegar ramminn er brotinn geymast mótin, fyllingarstig þeirra og hitastig í rammahlutnum sem fellur niður. Þau endurheimtast þegar ramminn er settur niður aftur."
+}

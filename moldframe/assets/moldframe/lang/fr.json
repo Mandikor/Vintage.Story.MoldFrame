@@ -1,0 +1,18 @@
+{
+  "game:tabname-moldframe": "Mold Frame",
+  "moldframe:block-moldframe-iron-s": "Cadre de moules (S)",
+  "moldframe:block-moldframe-iron-m": "Cadre de moules (M)",
+  "moldframe:block-moldframe-iron-l": "Cadre de moules (L)",
+  "moldframe:block-moldframe-iron-xl": "Cadre de moules (XL)",
+  "moldframe:moldframe-handbook-title": "Cadre de moules",
+  "moldframe:moldframe-handbook-text": "Le cadre accueille les moules cuits compatibles pour outils du jeu de base et des mods, avec une base centrée de 14 × 14 voxels. Les moules s’empilent selon la hauteur restante. Chacun conserve sa couleur et ses règles de coulée.<br>Hauteur de pile en voxels: S 6 · M 12 · L 24 · XL 36<br><br><a href=\"handbook://moldframe:guide\">Cadre de moules</a>",
+  "moldframe:moldframe-info-slot": "Moule {0}/{1} : {2}",
+  "moldframe:moldframe-error-metal": "Ce moule contient encore du métal.",
+  "moldframe:moldframe-error-cool": "Laissez d’abord refroidir le métal.",
+  "moldframe:moldframe-error-incomplete": "Remplissez d’abord complètement le moule.",
+  "moldframe:moldframe-error-full": "Il n’y a pas assez de place dans le cadre pour ce moule.",
+  "moldframe:moldframe-error-unsupported": "Ce moule ne peut pas être utilisé dans le cadre.",
+  "moldframe:moldframe-item-contents": "Moules contenus : {0}",
+  "moldframe:guide-title": "Cadre de moules",
+  "moldframe:guide-text": "<strong>Cadre de moules</strong><br>Le cadre accueille les moules cuits compatibles pour outils du jeu de base et des mods, avec une base centrée de 14 × 14 voxels. Les moules s’empilent selon la hauteur restante. Chacun conserve sa couleur et ses règles de coulée.<br>Hauteur de pile en voxels: S 6 · M 12 · L 24 · XL 36<br><br><strong>Insérer et remplir les moules</strong><br>Utilisez <hk>rightmouse</hk> avec un moule cuit compatible pour l’insérer.<br><br>Avec le creuset en main, maintenez <hk>shift</hk> et utilisez <hk>rightmouse</hk> sur le moule souhaité pour ne remplir que celui-ci.<br><br><strong>Récupérer les pièces coulées</strong><br>Laissez le métal refroidir et durcir suffisamment. Avec l’emplacement de main actif vide, utilisez <hk>rightmouse</hk> sur le moule souhaité pour récupérer la pièce coulée.<br><br>Les moules à usage unique sont consommés. Les moules réutilisables restent dans le cadre et peuvent être remplis à nouveau. Les moules situés au-dessus d’un moule consommé descendent.<br><br><strong>Retirer les moules vides</strong><br>Maintenez <hk>ctrl</hk> et utilisez <hk>rightmouse</hk> sur le moule vide souhaité, avec l’emplacement de main actif vide.<br><br>L’ordre de retrait est libre. Les moules supérieurs descendent automatiquement. Un moule contenant encore du métal ne peut pas être retiré.<br><br><strong>Chaleur et pluie</strong><br>Le contact avec un moule chaud peut infliger des brûlures. La pluie ne refroidit davantage que le moule supérieur. Un choc thermique peut le briser : une partie du métal est perdue, le reste tombe sous forme de fragments métalliques.<br><br>Un moule supérieur protège ceux du dessous du refroidissement direct par la pluie.<br><br><strong>Déplacer le cadre</strong><br>Lorsque le cadre est cassé, ses moules, niveaux de remplissage et températures sont conservés dans l’objet récupéré. Ils sont restaurés lorsque le cadre est replacé."
+}

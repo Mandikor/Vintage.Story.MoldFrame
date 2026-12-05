@@ -1,0 +1,18 @@
+{
+  "game:tabname-moldframe": "Mold Frame",
+  "moldframe:block-moldframe-iron-s": "Khung khuôn đúc (S)",
+  "moldframe:block-moldframe-iron-m": "Khung khuôn đúc (M)",
+  "moldframe:block-moldframe-iron-l": "Khung khuôn đúc (L)",
+  "moldframe:block-moldframe-iron-xl": "Khung khuôn đúc (XL)",
+  "moldframe:moldframe-handbook-title": "Khung khuôn đúc",
+  "moldframe:moldframe-handbook-text": "Khung nhận khuôn dụng cụ đã nung tương thích từ trò chơi gốc và các bản mod, với đáy 14 × 14 voxel nằm giữa ô. Có thể xếp chồng khuôn nếu còn đủ chiều cao. Mỗi khuôn giữ màu và quy tắc đúc riêng.<br>Chiều cao chồng khuôn tính bằng voxel: S 6 · M 12 · L 24 · XL 36<br><br><a href=\"handbook://moldframe:guide\">Khung khuôn đúc</a>",
+  "moldframe:moldframe-info-slot": "Khuôn {0}/{1}: {2}",
+  "moldframe:moldframe-error-metal": "Khuôn này vẫn còn kim loại.",
+  "moldframe:moldframe-error-cool": "Hãy để kim loại nguội trước.",
+  "moldframe:moldframe-error-incomplete": "Hãy đổ đầy khuôn trước.",
+  "moldframe:moldframe-error-full": "Khung không còn đủ chỗ cho khuôn này.",
+  "moldframe:moldframe-error-unsupported": "Không thể dùng khuôn này trong khung khuôn.",
+  "moldframe:moldframe-item-contents": "Số khuôn bên trong: {0}",
+  "moldframe:guide-title": "Khung khuôn đúc",
+  "moldframe:guide-text": "<strong>Khung khuôn đúc</strong><br>Khung nhận khuôn dụng cụ đã nung tương thích từ trò chơi gốc và các bản mod, với đáy 14 × 14 voxel nằm giữa ô. Có thể xếp chồng khuôn nếu còn đủ chiều cao. Mỗi khuôn giữ màu và quy tắc đúc riêng.<br>Chiều cao chồng khuôn tính bằng voxel: S 6 · M 12 · L 24 · XL 36<br><br><strong>Lắp và đổ đầy khuôn</strong><br>Cầm khuôn đã nung tương thích và dùng <hk>rightmouse</hk> để lắp vào khung.<br><br>Cầm chén nung, giữ <hk>shift</hk> và dùng <hk>rightmouse</hk> lên khuôn muốn rót kim loại vào.<br><br><strong>Lấy vật đúc</strong><br>Chờ kim loại nguội và cứng lại đủ mức. Khi ô tay đang dùng để trống, dùng <hk>rightmouse</hk> lên khuôn mong muốn để lấy vật đúc hoàn chỉnh.<br><br>Khuôn dùng một lần sẽ bị tiêu hao. Khuôn tái sử dụng vẫn ở trong khung và có thể được đổ đầy lại. Các khuôn phía trên khuôn bị tiêu hao sẽ trượt xuống.<br><br><strong>Tháo khuôn rỗng</strong><br>Giữ <hk>ctrl</hk> và dùng <hk>rightmouse</hk> lên khuôn rỗng mong muốn khi ô tay đang dùng để trống.<br><br>Có thể tháo khuôn theo bất kỳ thứ tự nào. Các khuôn phía trên tự động trượt xuống. Không thể tháo khuôn còn chứa kim loại.<br><br><strong>Nhiệt và mưa</strong><br>Chạm vào khuôn nóng có thể gây sát thương do bỏng. Mưa chỉ làm nguội thêm khuôn trên cùng. Sốc nhiệt có thể làm vỡ khuôn nóng: một phần kim loại bị mất, phần còn lại rơi ra thành các mảnh kim loại.<br><br>Khuôn phía trên che chắn các khuôn phía dưới khỏi sự làm nguội trực tiếp của mưa.<br><br><strong>Di chuyển khung</strong><br>Khi đập khung, các khuôn, mức kim loại và nhiệt độ được lưu trong vật phẩm khung rơi ra. Chúng được khôi phục khi đặt lại khung."
+}

@@ -1,0 +1,18 @@
+{
+  "game:tabname-moldframe": "Mold Frame",
+  "moldframe:block-moldframe-iron-s": "주형 틀 (S)",
+  "moldframe:block-moldframe-iron-m": "주형 틀 (M)",
+  "moldframe:block-moldframe-iron-l": "주형 틀 (L)",
+  "moldframe:block-moldframe-iron-xl": "주형 틀 (XL)",
+  "moldframe:moldframe-handbook-title": "주형 틀",
+  "moldframe:moldframe-handbook-text": "틀에는 바닥이 중앙에 맞춰진 14 × 14복셀 크기의 호환 구운 도구 주형을 넣을 수 있습니다. 기본 게임과 모드의 주형 모두 남은 높이 안에서 쌓을 수 있습니다. 각 주형은 색상과 주조 규칙을 유지합니다.<br>최대 쌓기 높이(복셀): S 6 · M 12 · L 24 · XL 36<br><br><a href=\"handbook://moldframe:guide\">주형 틀</a>",
+  "moldframe:moldframe-info-slot": "주형 {0}/{1}: {2}",
+  "moldframe:moldframe-error-metal": "이 주형에는 아직 금속이 들어 있습니다.",
+  "moldframe:moldframe-error-cool": "먼저 금속을 식히세요.",
+  "moldframe:moldframe-error-incomplete": "먼저 주형을 완전히 채우세요.",
+  "moldframe:moldframe-error-full": "틀에 이 주형을 넣을 공간이 부족합니다.",
+  "moldframe:moldframe-error-unsupported": "이 주형은 주형 틀에서 사용할 수 없습니다.",
+  "moldframe:moldframe-item-contents": "들어 있는 주형: {0}",
+  "moldframe:guide-title": "주형 틀",
+  "moldframe:guide-text": "<strong>주형 틀</strong><br>틀에는 바닥이 중앙에 맞춰진 14 × 14복셀 크기의 호환 구운 도구 주형을 넣을 수 있습니다. 기본 게임과 모드의 주형 모두 남은 높이 안에서 쌓을 수 있습니다. 각 주형은 색상과 주조 규칙을 유지합니다.<br>최대 쌓기 높이(복셀): S 6 · M 12 · L 24 · XL 36<br><br><strong>주형 넣기와 금속 붓기</strong><br>지원되는 구운 주형을 들고 <hk>rightmouse</hk>을 사용해 넣으세요.<br><br>도가니를 든 채 <hk>shift</hk>를 누르고 원하는 주형에 <hk>rightmouse</hk>을 사용하면 그 주형만 채워집니다.<br><br><strong>주조품 꺼내기</strong><br>금속이 충분히 식고 굳을 때까지 기다리세요. 현재 선택한 손 슬롯을 비운 뒤 원하는 주형에 <hk>rightmouse</hk>을 사용하면 완성된 주조품를 꺼낼 수 있습니다.<br><br>일회용 주형은 소모됩니다. 재사용 주형은 틀에 남아 다시 채울 수 있습니다. 소모된 주형 위의 주형들은 아래로 내려갑니다.<br><br><strong>빈 주형 빼기</strong><br>현재 선택한 손 슬롯을 비운 상태에서 <hk>ctrl</hk>을 누른 채 원하는 빈 주형에 <hk>rightmouse</hk>을 사용하세요.<br><br>주형은 원하는 순서로 뺄 수 있습니다. 위의 주형들은 자동으로 아래로 내려갑니다. 금속이 남아 있는 주형은 뺄 수 없습니다.<br><br><strong>열과 비</strong><br>뜨거운 주형에 닿으면 화상 피해를 입을 수 있습니다. 비는 맨 위 주형만 추가로 식힙니다. 열충격으로 뜨거운 주형이 깨질 수 있으며, 금속 일부는 사라지고 나머지는 금속 조각으로 떨어집니다.<br><br>위에 놓인 주형은 아래 주형들이 비에 직접 냉각되는 것을 막아 줍니다.<br><br><strong>틀 옮기기</strong><br>틀을 부수면 주형, 충전량, 온도가 떨어진 틀 아이템 안에 저장됩니다. 틀을 다시 설치하면 복원됩니다."
+}

@@ -1,0 +1,18 @@
+{
+  "game:tabname-moldframe": "Mold Frame",
+  "moldframe:block-moldframe-iron-s": "Rám na odlievacie formy (S)",
+  "moldframe:block-moldframe-iron-m": "Rám na odlievacie formy (M)",
+  "moldframe:block-moldframe-iron-l": "Rám na odlievacie formy (L)",
+  "moldframe:block-moldframe-iron-xl": "Rám na odlievacie formy (XL)",
+  "moldframe:moldframe-handbook-title": "Rám na odlievacie formy",
+  "moldframe:moldframe-handbook-text": "Rám prijíma kompatibilné vypálené formy na nástroje zo základnej hry aj modov s vycentrovanou základňou 14 × 14 voxelov. Formy možno ukladať podľa voľnej výšky. Každá si zachováva farbu a pravidlá odlievania.<br>Výška stohu vo voxeloch: S 6 · M 12 · L 24 · XL 36<br><br><a href=\"handbook://moldframe:guide\">Rám na odlievacie formy</a>",
+  "moldframe:moldframe-info-slot": "Forma {0}/{1}: {2}",
+  "moldframe:moldframe-error-metal": "Táto forma stále obsahuje kov.",
+  "moldframe:moldframe-error-cool": "Najprv nechajte kov vychladnúť.",
+  "moldframe:moldframe-error-incomplete": "Najprv formu úplne naplňte.",
+  "moldframe:moldframe-error-full": "V ráme nie je dosť miesta pre túto formu.",
+  "moldframe:moldframe-error-unsupported": "Túto formu nemožno použiť v ráme na formy.",
+  "moldframe:moldframe-item-contents": "Vložené odlievacie formy: {0}",
+  "moldframe:guide-title": "Rám na odlievacie formy",
+  "moldframe:guide-text": "<strong>Rám na odlievacie formy</strong><br>Rám prijíma kompatibilné vypálené formy na nástroje zo základnej hry aj modov s vycentrovanou základňou 14 × 14 voxelov. Formy možno ukladať podľa voľnej výšky. Každá si zachováva farbu a pravidlá odlievania.<br>Výška stohu vo voxeloch: S 6 · M 12 · L 24 · XL 36<br><br><strong>Vkladanie a plnenie foriem</strong><br>Drž podporovanú vypálenú formu a vlož ju pomocou <hk>rightmouse</hk>.<br><br>Drž téglik, podrž <hk>shift</hk> a použi <hk>rightmouse</hk> na forme, ktorú chceš naplniť.<br><br><strong>Vyberanie odliatkov</strong><br>Nechaj kov dostatočne vychladnúť a stvrdnúť. S prázdnym aktívnym slotom ruky použi <hk>rightmouse</hk> na požadovanú formu a vyber hotový odliatok.<br><br>Jednorazové formy sa spotrebujú. Opakovane použiteľné formy zostávajú v ráme a možno ich znova naplniť. Formy nad spotrebovanou formou sa zosunú nadol.<br><br><strong>Vyberanie prázdnych foriem</strong><br>Podrž <hk>ctrl</hk> a použi <hk>rightmouse</hk> na požadovanú prázdnu formu s prázdnym aktívnym slotom ruky.<br><br>Formy možno vyberať v ľubovoľnom poradí. Vyššie formy sa automaticky zosunú nadol. Formy, ktoré ešte obsahujú kov, nemožno vybrať.<br><br><strong>Teplo a dážď</strong><br>Dotyk horúcich foriem môže spôsobiť popáleniny. Dážď dodatočne ochladzuje iba najvyššiu formu. Tepelný šok ju môže rozbiť: časť kovu sa stratí a zvyšok vypadne ako kúsky kovu.<br><br>Horná forma chráni nižšie formy pred priamym ochladzovaním dažďom.<br><br><strong>Premiestnenie rámu</strong><br>Pri rozbití rámu sa formy, úrovne naplnenia a teploty uložia do vypadnutého predmetu rámu. Po opätovnom umiestnení sa obnovia."
+}

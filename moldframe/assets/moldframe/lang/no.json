@@ -1,0 +1,18 @@
+{
+  "game:tabname-moldframe": "Mold Frame",
+  "moldframe:block-moldframe-iron-s": "Støpeformsramme (S)",
+  "moldframe:block-moldframe-iron-m": "Støpeformsramme (M)",
+  "moldframe:block-moldframe-iron-l": "Støpeformsramme (L)",
+  "moldframe:block-moldframe-iron-xl": "Støpeformsramme (XL)",
+  "moldframe:moldframe-handbook-title": "Støpeformsramme",
+  "moldframe:moldframe-handbook-text": "Rammen tar kompatible brente verktøyformer fra grunnspillet og modifikasjoner med en sentrert bunn på 14 × 14 voksler. Formene kan stables så lenge det er ledig høyde. Hver form beholder fargen og støpereglene sine.<br>Stabelhøyde i voksler: S 6 · M 12 · L 24 · XL 36<br><br><a href=\"handbook://moldframe:guide\">Støpeformsramme</a>",
+  "moldframe:moldframe-info-slot": "Form {0}/{1}: {2}",
+  "moldframe:moldframe-error-metal": "Denne støpeformen inneholder fortsatt metall.",
+  "moldframe:moldframe-error-cool": "La metallet kjøle seg ned først.",
+  "moldframe:moldframe-error-incomplete": "Fyll støpeformen helt først.",
+  "moldframe:moldframe-error-full": "Det er ikke nok plass i rammen til denne støpeformen.",
+  "moldframe:moldframe-error-unsupported": "Denne støpeformen kan ikke brukes i rammen.",
+  "moldframe:moldframe-item-contents": "Innsatte støpeformer: {0}",
+  "moldframe:guide-title": "Støpeformsramme",
+  "moldframe:guide-text": "<strong>Støpeformsramme</strong><br>Rammen tar kompatible brente verktøyformer fra grunnspillet og modifikasjoner med en sentrert bunn på 14 × 14 voksler. Formene kan stables så lenge det er ledig høyde. Hver form beholder fargen og støpereglene sine.<br>Stabelhøyde i voksler: S 6 · M 12 · L 24 · XL 36<br><br><strong>Sett inn og fyll former</strong><br>Hold en støttet brent form og bruk <hk>rightmouse</hk> for å sette den inn.<br><br>Hold digelen, hold inne <hk>shift</hk> og bruk <hk>rightmouse</hk> på formen du vil fylle.<br><br><strong>Ta ut støpte deler</strong><br>La metallet avkjøles og herde tilstrekkelig. Bruk <hk>rightmouse</hk> på ønsket form med tom aktiv håndplass for å ta ut den støpte delen.<br><br>Engangsformer brukes opp. Gjenbrukbare former blir i rammen og kan fylles igjen. Former over en oppbrukt form glir ned.<br><br><strong>Fjern tomme former</strong><br>Hold <hk>ctrl</hk> inne og bruk <hk>rightmouse</hk> på ønsket tom form med tom aktiv håndplass.<br><br>Formene kan fjernes i valgfri rekkefølge. Formene over glir automatisk ned. Former som fortsatt inneholder metall, kan ikke fjernes.<br><br><strong>Varme og regn</strong><br>Berøring av varme former kan gi brannskade. Regn kjøler bare den øverste formen ekstra ned. Termisk sjokk kan få en varm form til å sprekke: noe metall går tapt, mens resten faller ut som metallbiter.<br><br>En form over beskytter de nedre formene mot direkte regnkjøling.<br><br><strong>Flytt rammen</strong><br>Når rammen knuses, lagres formene, fyllingsnivåene og temperaturene i rammegjenstanden som faller ut. De gjenopprettes når rammen plasseres igjen."
+}

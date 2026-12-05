@@ -1,0 +1,18 @@
+{
+  "game:tabname-moldframe": "Mold Frame",
+  "moldframe:block-moldframe-iron-s": "Gietvormframe (S)",
+  "moldframe:block-moldframe-iron-m": "Gietvormframe (M)",
+  "moldframe:block-moldframe-iron-l": "Gietvormframe (L)",
+  "moldframe:block-moldframe-iron-xl": "Gietvormframe (XL)",
+  "moldframe:moldframe-handbook-title": "Gietvormframe",
+  "moldframe:moldframe-handbook-text": "Het frame accepteert geschikte gebakken gereedschapsvormen uit het basisspel en mods met een gecentreerd grondvlak van 14 × 14 voxels. Je kunt vormen stapelen zolang er voldoende hoogte vrij is. Elke vorm behoudt haar kleur en gietregels.<br>Stapelhoogte in voxels: S 6 · M 12 · L 24 · XL 36<br><br><a href=\"handbook://moldframe:guide\">Gietvormframe</a>",
+  "moldframe:moldframe-info-slot": "Gietvorm {0}/{1}: {2}",
+  "moldframe:moldframe-error-metal": "Deze gietvorm bevat nog metaal.",
+  "moldframe:moldframe-error-cool": "Laat het metaal eerst afkoelen.",
+  "moldframe:moldframe-error-incomplete": "Vul de gietvorm eerst helemaal.",
+  "moldframe:moldframe-error-full": "Er is niet genoeg ruimte in het frame voor deze gietvorm.",
+  "moldframe:moldframe-error-unsupported": "Deze gietvorm kan niet in het frame worden gebruikt.",
+  "moldframe:moldframe-item-contents": "Ingezette gietvormen: {0}",
+  "moldframe:guide-title": "Gietvormframe",
+  "moldframe:guide-text": "<strong>Gietvormframe</strong><br>Het frame accepteert geschikte gebakken gereedschapsvormen uit het basisspel en mods met een gecentreerd grondvlak van 14 × 14 voxels. Je kunt vormen stapelen zolang er voldoende hoogte vrij is. Elke vorm behoudt haar kleur en gietregels.<br>Stapelhoogte in voxels: S 6 · M 12 · L 24 · XL 36<br><br><strong>Vormen plaatsen en vullen</strong><br>Gebruik <hk>rightmouse</hk> met een geschikte gebakken gietvorm om die te plaatsen.<br><br>Houd de smeltkroes vast, houd <hk>shift</hk> ingedrukt en gebruik <hk>rightmouse</hk> op de vorm die je wilt vullen.<br><br><strong>Gietstukken uitnemen</strong><br>Laat het metaal voldoende afkoelen en uitharden. Gebruik <hk>rightmouse</hk> op de gewenste vorm met een leeg actief handvak om het gietstuk op te halen.<br><br>Vormen voor eenmalig gebruik worden verbruikt. Herbruikbare vormen blijven zitten en kunnen opnieuw worden gevuld. Vormen boven een verbruikte vorm zakken naar beneden.<br><br><strong>Lege vormen verwijderen</strong><br>Houd <hk>ctrl</hk> ingedrukt en gebruik <hk>rightmouse</hk> op de gewenste lege vorm met een leeg actief handvak.<br><br>Je kunt vormen in elke volgorde verwijderen. Hogere vormen zakken automatisch naar beneden. Vormen die nog metaal bevatten, kunnen niet worden verwijderd.<br><br><strong>Hitte en regen</strong><br>Het aanraken van hete vormen kan brandschade veroorzaken. Regen koelt alleen de bovenste vorm extra af. Door een thermische schok kan een hete vorm barsten: een deel van het metaal gaat verloren en de rest valt als metaalstukjes op de grond.<br><br>Een bovenliggende vorm beschermt de lagere vormen tegen directe regenkoeling.<br><br><strong>Het frame verplaatsen</strong><br>Bij het breken van het frame worden de vormen, vulniveaus en temperaturen in het gevallen framevoorwerp bewaard. Ze worden hersteld wanneer je het frame opnieuw plaatst."
+}

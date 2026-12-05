@@ -1,0 +1,18 @@
+{
+  "game:tabname-moldframe": "Mold Frame",
+  "moldframe:block-moldframe-iron-s": "Liejimo formų rėmas (S)",
+  "moldframe:block-moldframe-iron-m": "Liejimo formų rėmas (M)",
+  "moldframe:block-moldframe-iron-l": "Liejimo formų rėmas (L)",
+  "moldframe:block-moldframe-iron-xl": "Liejimo formų rėmas (XL)",
+  "moldframe:moldframe-handbook-title": "Liejimo formų rėmas",
+  "moldframe:moldframe-handbook-text": "Į rėmą galima dėti suderinamas išdegtas įrankių liejimo formas iš pagrindinio žaidimo ir modifikacijų, kurių centruotas pagrindas yra 14 × 14 vokselių. Formos kraunamos pagal likusį aukštį. Kiekviena išlaiko savo spalvą ir liejimo taisykles.<br>Rietuvės aukštis vokseliais: S 6 · M 12 · L 24 · XL 36<br><br><a href=\"handbook://moldframe:guide\">Liejimo formų rėmas</a>",
+  "moldframe:moldframe-info-slot": "Forma {0}/{1}: {2}",
+  "moldframe:moldframe-error-metal": "Šioje liejimo formoje dar yra metalo.",
+  "moldframe:moldframe-error-cool": "Pirmiausia leiskite metalui atvėsti.",
+  "moldframe:moldframe-error-incomplete": "Pirmiausia visiškai užpildykite liejimo formą.",
+  "moldframe:moldframe-error-full": "Rėme nepakanka vietos šiai liejimo formai.",
+  "moldframe:moldframe-error-unsupported": "Šios formos negalima naudoti liejimo formų rėme.",
+  "moldframe:moldframe-item-contents": "Įdėtos liejimo formos: {0}",
+  "moldframe:guide-title": "Liejimo formų rėmas",
+  "moldframe:guide-text": "<strong>Liejimo formų rėmas</strong><br>Į rėmą galima dėti suderinamas išdegtas įrankių liejimo formas iš pagrindinio žaidimo ir modifikacijų, kurių centruotas pagrindas yra 14 × 14 vokselių. Formos kraunamos pagal likusį aukštį. Kiekviena išlaiko savo spalvą ir liejimo taisykles.<br>Rietuvės aukštis vokseliais: S 6 · M 12 · L 24 · XL 36<br><br><strong>Formų įdėjimas ir pripildymas</strong><br>Laikydami tinkamą išdegtą formą, naudokite <hk>rightmouse</hk>, kad ją įdėtumėte.<br><br>Laikydami tiglį, nuspauskite <hk>shift</hk> ir naudokite <hk>rightmouse</hk> ant norimos formos, kad pripildytumėte tik ją.<br><br><strong>Liejinių išėmimas</strong><br>Leiskite metalui pakankamai atvėsti ir sukietėti. Kai aktyvios rankos lizdas tuščias, naudokite <hk>rightmouse</hk> ant norimos formos, kad paimtumėte paruoštą liejinį.<br><br>Vienkartinės formos sunaudojamos. Daugkartinės lieka rėme ir gali būti pripildytos vėl. Virš sunaudotos formos esančios formos nuslenka žemyn.<br><br><strong>Tuščių formų išėmimas</strong><br>Laikykite <hk>ctrl</hk> ir naudokite <hk>rightmouse</hk> ant norimos tuščios formos, kai aktyvios rankos lizdas tuščias.<br><br>Formas galima išimti bet kokia tvarka. Viršutinės formos automatiškai nuslenka žemyn. Formų, kuriose dar yra metalo, išimti negalima.<br><br><strong>Karštis ir lietus</strong><br>Prisilietus prie karštų formų galima nusideginti. Lietus papildomai vėsina tik viršutinę formą. Dėl šiluminio smūgio karšta forma gali suskilti: dalis metalo prarandama, likusi dalis iškrenta metalo gabalėliais.<br><br>Viršuje esanti forma saugo apatines nuo tiesioginio lietaus vėsinimo.<br><br><strong>Rėmo perkėlimas</strong><br>Sulaužius rėmą, formos, pripildymo lygiai ir temperatūros išsaugomi iškritusiame rėmo daikte. Jie atkuriami vėl pastačius rėmą."
+}
