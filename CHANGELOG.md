@@ -1,6 +1,8 @@
 # Changelog
 
-## 0.1.0 - Unreleased
+## 0.2.0 - 2026-12-05
+
+Packaged the standalone mod as `moldframe_v0.2.0.zip`. Gameplay testing used Vintage Story 1.22.7.
 
 ### Frames and casting
 
