@@ -14,6 +14,7 @@
 - [x] Test Wear and Tear wear, breakage and durability preservation through removal, reinsertion and transport.
 - [x] Add the mod icon and pass 241 local automated checks.
 - [x] Package version 0.2.0 and verify the archive structure, metadata, icon and assets against the project.
+- [x] Confirm that the game starts with the packaged 0.2.0 mod installed.
 
 ## Outstanding validation
 
@@ -21,4 +22,3 @@
 - [ ] Repeat save and reload checks with partially filled molds, warm casts and worn molds in a mixed stack.
 - [ ] Verify mixed-mod combinations, including Paxel mold reuse settings and simultaneous leveling integrations.
 - [ ] Review the localized handbook guides for wording and consistency with the current controls.
-- [ ] Install the packaged 0.2.0 archive and smoke-test it on a fresh game launch.
