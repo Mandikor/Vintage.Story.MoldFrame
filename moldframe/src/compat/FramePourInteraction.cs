@@ -17,6 +17,10 @@ internal static class FramePourInteraction
     internal static FrameMold? TargetFor(BlockEntityMoldFrame frame)
         => currentPour?.Frame == frame ? currentPour.Target : null;
 
+    // Returns the player who is actually pouring into this frame.
+    internal static string? PourerUidFor(BlockEntityMoldFrame frame)
+        => currentPour?.Frame == frame ? currentPour.PourerUid : null;
+
     // Requires Shift and a selected mold before starting a crucible interaction with a frame.
     [HarmonyPrefix]
     [HarmonyPatch(typeof(BlockSmeltedContainer), nameof(BlockSmeltedContainer.OnHeldInteractStart))]
@@ -40,7 +44,8 @@ internal static class FramePourInteraction
             return false;
         }
 
-        currentPour = new FramePour(frame, slot, crucible.Collectible, target);
+        currentPour = new FramePour(frame, slot, crucible.Collectible, target,
+            (byEntity as EntityPlayer)?.Player?.PlayerUID);
         ActivePours.Add(byEntity, currentPour);
         // The vanilla hand-use packet carries the hit but not the modifier keys.
         if (byEntity.World.Api is ICoreClientAPI client)
@@ -119,5 +124,6 @@ internal static class FramePourInteraction
             : entity.World.BlockAccessor.GetBlockEntity(selection.Position) as BlockEntityMoldFrame;
 
     // Keeps the frame, crucible and selected mold fixed for the duration of a pour.
-    private sealed record FramePour(BlockEntityMoldFrame Frame, ItemSlot Slot, CollectibleObject Crucible, FrameMold Target);
+    private sealed record FramePour(BlockEntityMoldFrame Frame, ItemSlot Slot, CollectibleObject Crucible,
+        FrameMold Target, string? PourerUid);
 }

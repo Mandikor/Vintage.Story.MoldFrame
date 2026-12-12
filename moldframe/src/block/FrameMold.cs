@@ -1,4 +1,5 @@
 using Vintagestory.API.MathTools;
+using Vintagestory.API.Datastructures;
 using Vintagestory.GameContent;
 using moldframe.src.compat;
 
@@ -8,6 +9,21 @@ namespace moldframe.src.block;
 public sealed class FrameMold : BlockEntityToolMold
 {
     public ItemStack Mold = null!;
+    internal string? ProsequorPourerUid { get; set; }
+
+    // Persists pending XP with the mold when the frame is saved or moved.
+    public override void ToTreeAttributes(ITreeAttribute tree)
+    {
+        base.ToTreeAttributes(tree);
+        if (ProsequorPourerUid != null) tree.SetString("moldframeProsequorPourer", ProsequorPourerUid);
+    }
+
+    // Restores pending XP independently of the mold's current stack index.
+    public override void FromTreeAttributes(ITreeAttribute tree, IWorldAccessor world)
+    {
+        base.FromTreeAttributes(tree, world);
+        ProsequorPourerUid = tree.GetString("moldframeProsequorPourer");
+    }
 
     // Enters the native collection method so installed casting hooks run around frame extraction.
     internal bool TryCollectWithNativeHooks(IPlayer player) => TryTakeContents(player);

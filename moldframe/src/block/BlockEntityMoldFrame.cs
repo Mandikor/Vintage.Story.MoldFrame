@@ -112,7 +112,11 @@ public partial class BlockEntityMoldFrame : BlockEntity, ILiquidMetalSink, ITemp
         foreach (var mold in Molds) mold.Attach(api, Pos);
         Rebuild();
         if (api.Side == EnumAppSide.Server)
-            RegisterGameTickListener(_ => CheckHeatContacts(), 100);
+            RegisterGameTickListener(_ =>
+            {
+                CheckHeatContacts();
+                SettleProsequorCasts();
+            }, 100);
         else
             RegisterGameTickListener(_ => UpdateRenderers(), 50);
     }
@@ -158,6 +162,9 @@ public partial class BlockEntityMoldFrame : BlockEntity, ILiquidMetalSink, ITemp
         var target = Molds[index];
         string? collectionError = CollectionError(target);
         if (collectionError == "incomplete") return Blocked(collectionError);
+        if (Api.Side == EnumAppSide.Server && collectionError == null &&
+            Api.ModLoader?.GetModSystem<ProsequorCastingCompatibility>()?.Settle(target) == true)
+            MarkDirty();
         // Ardyn's early collection talent is evaluated inside the native hook.
         bool collected = ArdynCastingCompatibility.Installed
             ? target.TryCollectWithNativeHooks(player)
@@ -165,6 +172,7 @@ public partial class BlockEntityMoldFrame : BlockEntity, ILiquidMetalSink, ITemp
         if (!collected) return collectionError != null && Blocked(collectionError);
         if (Api.Side == EnumAppSide.Server)
         {
+            target.ProsequorPourerUid = null;
             bool wornOut = WearAndTearCompatibility.ApplyWear(target, player);
             if (target.BreaksWhenFilled || wornOut) Molds.RemoveAt(index);
             if (wornOut)
@@ -211,13 +219,33 @@ public partial class BlockEntityMoldFrame : BlockEntity, ILiquidMetalSink, ITemp
     {
         if (amount <= 0) return;
         int before = amount;
+        bool server = Api?.Side == EnumAppSide.Server;
+        string? pourer = server &&
+            Api?.ModLoader?.GetModSystem<ProsequorCastingCompatibility>()?.Installed == true
+            ? FramePourInteraction.PourerUidFor(this) : null;
         foreach (var mold in PourTargets())
         {
             if (amount <= 0) break;
             if (IsPourable(mold) && mold.CanReceive(metal))
+            {
+                int remaining = amount;
                 mold.ReceiveLiquidMetal(metal, ref amount, temperature);
+                if (server && amount < remaining)
+                    mold.ProsequorPourerUid = pourer;
+            }
         }
-        if (before != amount && Api.Side == EnumAppSide.Server) MarkDirty();
+        if (before != amount && server) MarkDirty();
+    }
+
+    // Credits hardened molds independently, including after loading a partially cooled frame.
+    private void SettleProsequorCasts()
+    {
+        if (Api.ModLoader?.GetModSystem<ProsequorCastingCompatibility>() is not { Installed: true } compatibility)
+            return;
+        bool settled = false;
+        foreach (var mold in Molds)
+            settled |= compatibility.Settle(mold);
+        if (settled) MarkDirty();
     }
     // Refreshes the frame after a crucible interaction ends.
     public void OnPourOver() => Changed();
