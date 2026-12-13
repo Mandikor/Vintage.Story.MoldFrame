@@ -61,10 +61,13 @@ public sealed class MoldFrameModSystem : ModSystem
                 LevelUpSmithingCompatibility.Install(api.Logger);
                 usesLevelUp = true;
             }
-            if (api.ModLoader.IsModEnabled("xskillsfork"))
+            bool xSkills = api.ModLoader.IsModEnabled("xskillsfork");
+            bool nullSkills = api.ModLoader.IsModEnabled("nullskills");
+            if (xSkills || nullSkills)
             {
                 harmony = new Harmony(HarmonyId);
-                XSkillsCastingCompatibility.Install(harmony, api.Logger);
+                if (xSkills) XSkillsCastingCompatibility.Install(harmony, api.Logger);
+                if (nullSkills) XSkillsCastingCompatibility.InstallNullSkills(harmony, api.Logger);
             }
         });
     }
