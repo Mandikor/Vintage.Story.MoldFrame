@@ -1,10 +1,11 @@
 # Changelog
 
-## Unreleased
+## 0.2.1
 
-- Restore the caster's attribution when Ardyn Leveling lacks it, allowing Ardyn to award its native Foundry XP when a tool head is collected from a framed mold. Verified with Ardyn Leveling 1.0.87 in Survival.
-
-- Removed Mold Frame's Level UP adapter and its Smithing XP awards for casts from framed and separately placed tool molds. Level UP 3.1.1 has no native casting or cast collection XP rule.
+- **Null Skills:** Added support for Metalworking XP and the Smelter bonus when pouring into tool molds in a frame.
+- **Prosequor:** Added support for Metalworking XP. The player who poured the metal earns XP when a full tool mold hardens in the frame.
+- **Ardyn Leveling:** Fixed missing Foundry XP when collecting a tool head from a framed mold. Verified in Survival with Ardyn Leveling 1.0.87.
+- **Level UP:** Removed Mold Frame’s custom Smithing XP awards for collecting casts from framed and standalone molds. Level UP 3.1.1 has no native XP rule for pouring metal or collecting casts.
 
 ## 0.2.0 - 2026-12-05
 

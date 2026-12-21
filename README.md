@@ -1,6 +1,6 @@
 # Mold Frame
 
-Mold Frame is a standalone Vintage Story mod by Mandikor. It lets you stack fired tool molds in an iron frame and pour into each mold individually. Release **0.2.0** was packaged on **December 5, 2026**. The mod was tested with Vintage Story **1.22.7**, and the project targets .NET 10.
+Mold Frame is a standalone Vintage Story mod by Mandikor. It lets you stack fired tool molds in an iron frame and pour into each mold individually. The current version is **0.2.1**. The mod was tested with Vintage Story **1.22.7**, and the project targets .NET 10.
 
 | Frame | Stack height | Capacity with two-voxel molds |
 | --- | ---: | ---: |
