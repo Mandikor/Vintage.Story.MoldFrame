@@ -9,12 +9,14 @@ public sealed class FrameMold : BlockEntityToolMold
 {
     public ItemStack Mold = null!;
     internal string? ProsequorPourerUid { get; set; }
+    internal string? ArdynPourerUid { get; set; }
 
     // Persists pending XP with the mold when the frame is saved or moved.
     public override void ToTreeAttributes(ITreeAttribute tree)
     {
         base.ToTreeAttributes(tree);
         if (ProsequorPourerUid != null) tree.SetString("moldframeProsequorPourer", ProsequorPourerUid);
+        if (ArdynPourerUid != null) tree.SetString("moldframeArdynPourer", ArdynPourerUid);
     }
 
     // Restores pending XP independently of the mold's current stack index.
@@ -22,6 +24,7 @@ public sealed class FrameMold : BlockEntityToolMold
     {
         base.FromTreeAttributes(tree, world);
         ProsequorPourerUid = tree.GetString("moldframeProsequorPourer");
+        ArdynPourerUid = tree.GetString("moldframeArdynPourer");
     }
 
     // Enters the native collection method so installed casting hooks run around frame extraction.

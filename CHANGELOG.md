@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Restore the caster's attribution when Ardyn Leveling lacks it, allowing Ardyn to award its native Foundry XP when a tool head is collected from a framed mold. Verified with Ardyn Leveling 1.0.87 in Survival.
+
 - Removed Mold Frame's Level UP adapter and its Smithing XP awards for casts from framed and separately placed tool molds. Level UP 3.1.1 has no native casting or cast collection XP rule.
 
 ## 0.2.0 - 2026-12-05

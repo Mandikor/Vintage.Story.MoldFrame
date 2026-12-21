@@ -166,6 +166,8 @@ public partial class BlockEntityMoldFrame : BlockEntity, ILiquidMetalSink, ITemp
             Api.ModLoader?.GetModSystem<ProsequorCastingCompatibility>()?.Settle(target) == true)
             MarkDirty();
         // Ardyn's early collection talent is evaluated inside the native hook.
+        if (Api.Side == EnumAppSide.Server && ArdynCastingCompatibility.Installed)
+            ArdynCastingCompatibility.RestorePourer(target);
         bool collected = ArdynCastingCompatibility.Installed
             ? target.TryCollectWithNativeHooks(player)
             : collectionError == null && target.CollectCasts(player);
@@ -173,6 +175,7 @@ public partial class BlockEntityMoldFrame : BlockEntity, ILiquidMetalSink, ITemp
         if (Api.Side == EnumAppSide.Server)
         {
             target.ProsequorPourerUid = null;
+            target.ArdynPourerUid = null;
             bool wornOut = WearAndTearCompatibility.ApplyWear(target, player);
             if (target.BreaksWhenFilled || wornOut) Molds.RemoveAt(index);
             if (wornOut)
@@ -229,9 +232,13 @@ public partial class BlockEntityMoldFrame : BlockEntity, ILiquidMetalSink, ITemp
             if (IsPourable(mold) && mold.CanReceive(metal))
             {
                 int remaining = amount;
+                int previousFill = mold.FillLevel;
                 mold.ReceiveLiquidMetal(metal, ref amount, temperature);
                 if (server && amount < remaining)
                     mold.ProsequorPourerUid = pourer;
+                if (server && ArdynCastingCompatibility.Installed && mold.FillLevel > previousFill
+                    && FramePourInteraction.PourerUidFor(this) is { } ardynPourer)
+                    mold.ArdynPourerUid = ardynPourer;
             }
         }
         if (before != amount && server) MarkDirty();

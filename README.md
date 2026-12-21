@@ -30,7 +30,7 @@ Survival recipes craft all four sizes and let you combine or split frames. Empty
 | xSkills Fork | Casting XP and the Smelter bonus. Metal saved by the bonus remains in the crucible, including on the final pour. |
 | Null Skills | Metalworking XP while pouring and the Smelter bonus. |
 | Prosequor | Metalworking XP for the caster when a full tool mold hardens. |
-| Ardyn Leveling | Foundry XP for the caster and Ardyn's casting talents. Tested in Survival with 1.0.81, including metal savings, faster pouring and protection during cooling. |
+| Ardyn Leveling | Foundry XP for the caster when a tool head is collected from a framed mold, verified in Survival with 1.0.87. Metal savings, faster pouring and cooling protection were verified with 1.0.81. |
 | Wear and Tear | Tool mold wear on cast collection. Durability is tracked per mold and shown as a percentage in the frame. Worn-out molds break individually. Tested with 1.6.1, including removal, reinsertion and transport. |
 
 Vanilla and compatible third-party molds, including eligible Paxel Vanilla molds, use the same fit check. The integrations are optional. Mold Frame's only declared dependency is Vintage Story.

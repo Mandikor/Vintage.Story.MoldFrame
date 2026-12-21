@@ -21,5 +21,6 @@
 - [ ] Verify on a dedicated server that a player without claim use permission cannot pour into a frame, including when targeting the upper molds of L and XL. Repeat with use permission granted.
 - [ ] Repeat save and reload checks with partially filled molds, warm casts and worn molds in a mixed stack.
 - [ ] Verify mixed-mod combinations, including Paxel mold reuse settings and simultaneous leveling integrations.
-- [ ] Compare native casting XP with frame XP in a test world using the reviewed Leveling mod versions.
+- [x] Test xSkills Fork, Null Skills, Prosequor and Journeyman Skills separately and confirm their expected casting XP behavior.
+- [x] Confirm that Ardyn Leveling 1.0.87 awards Foundry XP when collecting a tool head from a framed mold in Survival.
 - [ ] Review the localized handbook guides for wording and consistency with the current controls.
