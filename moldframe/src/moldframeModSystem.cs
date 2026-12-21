@@ -18,7 +18,6 @@ public sealed class MoldFrameModSystem : ModSystem
     private Harmony? harmony;
     private CarryOnPlacementCompatibility? carryOnPlacement;
     private bool usesInteractionPatches;
-    private bool usesLevelUp;
 
     // Registers frame types and installs the interaction patches shared by the client and server.
     public override void Start(ICoreAPI api)
@@ -56,11 +55,6 @@ public sealed class MoldFrameModSystem : ModSystem
                 carryOnPlacement = new CarryOnPlacementCompatibility();
                 carryOnPlacement.Install(api);
             }
-            if (api.ModLoader.IsModEnabled("levelup"))
-            {
-                LevelUpSmithingCompatibility.Install(api.Logger);
-                usesLevelUp = true;
-            }
             bool xSkills = api.ModLoader.IsModEnabled("xskillsfork");
             bool nullSkills = api.ModLoader.IsModEnabled("nullskills");
             if (xSkills || nullSkills)
@@ -93,7 +87,6 @@ public sealed class MoldFrameModSystem : ModSystem
             }
             usesInteractionPatches = false;
         }
-        if (usesLevelUp) LevelUpSmithingCompatibility.Uninstall();
         carryOnPlacement?.Dispose();
         carryOnPlacement = null;
         base.Dispose();

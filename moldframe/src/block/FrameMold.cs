@@ -1,7 +1,6 @@
 using Vintagestory.API.MathTools;
 using Vintagestory.API.Datastructures;
 using Vintagestory.GameContent;
-using moldframe.src.compat;
 
 namespace moldframe.src.block;
 
@@ -36,9 +35,8 @@ public sealed class FrameMold : BlockEntityToolMold
         if (GetStateAwareMoldedStacks() is not { Length: > 0 } drops) return false;
         foreach (var drop in drops)
         {
-            var cast = LevelUpSmithingCompatibility.Apply(player, drop, Api.Logger);
-            if (!player.InventoryManager.TryGiveItemstack(cast))
-                Api.World.SpawnItemEntity(cast, Pos.ToVec3d().Add(0.5, 0.5, 0.5));
+            if (!player.InventoryManager.TryGiveItemstack(drop))
+                Api.World.SpawnItemEntity(drop, Pos.ToVec3d().Add(0.5, 0.5, 0.5));
         }
         MetalContent = null!;
         FillLevel = 0;

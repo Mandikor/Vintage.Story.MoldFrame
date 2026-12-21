@@ -28,7 +28,8 @@ Survival recipes craft all four sizes and let you combine or split frames. Empty
 | --- | --- |
 | Carry On | Carry all sizes in your hands or S, M and L on your back. Larger frames slow movement more. Hot contents block pickup, and frames follow the player's facing when set down. |
 | xSkills Fork | Casting XP and the Smelter bonus. Metal saved by the bonus remains in the crucible, including on the final pour. |
-| Level UP | Smithing XP when collecting finished casts from framed or separately placed tool molds. |
+| Null Skills | Metalworking XP while pouring and the Smelter bonus. |
+| Prosequor | Metalworking XP for the caster when a full tool mold hardens. |
 | Ardyn Leveling | Foundry XP for the caster and Ardyn's casting talents. Tested in Survival with 1.0.81, including metal savings, faster pouring and protection during cooling. |
 | Wear and Tear | Tool mold wear on cast collection. Durability is tracked per mold and shown as a percentage in the frame. Worn-out molds break individually. Tested with 1.6.1, including removal, reinsertion and transport. |
 

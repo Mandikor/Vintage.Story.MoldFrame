@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Removed Mold Frame's Level UP adapter and its Smithing XP awards for casts from framed and separately placed tool molds. Level UP 3.1.1 has no native casting or cast collection XP rule.
+
 ## 0.2.0 - 2026-12-05
 
 Packaged the standalone mod as `moldframe_v0.2.0.zip`. Gameplay testing used Vintage Story 1.22.7.
