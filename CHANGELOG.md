@@ -5,6 +5,7 @@
 - Added bulk pouring for mixed frames. Hold right-click with a crucible of liquid metal while targeting the frame overview to fill compatible cavities from bottom to top. Playtesting confirmed the pouring animation, bottom-to-top order and existing single-cavity controls.
 - Added ingot casting XP for both single-cavity and bulk pours. Playtesting confirmed XP while pouring with xSkills Fork and Null Skills, on hardening with Prosequor, and on ingot collection with Ardyn Leveling.
 - Extended Wear and Tear support to framed ingot molds. Playtesting with 1.6.1 confirmed wear on ingot collection, percentage durability in the cavity tooltip and breakage of the affected mold at zero durability.
+- Restored Carry On's pickup hint on frames. Playtesting confirmed that it shows the empty-hands icon and the Shift key.
 
 ## 0.2.2
 

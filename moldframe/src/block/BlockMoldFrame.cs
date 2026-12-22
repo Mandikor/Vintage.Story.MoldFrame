@@ -83,7 +83,7 @@ public partial class BlockMoldFrame : Block
     {
         var molds = world.Blocks.Where(b => BlockEntityMoldFrame.MoldHeight(b, world.Api) > 0).Select(b => new ItemStack(b)).ToArray();
         var crucibles = world.Blocks.OfType<BlockSmeltedContainer>().Select(b => new ItemStack(b)).ToArray();
-        return new[] {
+        return [
             new WorldInteraction { ActionLangCode = "blockhelp-groundstorage-addone", MouseButton = EnumMouseButton.Right, Itemstacks = molds,
                 GetMatchingStacks = (interaction, target, _) => MatchingMolds(world, target, interaction.Itemstacks) },
             new WorldInteraction { ActionLangCode = "blockhelp-toolmold-pour", MouseButton = EnumMouseButton.Right,
@@ -93,8 +93,9 @@ public partial class BlockMoldFrame : Block
             new WorldInteraction { ActionLangCode = "blockhelp-toolmold-takeworkitem", MouseButton = EnumMouseButton.Right, RequireFreeHand = true,
                 ShouldApply = (_, target, _) => SelectedMold(world, target) is { Shattered: false, IsFull: true, IsHardened: true } },
             new WorldInteraction { ActionLangCode = "blockhelp-toolmold-pickup", MouseButton = EnumMouseButton.Right, HotKeyCode = "ctrl", RequireFreeHand = true,
-                ShouldApply = (_, target, _) => SelectedMold(world, target) is { FillLevel: 0, IsHot: false, Shattered: false } }
-        };
+                ShouldApply = (_, target, _) => SelectedMold(world, target) is { FillLevel: 0, IsHot: false, Shattered: false } },
+            ..base.GetPlacedBlockInteractionHelp(world, selection, player)
+        ];
     }
 
     // Resolves the mold addressed by the current block selection.

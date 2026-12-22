@@ -24,6 +24,7 @@
 - [x] Confirm the bulk-pour animation and bottom-to-top order in-game. Check that single-cavity pouring still works as before.
 - [x] Verify framed ingot XP in-game with xSkills Fork, Null Skills, Prosequor and Ardyn Leveling.
 - [x] Verify Wear and Tear 1.6.1 ingot mold wear on collection, percentage durability in the cavity tooltip and individual breakage at zero durability.
+- [x] Confirm in-game that Carry On displays its empty-hands icon and Shift pickup hint on the frame.
 
 ## Outstanding validation
 
