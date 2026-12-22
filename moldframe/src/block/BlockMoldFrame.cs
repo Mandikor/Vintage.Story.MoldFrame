@@ -33,7 +33,7 @@ public partial class BlockMoldFrame : Block
             var mold = contents.Molds[i];
             if (mold.IsIngot && !withDebugInfo) continue;
             text.AppendLine(Lang.Get("moldframe:moldframe-info-slot", i + 1, contents.Count, mold.Mold.GetName()));
-            if (!mold.IsIngot) WearAndTearCompatibility.AppendDurability(mold, text);
+            WearAndTearCompatibility.AppendDurability(mold, text);
             AppendCastInfo(mold, text);
         }
         if (!withDebugInfo) AppendIngotSummary(contents.Molds, text);

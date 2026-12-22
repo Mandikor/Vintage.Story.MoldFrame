@@ -45,7 +45,9 @@ public sealed class ProsequorCastingCompatibility : ModSystem
     {
         if (emitCast == null || mold.ProsequorPourerUid is not { } pourer ||
             mold.Shattered || !mold.IsFull || !mold.IsHardened) return false;
-        string? target = targetFromTool!(mold);
+        string? target = mold.CastingEntity is BlockEntityIngotMold ingot
+            ? ingot.GetStateAwareContentsLeft()?.Collectible.Code.ToString()
+            : targetFromTool!(mold);
         int ingredients = ingredientsFromFill!(mold.FillLevel);
         mold.ProsequorPourerUid = null;
         emitCast(mold.Api, mold.Block.Code.ToString(), pourer, target, ingredients);

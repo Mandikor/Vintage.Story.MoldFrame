@@ -47,7 +47,7 @@ internal sealed class ArdynCastingCompatibility : IDisposable
 
         try
         {
-            if (getRecord.Invoke(null, new object[] { mold }) is TreeAttribute record
+            if (getRecord.Invoke(null, new object[] { mold.CastingEntity }) is TreeAttribute record
                 && string.IsNullOrEmpty(record.GetString("owner")))
                 record.SetString("owner", pourer);
         }

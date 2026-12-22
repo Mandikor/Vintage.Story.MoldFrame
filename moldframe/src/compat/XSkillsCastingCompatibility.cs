@@ -16,7 +16,7 @@ internal static class XSkillsCastingCompatibility
     private static readonly MethodInfo Pour = AccessTools.Method(typeof(BlockSmeltedContainer), "OnHeldInteractStep");
     private static readonly Dictionary<MethodInfo, Action<ItemSlot, EntityAgent, BlockSelection, int>> CastingHooks = new();
     private static System.Func<IBlockAccessor, BlockPos, BlockEntity?>? previousLookup;
-    [ThreadStatic] private static FrameMold? castingMold;
+    [ThreadStatic] private static BlockEntity? castingMold;
 
     // Resets the xSkills callback and scoped mold lookup.
     internal static void Clear()
@@ -128,7 +128,7 @@ internal static class XSkillsCastingCompatibility
     private static void AfterPour(ItemSlot slot, EntityAgent byEntity, BlockSelection blockSel, PourState? __state)
     {
         if (__state == null) return;
-        FrameMold? previous = castingMold;
+        BlockEntity? previous = castingMold;
         ItemStack? emptiedCrucible = null;
         bool changed = false;
         try
@@ -145,7 +145,7 @@ internal static class XSkillsCastingCompatibility
                     emptiedCrucible = slot.Itemstack;
                     slot.Itemstack = __state.Crucible;
                 }
-                castingMold = entry.Mold;
+                castingMold = entry.Mold.CastingEntity;
                 changed = true;
                 foreach (var applyCasting in __state.Callbacks)
                 {
@@ -179,7 +179,7 @@ internal static class XSkillsCastingCompatibility
         {
             Frame = frame;
             Crucible = crucible;
-            Molds = frame.Molds.Where(m => !m.IsIngot).Select(m => (m, m.FillLevel)).ToArray();
+            Molds = frame.Molds.Select(m => (m, m.FillLevel)).ToArray();
             Callbacks = callbacks;
         }
     }

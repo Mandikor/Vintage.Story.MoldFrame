@@ -17,11 +17,14 @@ internal static class FramePourInteraction
     internal static FrameMold? TargetFor(BlockEntityMoldFrame frame)
         => currentPour?.Frame == frame ? currentPour.Target : null;
 
+    internal static bool IsBulkPour(BlockEntityMoldFrame frame)
+        => currentPour?.Frame == frame && currentPour.Target == null;
+
     // Returns the player who is actually pouring into this frame.
     internal static string? PourerUidFor(BlockEntityMoldFrame frame)
         => currentPour?.Frame == frame ? currentPour.PourerUid : null;
 
-    // Requires Shift and a selected mold before starting a crucible interaction with a frame.
+    // The base starts a bulk pour. A selected cavity still requires Shift.
     [HarmonyPrefix]
     [HarmonyPatch(typeof(BlockSmeltedContainer), nameof(BlockSmeltedContainer.OnHeldInteractStart))]
     private static bool Start(ItemSlot slot, EntityAgent byEntity, BlockSelection? blockSel,
@@ -31,14 +34,17 @@ internal static class FramePourInteraction
         End(byEntity);
         var frame = GetFrame(byEntity, blockSel);
         if (frame == null) return true;
-        if (!byEntity.Controls.ShiftKey || !CanUse(byEntity, frame))
+        bool bulk = blockSel!.SelectionBoxIndex == 0;
+        if (bulk && !HasLiquidMetal(byEntity, slot))
+            return false;
+        if ((!bulk && !byEntity.Controls.ShiftKey) || !CanUse(byEntity, frame))
         {
             handHandling = EnumHandHandling.PreventDefault;
             return false;
         }
 
         var target = frame.GetSelectedMold(blockSel);
-        if (slot.Itemstack is not { } crucible || target == null)
+        if (slot.Itemstack is not { } crucible || (!bulk && target == null))
         {
             handHandling = EnumHandHandling.PreventDefault;
             return false;
@@ -53,7 +59,7 @@ internal static class FramePourInteraction
         return true;
     }
 
-    // Reuses the original target while the frame, slot and crucible still match the active pour.
+    // Keeps a single target fixed and lets a bulk pour use the current stack order.
     [HarmonyPrefix]
     [HarmonyPatch(typeof(BlockSmeltedContainer), nameof(BlockSmeltedContainer.OnHeldInteractStep))]
     private static bool Step(ItemSlot slot, EntityAgent byEntity, BlockSelection? blockSel, ref bool __result,
@@ -65,7 +71,7 @@ internal static class FramePourInteraction
         if (pour != null && frame == pour.Frame
             && CanUse(byEntity, pour.Frame)
             && pour.Slot == slot && pour.Crucible == slot.Itemstack?.Collectible
-            && pour.Frame.Molds.Contains(pour.Target))
+            && (pour.Target == null ? HasLiquidMetal(byEntity, slot) : pour.Frame.Molds.Contains(pour.Target)))
         {
             currentPour = pour;
             return true;
@@ -79,9 +85,17 @@ internal static class FramePourInteraction
     // Ends the frame pour when the native step declines to continue.
     [HarmonyPostfix]
     [HarmonyPriority(Priority.Last)]
+    [HarmonyAfter("moldframe.compat.xskills")]
     [HarmonyPatch(typeof(BlockSmeltedContainer), nameof(BlockSmeltedContainer.OnHeldInteractStep))]
-    private static void AfterStep(EntityAgent byEntity, bool __result)
+    private static void AfterStep(EntityAgent byEntity, ref bool __result)
     {
+        // The native step stops on an empty crucible before Smelter can refund metal.
+        if (!__result && currentPour is { Target: null, Emptied: true } bulk
+            && ActivePours.TryGetValue(byEntity, out var active) && active == bulk)
+        {
+            bulk.Emptied = false;
+            __result = HasLiquidMetal(byEntity, bulk.Slot);
+        }
         if (!__result) End(byEntity);
     }
 
@@ -98,7 +112,17 @@ internal static class FramePourInteraction
     // Clears frame pour state when the player releases the interaction.
     [HarmonyPostfix]
     [HarmonyPatch(typeof(BlockSmeltedContainer), nameof(BlockSmeltedContainer.OnHeldInteractStop))]
-    private static void Stop(EntityAgent byEntity) => End(byEntity);
+    private static void Stop(EntityAgent byEntity)
+    {
+        if (currentPour is { Target: null } bulk
+            && ActivePours.TryGetValue(byEntity, out var active) && active == bulk
+            && bulk.Slot.Itemstack?.Collectible != bulk.Crucible)
+        {
+            bulk.Emptied = true;
+            return;
+        }
+        End(byEntity);
+    }
 
     // Clears frame pour state when the game cancels the interaction.
     [HarmonyPostfix]
@@ -128,7 +152,17 @@ internal static class FramePourInteraction
         => (entity as EntityPlayer)?.Player is not { } player
             || entity.World.Claims.TryAccess(player, frame.Pos, EnumBlockAccessFlags.Use);
 
-    // Keeps the frame, crucible and selected mold fixed for the duration of a pour.
+    private static bool HasLiquidMetal(EntityAgent entity, ItemSlot slot)
+    {
+        if (slot.Itemstack is not { Collectible: BlockSmeltedContainer crucible } stack) return false;
+        var (metal, units) = crucible.GetContents(entity.World, stack);
+        return units > 0 && metal?.Collectible != null && !crucible.HasSolidifed(stack, metal, entity.World);
+    }
+
+    // A null target represents the base selection for the duration of the pour.
     private sealed record FramePour(BlockEntityMoldFrame Frame, ItemSlot Slot, CollectibleObject Crucible,
-        FrameMold Target, string? PourerUid);
+        FrameMold? Target, string? PourerUid)
+    {
+        internal bool Emptied { get; set; }
+    }
 }

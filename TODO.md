@@ -21,6 +21,9 @@
 - [x] Verify ingot mold rendering, individual targeting and pouring into four cavities, removal of empty molds and compaction.
 - [x] Refill a vacant ingot slot beneath a tool mold in-game.
 - [x] Verify that the compact ingot tooltip shows the relevant casting information in-game.
+- [x] Confirm the bulk-pour animation and bottom-to-top order in-game. Check that single-cavity pouring still works as before.
+- [x] Verify framed ingot XP in-game with xSkills Fork, Null Skills, Prosequor and Ardyn Leveling.
+- [x] Verify Wear and Tear 1.6.1 ingot mold wear on collection, percentage durability in the cavity tooltip and individual breakage at zero durability.
 
 ## Outstanding validation
 

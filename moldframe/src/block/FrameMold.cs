@@ -10,8 +10,9 @@ public sealed class FrameMold : BlockEntityToolMold
 {
     public ItemStack Mold = null!;
     // Each vanilla ingot mold item represents one cavity.
-    private BlockEntityIngotMold? ingot;
+    private EmbeddedIngotMold? ingot;
     internal bool IsIngot => Mold.Block is BlockIngotMold;
+    internal BlockEntity CastingEntity => ingot ?? (BlockEntity)this;
     public new int FillLevel
     {
         get => ingot?.FillLevelLeft ?? base.FillLevel;
@@ -81,11 +82,9 @@ public sealed class FrameMold : BlockEntityToolMold
     public override void ToTreeAttributes(ITreeAttribute tree)
     {
         if (ingot != null)
-        {
             ingot.ToTreeAttributes(tree);
-            return;
-        }
-        base.ToTreeAttributes(tree);
+        else
+            base.ToTreeAttributes(tree);
         if (ProsequorPourerUid != null) tree.SetString("moldframeProsequorPourer", ProsequorPourerUid);
         if (ArdynPourerUid != null) tree.SetString("moldframeArdynPourer", ArdynPourerUid);
     }
@@ -96,17 +95,18 @@ public sealed class FrameMold : BlockEntityToolMold
         if (IsIngot)
         {
             // Read before attaching so Vanilla does not create separate terrain meshes.
-            ingot = new BlockEntityIngotMold { Block = Mold.Block };
+            ingot = new EmbeddedIngotMold { Block = Mold.Block };
             ingot.FromTreeAttributes(tree, world);
-            return;
         }
-        base.FromTreeAttributes(tree, world);
+        else
+            base.FromTreeAttributes(tree, world);
         ProsequorPourerUid = tree.GetString("moldframeProsequorPourer");
         ArdynPourerUid = tree.GetString("moldframeArdynPourer");
     }
 
     // Enters the native collection method so installed casting hooks run around frame extraction.
-    internal bool TryCollectWithNativeHooks(IPlayer player) => TryTakeContents(player);
+    internal bool TryCollectWithNativeHooks(IPlayer player)
+        => ingot?.Collect(player) ?? TryTakeContents(player);
 
     // Checks whether the cast is ready, gives it to the player and clears the mold on the server.
     internal bool CollectCasts(IPlayer player)
@@ -131,7 +131,7 @@ public sealed class FrameMold : BlockEntityToolMold
         Block = Mold.Block;
         if (IsIngot)
         {
-            ingot ??= new BlockEntityIngotMold();
+            ingot ??= new EmbeddedIngotMold();
             ingot.Api = api;
             ingot.Pos = pos;
             ingot.Block = Block;
@@ -148,4 +148,9 @@ public sealed class FrameMold : BlockEntityToolMold
     public int StackHeight => BlockEntityMoldFrame.MoldHeight(Mold.Block, Api);
     public Cuboidf[] FillQuads => Block.Attributes["fillQuadsByLevel"].AsObject<Cuboidf[]>()
         ?? new[] { new Cuboidf(2, 0, 2, 14, 0, 14) };
+
+    private sealed class EmbeddedIngotMold : BlockEntityIngotMold
+    {
+        internal bool Collect(IPlayer player) => TryTakeIngot(player, new Vec3d());
+    }
 }

@@ -121,9 +121,10 @@ public partial class BlockEntityMoldFrame : BlockEntity, ILiquidMetalSink, ITemp
     // Checks whether an unshattered mold has space for more metal.
     internal static bool IsPourable(FrameMold mold) => !mold.Shattered && !mold.IsFull;
 
-    // Returns the active target mold or the full stack when no specific target is scoped.
+    // Stack order is bottom-to-top, with one entry per ingot cavity.
     private IEnumerable<FrameMold> PourTargets()
     {
+        if (FramePourInteraction.IsBulkPour(this)) return Molds;
         if (FramePourInteraction.TargetFor(this) is not { } target) return Molds.Where(m => !m.IsIngot);
         return Molds.Contains(target) ? new[] { target } : Array.Empty<FrameMold>();
     }
@@ -191,13 +192,13 @@ public partial class BlockEntityMoldFrame : BlockEntity, ILiquidMetalSink, ITemp
         var target = Molds[index];
         string? collectionError = CollectionError(target);
         if (collectionError == "incomplete") return Blocked(collectionError);
-        if (!target.IsIngot && Api.Side == EnumAppSide.Server && collectionError == null &&
+        if (Api.Side == EnumAppSide.Server && collectionError == null &&
             Api.ModLoader?.GetModSystem<ProsequorCastingCompatibility>()?.Settle(target) == true)
             MarkDirty();
         // Ardyn's early collection talent is evaluated inside the native hook.
-        if (!target.IsIngot && Api.Side == EnumAppSide.Server && ArdynCastingCompatibility.Installed)
+        if (Api.Side == EnumAppSide.Server && ArdynCastingCompatibility.Installed)
             ArdynCastingCompatibility.RestorePourer(target);
-        bool collected = !target.IsIngot && ArdynCastingCompatibility.Installed
+        bool collected = ArdynCastingCompatibility.Installed
             ? target.TryCollectWithNativeHooks(player)
             : collectionError == null && target.CollectCasts(player);
         if (!collected) return collectionError != null && Blocked(collectionError);
@@ -205,7 +206,7 @@ public partial class BlockEntityMoldFrame : BlockEntity, ILiquidMetalSink, ITemp
         {
             target.ProsequorPourerUid = null;
             target.ArdynPourerUid = null;
-            bool wornOut = !target.IsIngot && WearAndTearCompatibility.ApplyWear(target, player);
+            bool wornOut = WearAndTearCompatibility.ApplyWear(target, player);
             if (target.BreaksWhenFilled || wornOut) Molds.RemoveAt(index);
             if (wornOut)
                 Api.World.PlaySoundAt(new AssetLocation("sounds/block/ceramicbreak"), Pos, 0, null);
@@ -252,7 +253,7 @@ public partial class BlockEntityMoldFrame : BlockEntity, ILiquidMetalSink, ITemp
     public void ReceiveLiquidMetal(ItemStack metal, ref int amount, float temperature)
     {
         if (amount <= 0) return;
-        int before = amount;
+        bool changed = false;
         bool server = Api?.Side == EnumAppSide.Server;
         string? pourer = server &&
             Api?.ModLoader?.GetModSystem<ProsequorCastingCompatibility>()?.Installed == true
@@ -262,17 +263,21 @@ public partial class BlockEntityMoldFrame : BlockEntity, ILiquidMetalSink, ITemp
             if (amount <= 0) break;
             if (IsPourable(mold) && mold.CanReceive(metal))
             {
-                int remaining = amount;
                 int previousFill = mold.FillLevel;
                 mold.ReceiveLiquidMetal(metal, ref amount, temperature);
-                if (!mold.IsIngot && server && amount < remaining)
+                if (server && mold.FillLevel > previousFill)
+                {
+                    changed = true;
                     mold.ProsequorPourerUid = pourer;
-                if (!mold.IsIngot && server && ArdynCastingCompatibility.Installed && mold.FillLevel > previousFill
-                    && FramePourInteraction.PourerUidFor(this) is { } ardynPourer)
-                    mold.ArdynPourerUid = ardynPourer;
+                    if (ArdynCastingCompatibility.Installed
+                        && FramePourInteraction.PourerUidFor(this) is { } ardynPourer)
+                        mold.ArdynPourerUid = ardynPourer;
+                }
+                // Ardyn uses the crucible's full step budget in each native receive call.
+                if (ArdynCastingCompatibility.Installed && FramePourInteraction.IsBulkPour(this)) break;
             }
         }
-        if (before != amount && server) MarkDirty();
+        if (changed) MarkDirty();
     }
 
     // Credits hardened molds independently, including after loading a partially cooled frame.
@@ -282,7 +287,7 @@ public partial class BlockEntityMoldFrame : BlockEntity, ILiquidMetalSink, ITemp
             return;
         bool settled = false;
         foreach (var mold in Molds)
-            if (!mold.IsIngot) settled |= compatibility.Settle(mold);
+            settled |= compatibility.Settle(mold);
         if (settled) MarkDirty();
     }
     // Refreshes the frame after a crucible interaction ends.
@@ -382,11 +387,8 @@ public partial class BlockEntityMoldFrame : BlockEntity, ILiquidMetalSink, ITemp
         text.AppendLine(selected ? "<strong>" + heading + "</strong>" : heading);
         var mold = Molds[index];
         if (mold.IsIngot) BlockMoldFrame.AppendCastInfo(mold, text);
-        else
-        {
-            mold.GetBlockInfo(player, text);
-            WearAndTearCompatibility.AppendDurability(mold, text);
-        }
+        else mold.GetBlockInfo(player, text);
+        WearAndTearCompatibility.AppendDurability(mold, text);
     }
 
     // Records the collectible IDs needed to save or transfer the embedded molds.
