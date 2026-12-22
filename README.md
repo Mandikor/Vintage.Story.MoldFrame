@@ -1,6 +1,6 @@
 # Mold Frame
 
-Mold Frame is a standalone Vintage Story mod by Mandikor. It lets you stack fired tool molds in an iron frame and pour into each mold individually. The current version is **0.2.1**. The mod was tested with Vintage Story **1.22.7**, and the project targets .NET 10.
+Mold Frame is a standalone Vintage Story mod by Mandikor. It lets you stack fired tool and ingot molds in an iron frame and pour into each mold individually. The current version is **0.2.1**. The project targets .NET 10.
 
 [Mold Frame on the Vintage Story ModDB](https://mods.vintagestory.at/show/mod/82422) · [Download v0.2.1 from GitHub Releases](https://github.com/Mandikor/Vintage.Story.MoldFrame/releases/tag/v0.2.1)
 
@@ -11,16 +11,16 @@ Mold Frame is a standalone Vintage Story mod by Mandikor. It lets you stack fire
 | L | 24 voxels | 12 |
 | XL | 36 voxels | 18 |
 
-Frames accept compatible vanilla and modded tool molds with a centered 14 × 14 voxel footprint. Several mold heights can share one frame as long as they fit within its remaining space. Both modern and legacy fired-mold variants are supported. Each mold retains its clay color, metal capacity, casting output and reuse rules. Ingot, anvil and helve hammer head molds are excluded.
+Frames accept compatible vanilla and modded tool molds with a centered 14 × 14 voxel footprint, and fired vanilla ingot molds. Up to four ingot molds fit on one three-voxel layer. Ingot and tool mold layers can share a frame in any order as space permits. Each mold retains its clay color, metal capacity, casting output and reuse rules.
 
 ## Using a frame
 
 - Right-click with a compatible fired mold to insert it.
-- Hold **Shift** and right-click the desired mold with a crucible to pour into that mold.
+- Hold **Shift** and right-click the desired cavity with a crucible. Start a new pour to fill another cavity.
 - Right-click a full, hardened mold with an empty active hand slot to collect its cast.
 - Hold **Ctrl** and right-click with an empty active hand slot to remove an empty, cool mold. The molds above it slide down.
 
-The selected mold is outlined in orange. Hot molds can damage players touching the frame. Rain cools only the topmost mold and may shatter it through thermal shock.
+The selected mold is outlined in orange. Hot molds can damage players touching the frame. Rain cools the topmost layer and may shatter exposed molds through thermal shock.
 
 Survival recipes craft all four sizes and let you combine or split frames. Empty frames stack up to four. Breaking a frame preserves its molds and their contents. The inventory, dropped item and first- and third-person held models show the stored molds. Tooltips show the individual fill levels and temperatures. The in-game handbook includes a guide and links eligible molds to the frame.
 

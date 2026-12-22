@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Added fired vanilla ingot molds in Vintage Story 1.22.8. Up to four share a layer, and each keeps its own cast when the frame is saved or moved.
+
 ## 0.2.1
 
 - **Null Skills:** Added support for Metalworking XP and the Smelter bonus when pouring into tool molds in a frame.

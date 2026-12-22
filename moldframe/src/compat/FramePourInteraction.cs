@@ -31,7 +31,7 @@ internal static class FramePourInteraction
         End(byEntity);
         var frame = GetFrame(byEntity, blockSel);
         if (frame == null) return true;
-        if (!byEntity.Controls.ShiftKey)
+        if (!byEntity.Controls.ShiftKey || !CanUse(byEntity, frame))
         {
             handHandling = EnumHandHandling.PreventDefault;
             return false;
@@ -63,6 +63,7 @@ internal static class FramePourInteraction
         var frame = GetFrame(byEntity, blockSel);
         if (!ActivePours.TryGetValue(byEntity, out var pour) && frame == null) return true;
         if (pour != null && frame == pour.Frame
+            && CanUse(byEntity, pour.Frame)
             && pour.Slot == slot && pour.Crucible == slot.Itemstack?.Collectible
             && pour.Frame.Molds.Contains(pour.Target))
         {
@@ -122,6 +123,10 @@ internal static class FramePourInteraction
     private static BlockEntityMoldFrame? GetFrame(EntityAgent entity, BlockSelection? selection)
         => selection?.Position == null ? null
             : entity.World.BlockAccessor.GetBlockEntity(selection.Position) as BlockEntityMoldFrame;
+
+    private static bool CanUse(EntityAgent entity, BlockEntityMoldFrame frame)
+        => (entity as EntityPlayer)?.Player is not { } player
+            || entity.World.Claims.TryAccess(player, frame.Pos, EnumBlockAccessFlags.Use);
 
     // Keeps the frame, crucible and selected mold fixed for the duration of a pour.
     private sealed record FramePour(BlockEntityMoldFrame Frame, ItemSlot Slot, CollectibleObject Crucible,

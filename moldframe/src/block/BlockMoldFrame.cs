@@ -32,20 +32,25 @@ public partial class BlockMoldFrame : Block
         {
             var mold = contents.Molds[i];
             text.AppendLine(Lang.Get("moldframe:moldframe-info-slot", i + 1, contents.Count, mold.Mold.GetName()));
-            WearAndTearCompatibility.AppendDurability(mold, text);
-            if (mold.MetalContent == null)
-            {
-                text.AppendLine(Lang.GetWithFallback("metalmold-blockinfo-emptymold", "0/{0} units of metal", mold.Capacity));
-                continue;
-            }
-            string state = Lang.Get(mold.IsLiquid ? "liquid" : mold.IsHardened ? "hardened" : "soft");
-            string metalKey = "material-" + mold.MetalContent.Collectible.Variant["metal"];
-            string metal = Lang.HasTranslation(metalKey) ? Lang.Get(metalKey) : mold.MetalContent.GetName();
-            float temperature = mold.Temperature;
-            string heat = temperature < 21 ? Lang.Get("Cold") : Lang.Get("{0}°C", (int)temperature);
-            text.AppendLine(Lang.GetWithFallback("metalmold-blockinfo-unitsofmetal", "{0}/{4} units of {1} {2} ({3})",
-                mold.FillLevel, state, metal, heat, mold.Capacity));
+            if (!mold.IsIngot) WearAndTearCompatibility.AppendDurability(mold, text);
+            AppendCastInfo(mold, text);
         }
+    }
+
+    internal static void AppendCastInfo(FrameMold mold, StringBuilder text)
+    {
+        if (mold.MetalContent is not { } contents)
+        {
+            text.AppendLine(Lang.GetWithFallback("metalmold-blockinfo-emptymold", "0/{0} units of metal", mold.Capacity));
+            return;
+        }
+        string state = Lang.Get(mold.IsLiquid ? "liquid" : mold.IsHardened ? "hardened" : "soft");
+        string metalKey = "material-" + contents.Collectible.Variant["metal"];
+        string metal = Lang.HasTranslation(metalKey) ? Lang.Get(metalKey) : contents.GetName();
+        float temperature = mold.Temperature;
+        string heat = temperature < 21 ? Lang.Get("Cold") : Lang.Get("{0}°C", (int)temperature);
+        text.AppendLine(Lang.GetWithFallback("metalmold-blockinfo-unitsofmetal", "{0}/{4} units of {1} {2} ({3})",
+            mold.FillLevel, state, metal, heat, mold.Capacity));
     }
 
     // Checks whether an entity touching the frame should take heat damage.
@@ -199,9 +204,15 @@ public partial class BlockMoldFrame : Block
         var bounds = configuredBoxes?.FirstOrDefault();
         boxes[0] = new Cuboidf(bounds?.X1 ?? 0.03125f, bounds?.Y1 ?? 0, bounds?.Z1 ?? 0.03125f,
             bounds?.X2 ?? 0.96875f, BlockEntityMoldFrame.StackBase / 16, bounds?.Z2 ?? 0.96875f);
-        for (int i = 0; i < count; i++)
-            boxes[i + 1] = new Cuboidf(1f / 16, frame!.MoldOffset(i) / 16, 1f / 16,
-                15f / 16, (frame.MoldOffset(i) + frame.Molds[i].StackHeight) / 16, 15f / 16);
+        if (frame != null)
+        {
+            int i = 0;
+            foreach (var placement in FrameMoldLayout.Arrange(frame.Molds))
+            {
+                boxes[i + 1] = placement.Selection(frame.Molds[i].StackHeight, frame.MeshAngle);
+                i++;
+            }
+        }
         return boxes;
     }
 
@@ -230,7 +241,7 @@ public partial class BlockMoldFrame : Block
         {
             var contents = new TreeAttribute();
             frame.WriteContents(contents);
-            stack.Attributes[BlockEntityMoldFrame.PackedContentsKey] = contents;
+            stack.Attributes[BlockEntityMoldFrame.PackedContentsKey] = contents.Clone();
         }
         return stack;
     }

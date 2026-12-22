@@ -179,7 +179,7 @@ internal static class XSkillsCastingCompatibility
         {
             Frame = frame;
             Crucible = crucible;
-            Molds = frame.Molds.Select(m => (m, m.FillLevel)).ToArray();
+            Molds = frame.Molds.Where(m => !m.IsIngot).Select(m => (m, m.FillLevel)).ToArray();
             Callbacks = callbacks;
         }
     }

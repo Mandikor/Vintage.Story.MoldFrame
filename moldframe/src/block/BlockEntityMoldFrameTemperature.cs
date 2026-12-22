@@ -55,7 +55,14 @@ public partial class BlockEntityMoldFrame
         }
     }
 
-    public float ExposedTemperature => Count == 0 ? 0 : Molds[Count - 1].Temperature;
+    private IEnumerable<FrameMold> ExposedMolds()
+    {
+        if (Count == 0) return Enumerable.Empty<FrameMold>();
+        var top = FrameMoldLayout.Arrange(Molds).Last();
+        return Molds.Skip(Count - Math.Max(1, top.IngotSlot + 1));
+    }
+
+    public float ExposedTemperature => ExposedMolds().Select(m => m.Temperature).DefaultIfEmpty().Max();
     // Carry On moves the whole stack, including hot molds under a cold top mold.
     public bool IsHot => Molds.Any(mold => mold.IsHot);
 
@@ -63,18 +70,20 @@ public partial class BlockEntityMoldFrame
     public void CoolNow(float amountRel, OnStackToCool onStackToCoolCallback)
     {
         if (Api.Side != EnumAppSide.Server || Count == 0) return;
-        var top = Molds[Count - 1];
-        if (top.MetalContent == null) return;
-        top.CoolNow(amountRel, onStackToCoolCallback);
-        if (top.Shattered)
+        bool cooled = false;
+        foreach (var top in ExposedMolds().ToArray())
         {
+            if (top.MetalContent == null) continue;
+            cooled = true;
+            top.CoolNow(amountRel, onStackToCoolCallback);
+            if (!top.Shattered) continue;
             // Native thermal shock turns the remaining cooled metal into recoverable bits.
             foreach (var drop in top.GetStateAwareMold() ?? Array.Empty<ItemStack>())
                 Api.World.SpawnItemEntity(drop, Pos.ToVec3d().Add(0.5, 0.5, 0.5));
             foreach (var drop in top.GetStateAwareMoldedStacks() ?? Array.Empty<ItemStack>())
                 Api.World.SpawnItemEntity(drop, Pos.ToVec3d().Add(0.5, 0.5, 0.5));
-            Molds.RemoveAt(Count - 1);
+            Molds.Remove(top);
         }
-        Changed();
+        if (cooled) Changed();
     }
 }

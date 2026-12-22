@@ -18,6 +18,9 @@ public partial class BlockEntityMoldFrame : BlockEntity, ILiquidMetalSink, ITemp
     // Validates the mold's material and footprint and returns its required stack height.
     public static int MoldHeight(Block? block, ICoreAPI? api = null)
     {
+        if (block is BlockIngotMold && block.Code is { Domain: "game" } code
+            && code.Path.StartsWith("ingotmold-", StringComparison.Ordinal) && block.Variant?["type"] == "fired")
+            return FrameMoldLayout.IngotHeight;
         if (block is not BlockToolMold || block.Code == null) return 0;
         // Prefer the modern material variant, falling back to the legacy clay state.
         string? material = block.Variant?["materialtype"] ?? block.Variant?["type"];
@@ -45,13 +48,23 @@ public partial class BlockEntityMoldFrame : BlockEntity, ILiquidMetalSink, ITemp
 
     // Tests whether a model coordinate lands on the requested voxel boundary within rounding tolerance.
     private static bool AtVoxel(float coordinate, int voxel) => Math.Abs(coordinate * 16 - voxel) < 0.001f;
-    public int UsedHeight => Molds.Sum(m => m.StackHeight);
+    public int UsedHeight => Count == 0 ? 0 : (int)(MoldOffset(Count - 1) - StackBase + 0.001f) + Molds[^1].StackHeight;
     // Checks whether the block is an eligible mold and fits the available stack height.
-    public bool CanInsert(Block block) => Fits(MoldHeight(block, Api));
+    public bool CanInsert(Block block) => CanInsert(block, Api);
+
+    private bool CanInsert(Block block, ICoreAPI? api)
+    {
+        int height = MoldHeight(block, api);
+        if (height <= 0) return false;
+        if (block is BlockIngotMold && Count > 0 && FrameMoldLayout.Arrange(Molds).Last().IngotSlot
+            is >= 0 and < FrameMoldLayout.IngotsPerLayer - 1)
+            return true;
+        return Fits(height);
+    }
     // Checks whether a positive mold height fits in the frame's remaining space.
     private bool Fits(int height) => height > 0 && height <= MaxStackHeight - UsedHeight;
     // Calculates the vertical offset of a mold from the heights of the molds below it.
-    public float MoldOffset(int index) => StackBase + Molds.Take(index).Sum(m => m.StackHeight);
+    public float MoldOffset(int index) => FrameMoldLayout.Arrange(Molds).ElementAt(index).Y;
     public readonly List<FrameMold> Molds = new();
     private long nextFeedbackAt;
     // Shows a rate-limited client error and consumes the blocked interaction.
@@ -95,7 +108,7 @@ public partial class BlockEntityMoldFrame : BlockEntity, ILiquidMetalSink, ITemp
     // Returns the active target mold or the full stack when no specific target is scoped.
     private IEnumerable<FrameMold> PourTargets()
     {
-        if (FramePourInteraction.TargetFor(this) is not { } target) return Molds;
+        if (FramePourInteraction.TargetFor(this) is not { } target) return Molds.Where(m => !m.IsIngot);
         return Molds.Contains(target) ? new[] { target } : Array.Empty<FrameMold>();
     }
 
@@ -126,7 +139,7 @@ public partial class BlockEntityMoldFrame : BlockEntity, ILiquidMetalSink, ITemp
     {
         base.OnBlockPlaced(stack);
         if (GetPackedContents(stack) is { } contents)
-            ReadContents(contents, Api.World);
+            ReadContents((ITreeAttribute)contents.Clone(), Api.World);
         Rebuild();
         MarkDirty(true);
     }
@@ -151,7 +164,7 @@ public partial class BlockEntityMoldFrame : BlockEntity, ILiquidMetalSink, ITemp
         {
             int height = MoldHeight(block, Api);
             if (height == 0) return Blocked("unsupported");
-            if (!Fits(height)) return Blocked("full");
+            if (!CanInsert(block)) return Blocked("full");
             if (Api.Side == EnumAppSide.Server)
             {
                 TryInsertMold(slot);
@@ -162,13 +175,13 @@ public partial class BlockEntityMoldFrame : BlockEntity, ILiquidMetalSink, ITemp
         var target = Molds[index];
         string? collectionError = CollectionError(target);
         if (collectionError == "incomplete") return Blocked(collectionError);
-        if (Api.Side == EnumAppSide.Server && collectionError == null &&
+        if (!target.IsIngot && Api.Side == EnumAppSide.Server && collectionError == null &&
             Api.ModLoader?.GetModSystem<ProsequorCastingCompatibility>()?.Settle(target) == true)
             MarkDirty();
         // Ardyn's early collection talent is evaluated inside the native hook.
-        if (Api.Side == EnumAppSide.Server && ArdynCastingCompatibility.Installed)
+        if (!target.IsIngot && Api.Side == EnumAppSide.Server && ArdynCastingCompatibility.Installed)
             ArdynCastingCompatibility.RestorePourer(target);
-        bool collected = ArdynCastingCompatibility.Installed
+        bool collected = !target.IsIngot && ArdynCastingCompatibility.Installed
             ? target.TryCollectWithNativeHooks(player)
             : collectionError == null && target.CollectCasts(player);
         if (!collected) return collectionError != null && Blocked(collectionError);
@@ -176,7 +189,7 @@ public partial class BlockEntityMoldFrame : BlockEntity, ILiquidMetalSink, ITemp
         {
             target.ProsequorPourerUid = null;
             target.ArdynPourerUid = null;
-            bool wornOut = WearAndTearCompatibility.ApplyWear(target, player);
+            bool wornOut = !target.IsIngot && WearAndTearCompatibility.ApplyWear(target, player);
             if (target.BreaksWhenFilled || wornOut) Molds.RemoveAt(index);
             if (wornOut)
                 Api.World.PlaySoundAt(new AssetLocation("sounds/block/ceramicbreak"), Pos, 0, null);
@@ -234,9 +247,9 @@ public partial class BlockEntityMoldFrame : BlockEntity, ILiquidMetalSink, ITemp
                 int remaining = amount;
                 int previousFill = mold.FillLevel;
                 mold.ReceiveLiquidMetal(metal, ref amount, temperature);
-                if (server && amount < remaining)
+                if (!mold.IsIngot && server && amount < remaining)
                     mold.ProsequorPourerUid = pourer;
-                if (server && ArdynCastingCompatibility.Installed && mold.FillLevel > previousFill
+                if (!mold.IsIngot && server && ArdynCastingCompatibility.Installed && mold.FillLevel > previousFill
                     && FramePourInteraction.PourerUidFor(this) is { } ardynPourer)
                     mold.ArdynPourerUid = ardynPourer;
             }
@@ -251,7 +264,7 @@ public partial class BlockEntityMoldFrame : BlockEntity, ILiquidMetalSink, ITemp
             return;
         bool settled = false;
         foreach (var mold in Molds)
-            settled |= compatibility.Settle(mold);
+            if (!mold.IsIngot) settled |= compatibility.Settle(mold);
         if (settled) MarkDirty();
     }
     // Refreshes the frame after a crucible interaction ends.
@@ -280,15 +293,16 @@ public partial class BlockEntityMoldFrame : BlockEntity, ILiquidMetalSink, ITemp
     public void ReadContents(ITreeAttribute tree, IWorldAccessor world)
     {
         Molds.Clear();
-        int count = Math.Clamp(tree.GetInt("count"), 0, MaxStackHeight);
+        int count = Math.Clamp(tree.GetInt("count"), 0,
+            MaxStackHeight / FrameMoldLayout.IngotHeight * FrameMoldLayout.IngotsPerLayer + MaxStackHeight);
         for (int i = 0; i < count; i++)
         {
             if (tree["mold" + i] is not ITreeAttribute entry) continue;
             var stack = entry.GetItemstack("mold");
-            if (stack == null || !stack.ResolveBlockOrItem(world) || !Fits(MoldHeight(stack.Block, Api ?? world.Api))) continue;
+            if (stack == null || !stack.ResolveBlockOrItem(world) || !CanInsert(stack.Block, Api ?? world.Api)) continue;
             var mold = new FrameMold { Mold = stack, Block = stack.Block };
             mold.FromTreeAttributes(entry, world);
-            if (Api != null) mold.Attach(Api, Pos);
+            if ((Api ?? world.Api) is { } api) mold.Attach(api, Pos);
             Molds.Add(mold);
         }
     }
@@ -347,8 +361,13 @@ public partial class BlockEntityMoldFrame : BlockEntity, ILiquidMetalSink, ITemp
     {
         string heading = Lang.Get("moldframe:moldframe-info-slot", index + 1, Count, Molds[index].Mold.GetName());
         text.AppendLine(selected ? "<strong>" + heading + "</strong>" : heading);
-        Molds[index].GetBlockInfo(player, text);
-        WearAndTearCompatibility.AppendDurability(Molds[index], text);
+        var mold = Molds[index];
+        if (mold.IsIngot) BlockMoldFrame.AppendCastInfo(mold, text);
+        else
+        {
+            mold.GetBlockInfo(player, text);
+            WearAndTearCompatibility.AppendDurability(mold, text);
+        }
     }
 
     // Records the collectible IDs needed to save or transfer the embedded molds.

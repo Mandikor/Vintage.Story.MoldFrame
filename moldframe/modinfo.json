@@ -6,7 +6,7 @@
   "authors": [
     "Mandikor"
   ],
-  "description": "Stack and pour multiple tool molds in one iron frame. Supports Vanilla molds and many modded molds.",
+  "description": "Stack and pour vanilla ingot molds and compatible vanilla or modded tool molds in one iron frame.",
   "version": "0.2.1",
   "dependencies": {
     "game": "1.22.0"

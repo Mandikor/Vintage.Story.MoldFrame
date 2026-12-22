@@ -25,10 +25,13 @@ public partial class BlockEntityMoldFrame
         meshKey = key;
         DisposeRenderers();
         mesh = CreateContentsMesh(client, Block, Molds);
-        for (int i = 0; i < Count; i++)
+        int i = 0;
+        foreach (var placement in FrameMoldLayout.Arrange(Molds))
         {
-            Molds[i].MeshAngle = MeshAngle;
-            var renderer = new ToolMoldRenderer(Molds[i], client, Molds[i].FillQuads);
+            var mold = Molds[i++];
+            mold.MeshAngle = MeshAngle;
+            var renderer = new ToolMoldRenderer(mold, client,
+                mold.IsIngot ? new[] { placement.MetalQuad() } : mold.FillQuads);
             renderers.Add(renderer);
             client.Event.RegisterRenderer(renderer, EnumRenderStage.Opaque, "moldframe");
         }
@@ -42,7 +45,7 @@ public partial class BlockEntityMoldFrame
         var modelPath = frameBlock.Shape.Base.Clone().WithPathPrefixOnce("shapes/").WithPathAppendixOnce(".json");
         var shape = Shape.TryGet(client, modelPath).Clone();
         client.Tesselator.TesselateShape("moldframe", shape, out var result, client.Tesselator.GetTextureSource(frameBlock));
-        float offset = StackBase;
+        var layout = FrameMoldLayout.Arrange(molds).ToArray();
         for (int i = 0; i < molds.Count; i++)
         {
             var block = molds[i].Mold.Block;
@@ -51,9 +54,9 @@ public partial class BlockEntityMoldFrame
             var moldShape = Shape.TryGet(client, path).Clone();
             client.Tesselator.TesselateShape("framed-mold", moldShape, out var moldMesh,
                 client.Tesselator.GetTextureSource(block), model.RotateXYZCopy);
-            moldMesh.Translate(model.offsetX, model.offsetY + offset / 16, model.offsetZ);
+            moldMesh.Translate(model.offsetX, model.offsetY, model.offsetZ);
+            moldMesh.MatrixTransform(layout[i].Transform());
             result.AddMeshData(moldMesh);
-            offset += molds[i].StackHeight;
         }
         return result;
     }
@@ -61,12 +64,16 @@ public partial class BlockEntityMoldFrame
     // Refreshes the visible metal surfaces to reflect changes in fill and temperature.
     private void UpdateRenderers()
     {
-        for (int i = 0; i < renderers.Count && i < Count; i++)
+        int i = 0;
+        foreach (var placement in FrameMoldLayout.Arrange(Molds))
         {
-            var mold = Molds[i];
+            if (i >= renderers.Count) break;
             var renderer = renderers[i];
+            var mold = Molds[i++];
             // Keep the metal surface 0.1 model units below the mold rim to avoid overlapping faces.
-            renderer.Level = mold.FillLevel == 0 ? 0 : MoldOffset(i) + 0.2233333f + mold.Height * mold.FillLevel / mold.Capacity;
+            renderer.Level = mold.FillLevel == 0 || mold.Shattered ? 0
+                : placement.Y + (mold.IsIngot ? 0.3233333f + 1.8f * mold.FillLevel / mold.Capacity
+                    : 0.2233333f + mold.Height * mold.FillLevel / mold.Capacity);
             renderer.stack = mold.MetalContent;
             renderer.Temperature = Math.Min(1300, mold.Temperature);
             renderer.TextureName = mold.MetalContent == null ? null! : new AssetLocation("game", "block/metal/ingot/" + mold.MetalContent.Collectible.LastCodePart() + ".png");
