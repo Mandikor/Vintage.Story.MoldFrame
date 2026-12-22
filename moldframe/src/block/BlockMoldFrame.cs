@@ -31,26 +31,42 @@ public partial class BlockMoldFrame : Block
         for (int i = 0; i < contents.Count; i++)
         {
             var mold = contents.Molds[i];
+            if (mold.IsIngot && !withDebugInfo) continue;
             text.AppendLine(Lang.Get("moldframe:moldframe-info-slot", i + 1, contents.Count, mold.Mold.GetName()));
             if (!mold.IsIngot) WearAndTearCompatibility.AppendDurability(mold, text);
             AppendCastInfo(mold, text);
         }
+        if (!withDebugInfo) AppendIngotSummary(contents.Molds, text);
     }
 
     internal static void AppendCastInfo(FrameMold mold, StringBuilder text)
+        => text.AppendLine(CastInfo(mold));
+
+    internal static void AppendIngotSummary(List<FrameMold> molds, StringBuilder text)
+    {
+        const int maxRows = 6;
+        var groups = molds.Where(m => m.IsIngot).GroupBy(CastInfo).ToArray();
+        if (groups.Length == 0) return;
+        text.AppendLine(Lang.GetWithFallback("moldframe:moldframe-ingot-summary", "Ingot molds ({0})",
+            groups.Sum(g => g.Count())));
+        foreach (var group in groups.Take(maxRows))
+            text.AppendLine($"{group.Count()} × {group.Key}");
+        if (groups.Length > maxRows)
+            text.AppendLine(Lang.GetWithFallback("moldframe:moldframe-ingot-summary-more", "{0} more ingot molds",
+                groups.Skip(maxRows).Sum(g => g.Count())));
+    }
+
+    private static string CastInfo(FrameMold mold)
     {
         if (mold.MetalContent is not { } contents)
-        {
-            text.AppendLine(Lang.GetWithFallback("metalmold-blockinfo-emptymold", "0/{0} units of metal", mold.Capacity));
-            return;
-        }
+            return Lang.GetWithFallback("metalmold-blockinfo-emptymold", "0/{0} units of metal", mold.Capacity);
         string state = Lang.Get(mold.IsLiquid ? "liquid" : mold.IsHardened ? "hardened" : "soft");
         string metalKey = "material-" + contents.Collectible.Variant["metal"];
         string metal = Lang.HasTranslation(metalKey) ? Lang.Get(metalKey) : contents.GetName();
         float temperature = mold.Temperature;
         string heat = temperature < 21 ? Lang.Get("Cold") : Lang.Get("{0}°C", (int)temperature);
-        text.AppendLine(Lang.GetWithFallback("metalmold-blockinfo-unitsofmetal", "{0}/{4} units of {1} {2} ({3})",
-            mold.FillLevel, state, metal, heat, mold.Capacity));
+        return Lang.GetWithFallback("metalmold-blockinfo-unitsofmetal", "{0}/{4} units of {1} {2} ({3})",
+            mold.FillLevel, state, metal, heat, mold.Capacity);
     }
 
     // Checks whether an entity touching the frame should take heat damage.

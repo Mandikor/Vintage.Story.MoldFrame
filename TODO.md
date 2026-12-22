@@ -17,8 +17,13 @@
 - [x] Verify the contents of the 0.2.1 release ZIP.
 - [x] Test xSkills Fork, Null Skills, Prosequor and Journeyman Skills separately and confirm their expected casting XP behavior.
 - [x] Confirm that Ardyn Leveling 1.0.87 awards Foundry XP when collecting a tool head from a framed mold in Survival.
+- [x] In Vintage Story 1.22.8, pour into mixed ingot and tool molds, save and reload a partially filled ingot mold, finish the pour and collect the ingot.
+- [x] Verify ingot mold rendering, individual targeting and pouring into four cavities, removal of empty molds and compaction.
+- [x] Refill a vacant ingot slot beneath a tool mold in-game.
+- [x] Verify that the compact ingot tooltip shows the relevant casting information in-game.
 
 ## Outstanding validation
+
 
 - [ ] Run dedicated-server multiplayer tests for simultaneous pouring, extraction, permissions and synchronization after reconnecting.
 - [ ] Verify on a dedicated server that a player without claim use permission cannot pour into a frame, including when targeting the upper molds of L and XL. Repeat with use permission granted.

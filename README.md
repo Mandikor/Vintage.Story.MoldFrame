@@ -15,14 +15,14 @@ Frames accept compatible vanilla and modded tool molds with a centered 14 × 14 
 
 ## Using a frame
 
-- Right-click with a compatible fired mold to insert it.
+- Right-click with a compatible fired mold to insert it. Ingot molds fill the first available slot on an existing ingot layer before starting a new layer.
 - Hold **Shift** and right-click the desired cavity with a crucible. Start a new pour to fill another cavity.
 - Right-click a full, hardened mold with an empty active hand slot to collect its cast.
 - Hold **Ctrl** and right-click with an empty active hand slot to remove an empty, cool mold. The molds above it slide down.
 
 The selected mold is outlined in orange. Hot molds can damage players touching the frame. Rain cools the topmost layer and may shatter exposed molds through thermal shock.
 
-Survival recipes craft all four sizes and let you combine or split frames. Empty frames stack up to four. Breaking a frame preserves its molds and their contents. The inventory, dropped item and first- and third-person held models show the stored molds. Tooltips show the individual fill levels and temperatures. The in-game handbook includes a guide and links eligible molds to the frame.
+Survival recipes craft all four sizes and let you combine or split frames. Empty frames stack up to four. Breaking a frame preserves its molds and their contents. The inventory, dropped item and first- and third-person held models show the stored molds. Frame overviews group ingot molds by their displayed casting state. Target a placed mold to inspect its individual fill and temperature. The in-game handbook includes a guide and links eligible molds to the frame.
 
 ## Optional integrations
 

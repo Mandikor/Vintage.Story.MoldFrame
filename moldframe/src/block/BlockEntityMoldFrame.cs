@@ -50,16 +50,32 @@ public partial class BlockEntityMoldFrame : BlockEntity, ILiquidMetalSink, ITemp
     private static bool AtVoxel(float coordinate, int voxel) => Math.Abs(coordinate * 16 - voxel) < 0.001f;
     public int UsedHeight => Count == 0 ? 0 : (int)(MoldOffset(Count - 1) - StackBase + 0.001f) + Molds[^1].StackHeight;
     // Checks whether the block is an eligible mold and fits the available stack height.
-    public bool CanInsert(Block block) => CanInsert(block, Api);
+    public bool CanInsert(Block block) => InsertionIndex(block) >= 0;
 
-    private bool CanInsert(Block block, ICoreAPI? api)
+    private int InsertionIndex(Block block)
+    {
+        int height = MoldHeight(block, Api);
+        if (height <= 0) return -1;
+        if (block is BlockIngotMold)
+        {
+            int index = 0;
+            foreach (var placement in FrameMoldLayout.Arrange(Molds))
+            {
+                index++;
+                if (placement.IngotSlot is >= 0 and < FrameMoldLayout.IngotsPerLayer - 1
+                    && (index == Count || !Molds[index].IsIngot))
+                    return index;
+            }
+        }
+        return Fits(height) ? Count : -1;
+    }
+
+    // Loading preserves the saved order and can only extend the final layer.
+    private bool CanAppendSavedMold(Block block, ICoreAPI? api)
     {
         int height = MoldHeight(block, api);
-        if (height <= 0) return false;
-        if (block is BlockIngotMold && Count > 0 && FrameMoldLayout.Arrange(Molds).Last().IngotSlot
-            is >= 0 and < FrameMoldLayout.IngotsPerLayer - 1)
-            return true;
-        return Fits(height);
+        return Fits(height) || height > 0 && block is BlockIngotMold && Count > 0
+            && FrameMoldLayout.Arrange(Molds).Last().IngotSlot is >= 0 and < FrameMoldLayout.IngotsPerLayer - 1;
     }
     // Checks whether a positive mold height fits in the frame's remaining space.
     private bool Fits(int height) => height > 0 && height <= MaxStackHeight - UsedHeight;
@@ -201,10 +217,12 @@ public partial class BlockEntityMoldFrame : BlockEntity, ILiquidMetalSink, ITemp
     // Consumes one mold item and appends its block entity to the server's frame stack.
     public bool TryInsertMold(ItemSlot slot)
     {
-        if (Api.Side != EnumAppSide.Server || slot.Empty || !CanInsert(slot.Itemstack.Block)) return false;
+        if (Api.Side != EnumAppSide.Server || slot.Empty) return false;
+        int index = InsertionIndex(slot.Itemstack.Block);
+        if (index < 0) return false;
         var mold = new FrameMold { Mold = slot.TakeOut(1) };
         mold.Attach(Api, Pos);
-        Molds.Add(mold);
+        Molds.Insert(index, mold);
         slot.MarkDirty();
         Changed();
         return true;
@@ -299,7 +317,7 @@ public partial class BlockEntityMoldFrame : BlockEntity, ILiquidMetalSink, ITemp
         {
             if (tree["mold" + i] is not ITreeAttribute entry) continue;
             var stack = entry.GetItemstack("mold");
-            if (stack == null || !stack.ResolveBlockOrItem(world) || !CanInsert(stack.Block, Api ?? world.Api)) continue;
+            if (stack == null || !stack.ResolveBlockOrItem(world) || !CanAppendSavedMold(stack.Block, Api ?? world.Api)) continue;
             var mold = new FrameMold { Mold = stack, Block = stack.Block };
             mold.FromTreeAttributes(entry, world);
             if ((Api ?? world.Api) is { } api) mold.Attach(api, Pos);
@@ -338,7 +356,8 @@ public partial class BlockEntityMoldFrame : BlockEntity, ILiquidMetalSink, ITemp
             return;
         }
         for (int i = 0; i < Count; i++)
-            AppendMoldInfo(player!, text, i, false);
+            if (!Molds[i].IsIngot) AppendMoldInfo(player!, text, i, false);
+        BlockMoldFrame.AppendIngotSummary(Molds, text);
     }
 
     // Converts the current selection box to an index in the mold stack.
