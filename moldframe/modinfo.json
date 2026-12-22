@@ -7,8 +7,8 @@
     "Mandikor"
   ],
   "description": "Stack and pour vanilla ingot molds and compatible vanilla or modded tool molds in one iron frame.",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "dependencies": {
-    "game": "1.22.0"
+    "game": "1.22.8"
   }
 }

@@ -1,8 +1,12 @@
 # Changelog
 
-## Unreleased
+## 0.2.2
 
-- Added fired vanilla ingot molds in Vintage Story 1.22.8. Up to four share a layer, and each keeps its own cast when the frame is saved or moved.
+- Added fired vanilla ingot molds in Vintage Story 1.22.8. Up to four share one layer, and ingot and tool mold layers can share a frame.
+- Each ingot cavity can be targeted, filled and emptied independently. Partial fills retain their metal, fill level, temperature and casting state when saved or moved.
+- New ingot molds fill vacant slots on existing layers, including below tool molds.
+- Frame overviews group ingot molds with the same displayed casting state. Targeting a mold still shows its individual fill and temperature.
+- In-game checks confirmed mixed pouring, saving and reloading a partial ingot fill, topping it up and collecting the ingot. They also confirmed rendering, individual targeting of four cavities, empty-mold removal and compaction, refilling a vacant slot and the compact tooltip.
 
 ## 0.2.1
 
