@@ -24,9 +24,24 @@
 
 ## Outstanding validation
 
+### Dedicated-server tests for Mold Frame 0.2.2
 
-- [ ] Run dedicated-server multiplayer tests for simultaneous pouring, extraction, permissions and synchronization after reconnecting.
-- [ ] Verify on a dedicated server that a player without claim use permission cannot pour into a frame, including when targeting the upper molds of L and XL. Repeat with use permission granted.
+Use Vintage Story 1.22.8, two players and a disposable world. Place an L or XL frame with ingot and tool molds inside a claim. At least one mold should sit above the base block. Record the units in the crucibles and the target cavities before each pour.
+
+#### Claim permissions
+
+- [ ] **Without claim use permission.** Have Player B Shift-right-click with a crucible to try pouring into a lower mold and then an upper mold. The fill levels and crucible contents should stay the same. Verify that Player B also cannot collect a cast or remove an empty mold.
+- [ ] **With claim use permission.** Grant Player B access and repeat the same actions. Player B should be able to fill the targeted mold, collect the cast and remove an empty mold. Both players should see the same fill levels.
+- [ ] **Revoke permission mid-pour.** The pour should stop. Metal already transferred should remain in the cavity, with the rest in the crucible.
+
+#### Simultaneous pouring and collection
+
+- [ ] **Separate cavities.** Have both players pour into different cavities on the same layer at the same time, preferably using different metals. Each cavity should receive only the metal poured into it.
+- [ ] **Same cavity.** Have both players pour the same metal into one nearly full cavity at the same time. The fill must stay within capacity, and the total units lost from both crucibles must equal the units added to the cavity.
+- [ ] **Same cast.** Have both players try to collect the same hardened ingot at the same time. The mold should yield exactly one ingot in total. Both players should see an empty cavity after reconnecting.
+
+### Other checks
+
 - [ ] Repeat save and reload checks with partially filled molds, warm casts and worn molds in a mixed stack.
 - [ ] Verify mixed-mod combinations, including Paxel mold reuse settings and simultaneous leveling integrations.
 - [ ] Review the localized handbook guides for wording and consistency with the current controls.
