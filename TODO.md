@@ -43,6 +43,14 @@ Use Vintage Story 1.22.8, two players and a disposable world. Place an L or XL f
 - [ ] **Same cavity.** Have both players pour the same metal into one nearly full cavity at the same time. The fill must stay within capacity, and the total units lost from both crucibles must equal the units added to the cavity.
 - [ ] **Same cast.** Have both players try to collect the same hardened ingot at the same time. The mold should yield exactly one ingot in total. Both players should see an empty cavity after reconnecting.
 
+#### Bulk pouring
+
+For these tests, disable casting bonuses and use an L or XL frame with empty, partially filled and full cavities on multiple levels. To start bulk pouring, target the frame overview at the base and hold right-click with a crucible of liquid metal.
+
+- [ ] **Claim permissions.** Have Player B try a bulk pour without use permission, then repeat after granting permission. With access denied, every cavity and the crucible should stay unchanged. With access granted, both players should see eligible cavities fill from the bottom up. Revoke permission after the first transfer while Player B is still holding right-click. Verify that further transfer stops and the metal already poured stays in the frame.
+- [ ] **Two bulk pours into the same frame.** Have both players start at the same time with the same metal and a nearly full bottom cavity. Repeat with different metals in the two crucibles. Check that no cavity exceeds capacity, partially filled cavities receive only matching metal, and both clients see the same final state. Repeat with one player bulk pouring and the other targeting a cavity that the bulk pour will reach.
+- [ ] **Metal balance.** Record the units in both crucibles and in every cavity before and after each run. For each metal, the total decrease across the crucibles must equal the total increase across the cavities. Include a run with only one unit left in a crucible and a run where the frame fills with metal still in the crucibles. Release right-click partway through and verify that the counts stay stable until a new pour starts. Reconnect both players and check the recorded final counts.
+
 ### Other checks
 
 - [ ] Repeat save and reload checks with partially filled molds, warm casts and worn molds in a mixed stack.
