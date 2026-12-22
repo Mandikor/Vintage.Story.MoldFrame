@@ -90,6 +90,11 @@ public partial class BlockMoldFrame : Block
                 HotKeyCode = "shift", Itemstacks = crucibles,
                 GetMatchingStacks = (interaction, target, _) => SelectedMold(world, target) is { } mold
                     && BlockEntityMoldFrame.IsPourable(mold) ? interaction.Itemstacks : null },
+            new WorldInteraction { ActionLangCode = "moldframe:blockhelp-bulk-pour", MouseButton = EnumMouseButton.Right,
+                Itemstacks = crucibles,
+                GetMatchingStacks = (interaction, target, _) => target.SelectionBoxIndex == 0
+                    && world.BlockAccessor.GetBlockEntity(target.Position) is BlockEntityMoldFrame frame
+                    && frame.Molds.Any(BlockEntityMoldFrame.IsPourable) ? interaction.Itemstacks : null },
             new WorldInteraction { ActionLangCode = "blockhelp-toolmold-takeworkitem", MouseButton = EnumMouseButton.Right, RequireFreeHand = true,
                 ShouldApply = (_, target, _) => SelectedMold(world, target) is { Shattered: false, IsFull: true, IsHardened: true } },
             new WorldInteraction { ActionLangCode = "blockhelp-toolmold-pickup", MouseButton = EnumMouseButton.Right, HotKeyCode = "ctrl", RequireFreeHand = true,

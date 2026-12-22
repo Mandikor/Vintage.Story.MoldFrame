@@ -25,6 +25,7 @@
 - [x] Verify framed ingot XP in-game with xSkills Fork, Null Skills, Prosequor and Ardyn Leveling.
 - [x] Verify Wear and Tear 1.6.1 ingot mold wear on collection, percentage durability in the cavity tooltip and individual breakage at zero durability.
 - [x] Confirm in-game that Carry On displays its empty-hands icon and Shift pickup hint on the frame.
+- [x] Confirm in-game that the bulk-pour section renders in the handbook and the interaction hint appears when targeting the frame base.
 
 ## Outstanding validation
 
