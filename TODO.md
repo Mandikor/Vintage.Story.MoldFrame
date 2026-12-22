@@ -30,6 +30,8 @@
 
 ### Dedicated-server tests for Mold Frame 0.2.2
 
+**Paused.** Resume when a second player is available.
+
 Use Vintage Story 1.22.8, two players and a disposable world. Place an L or XL frame with ingot and tool molds inside a claim. At least one mold should sit above the base block. Record the units in the crucibles and the target cavities before each pour.
 
 #### Claim permissions
